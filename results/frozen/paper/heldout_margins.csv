@@ -1,0 +1,565 @@
+background,well,version,depth,sigma_ms,margin,both_scorable,call,density
+"Figshare culture 1, control wells",17|B1,A,0.0,20,-0.10004555170459654,True,no,10.0
+"Figshare culture 1, control wells",17|B1,A,0.0,40,-0.10190386115160818,True,no,10.0
+"Figshare culture 1, control wells",17|B1,B,0.2,20,0.16892209017301313,True,yes,10.0
+"Figshare culture 1, control wells",17|B1,B,0.2,40,0.23178447568801386,True,yes,10.0
+"Figshare culture 1, control wells",17|B1,B,0.4,20,0.5534300509033167,True,yes,10.0
+"Figshare culture 1, control wells",17|B1,B,0.4,40,0.6213430568812087,True,yes,10.0
+"Figshare culture 1, control wells",17|B1,C,0.2,20,0.15222651042316174,True,yes,10.0
+"Figshare culture 1, control wells",17|B1,C,0.2,40,0.21071121634672718,True,yes,10.0
+"Figshare culture 1, control wells",17|B1,C,0.4,20,0.49017318296190737,True,yes,10.0
+"Figshare culture 1, control wells",17|B1,C,0.4,40,0.5656629003057023,True,yes,10.0
+"Figshare culture 1, control wells",17|B1,untouched,0.0,20,,False,abstain,
+"Figshare culture 1, control wells",17|B1,untouched,0.0,40,,False,abstain,
+"Figshare culture 1, control wells",17|C1,A,0.0,20,-0.07385632784462341,True,no,10.5
+"Figshare culture 1, control wells",17|C1,A,0.0,40,0.008193350482198658,True,yes,10.5
+"Figshare culture 1, control wells",17|C1,B,0.2,20,0.1464468172202117,True,yes,10.5
+"Figshare culture 1, control wells",17|C1,B,0.2,40,0.2212189481565202,True,yes,10.5
+"Figshare culture 1, control wells",17|C1,B,0.4,20,0.5035005780777819,True,yes,10.5
+"Figshare culture 1, control wells",17|C1,B,0.4,40,0.5970168750104501,True,yes,10.5
+"Figshare culture 1, control wells",17|C1,C,0.2,20,0.13012917945864763,True,yes,10.5
+"Figshare culture 1, control wells",17|C1,C,0.2,40,0.21776136087007208,True,yes,10.5
+"Figshare culture 1, control wells",17|C1,C,0.4,20,0.4845032683074112,True,yes,10.5
+"Figshare culture 1, control wells",17|C1,C,0.4,40,0.566675680353428,True,yes,10.5
+"Figshare culture 1, control wells",17|C1,untouched,0.0,20,-0.09944054586445765,True,no,
+"Figshare culture 1, control wells",17|C1,untouched,0.0,40,,False,abstain,
+"Figshare culture 1, control wells",17|C2,A,0.0,20,-0.07195436343668543,True,no,4.5
+"Figshare culture 1, control wells",17|C2,A,0.0,40,0.05836243791136422,True,yes,4.5
+"Figshare culture 1, control wells",17|C2,B,0.2,20,0.12587129648141826,True,yes,4.5
+"Figshare culture 1, control wells",17|C2,B,0.2,40,0.2126666924459105,True,yes,4.5
+"Figshare culture 1, control wells",17|C2,B,0.4,20,0.42077520940570884,True,yes,4.5
+"Figshare culture 1, control wells",17|C2,B,0.4,40,0.509649882096984,True,yes,4.5
+"Figshare culture 1, control wells",17|C2,C,0.2,20,0.1064245912290025,True,yes,4.5
+"Figshare culture 1, control wells",17|C2,C,0.2,40,0.19643267458906624,True,yes,4.5
+"Figshare culture 1, control wells",17|C2,C,0.4,20,0.3623719617619172,True,yes,4.5
+"Figshare culture 1, control wells",17|C2,C,0.4,40,0.4694153621457474,True,yes,4.5
+"Figshare culture 1, control wells",17|C2,untouched,0.0,20,-0.07899923822173047,True,no,
+"Figshare culture 1, control wells",17|C2,untouched,0.0,40,,False,abstain,
+"Figshare culture 1, control wells",17|C3,A,0.0,20,-0.032110439702106724,True,no,4.5
+"Figshare culture 1, control wells",17|C3,A,0.0,40,0.2800416174114251,True,yes,4.5
+"Figshare culture 1, control wells",17|C3,B,0.2,20,0.18234065706241423,True,yes,4.5
+"Figshare culture 1, control wells",17|C3,B,0.2,40,0.276073585380438,True,yes,4.5
+"Figshare culture 1, control wells",17|C3,B,0.4,20,0.5124148294184568,True,yes,4.5
+"Figshare culture 1, control wells",17|C3,B,0.4,40,0.5897167694757922,True,yes,4.5
+"Figshare culture 1, control wells",17|C3,C,0.2,20,0.1647400372717089,True,yes,4.5
+"Figshare culture 1, control wells",17|C3,C,0.2,40,0.28708394302519136,True,yes,4.5
+"Figshare culture 1, control wells",17|C3,C,0.4,20,0.47091089007170883,True,yes,4.5
+"Figshare culture 1, control wells",17|C3,C,0.4,40,0.5777606036200054,True,yes,4.5
+"Figshare culture 1, control wells",17|C3,untouched,0.0,20,-0.07868437123109152,True,no,
+"Figshare culture 1, control wells",17|C3,untouched,0.0,40,,False,abstain,
+"Figshare culture 1, control wells",17|C4,A,0.0,20,-0.09709924403356063,True,no,6.5
+"Figshare culture 1, control wells",17|C4,A,0.0,40,-0.062237108562314236,True,no,6.5
+"Figshare culture 1, control wells",17|C4,B,0.2,20,0.10064347435911053,True,yes,6.5
+"Figshare culture 1, control wells",17|C4,B,0.2,40,0.15973786302849452,True,yes,6.5
+"Figshare culture 1, control wells",17|C4,B,0.4,20,0.43926140385642776,True,yes,6.5
+"Figshare culture 1, control wells",17|C4,B,0.4,40,0.4907893290814961,True,yes,6.5
+"Figshare culture 1, control wells",17|C4,C,0.2,20,0.08961197923706204,True,yes,6.5
+"Figshare culture 1, control wells",17|C4,C,0.2,40,0.15164425734800796,True,yes,6.5
+"Figshare culture 1, control wells",17|C4,C,0.4,20,0.3836781885751064,True,yes,6.5
+"Figshare culture 1, control wells",17|C4,C,0.4,40,0.4576198919533677,True,yes,6.5
+"Figshare culture 1, control wells",17|C4,untouched,0.0,20,-0.09623753360465064,True,no,
+"Figshare culture 1, control wells",17|C4,untouched,0.0,40,,False,abstain,
+"Figshare culture 1, control wells",17|D1,A,0.0,20,-0.0819808047155796,True,no,10.0
+"Figshare culture 1, control wells",17|D1,A,0.0,40,-0.04688263886722935,True,no,10.0
+"Figshare culture 1, control wells",17|D1,B,0.2,20,0.13857650430193844,True,yes,10.0
+"Figshare culture 1, control wells",17|D1,B,0.2,40,0.2093327730788942,True,yes,10.0
+"Figshare culture 1, control wells",17|D1,B,0.4,20,0.49251455800749944,True,yes,10.0
+"Figshare culture 1, control wells",17|D1,B,0.4,40,0.5564331135150856,True,yes,10.0
+"Figshare culture 1, control wells",17|D1,C,0.2,20,0.12608065713259167,True,yes,10.0
+"Figshare culture 1, control wells",17|D1,C,0.2,40,0.20128427235294588,True,yes,10.0
+"Figshare culture 1, control wells",17|D1,C,0.4,20,0.4511514048988663,True,yes,10.0
+"Figshare culture 1, control wells",17|D1,C,0.4,40,0.5311487857822343,True,yes,10.0
+"Figshare culture 1, control wells",17|D1,untouched,0.0,20,-0.08624769894384376,True,no,
+"Figshare culture 1, control wells",17|D1,untouched,0.0,40,,False,abstain,
+"Figshare culture 1, control wells",17|D2,A,0.0,20,-0.09939892256764876,True,no,11.5
+"Figshare culture 1, control wells",17|D2,A,0.0,40,-0.0918189801684368,True,no,11.5
+"Figshare culture 1, control wells",17|D2,B,0.2,20,0.07401478860434169,True,yes,11.5
+"Figshare culture 1, control wells",17|D2,B,0.2,40,0.1323581879339772,True,yes,11.5
+"Figshare culture 1, control wells",17|D2,B,0.4,20,0.370814660362321,True,yes,11.5
+"Figshare culture 1, control wells",17|D2,B,0.4,40,0.4617867011514778,True,yes,11.5
+"Figshare culture 1, control wells",17|D2,C,0.2,20,0.050916895040974325,True,yes,11.5
+"Figshare culture 1, control wells",17|D2,C,0.2,40,0.11117019556397062,True,yes,11.5
+"Figshare culture 1, control wells",17|D2,C,0.4,20,0.31488333564979265,True,yes,11.5
+"Figshare culture 1, control wells",17|D2,C,0.4,40,0.40743289574143227,True,yes,11.5
+"Figshare culture 1, control wells",17|D2,untouched,0.0,20,-0.1137199343894339,True,no,
+"Figshare culture 1, control wells",17|D2,untouched,0.0,40,,False,abstain,
+"Figshare culture 1, control wells",17|D3,A,0.0,20,-0.09689410048606753,True,no,8.5
+"Figshare culture 1, control wells",17|D3,A,0.0,40,-0.09781632918818403,True,no,8.5
+"Figshare culture 1, control wells",17|D3,B,0.2,20,0.06987155288408592,True,yes,8.5
+"Figshare culture 1, control wells",17|D3,B,0.2,40,0.12894350158982953,True,yes,8.5
+"Figshare culture 1, control wells",17|D3,B,0.4,20,0.395173721615655,True,yes,8.5
+"Figshare culture 1, control wells",17|D3,B,0.4,40,0.4526829049647464,True,yes,8.5
+"Figshare culture 1, control wells",17|D3,C,0.2,20,0.06444336800271844,True,yes,8.5
+"Figshare culture 1, control wells",17|D3,C,0.2,40,0.11605694999327076,True,yes,8.5
+"Figshare culture 1, control wells",17|D3,C,0.4,20,0.3588215897134692,True,yes,8.5
+"Figshare culture 1, control wells",17|D3,C,0.4,40,0.42575878250933996,True,yes,8.5
+"Figshare culture 1, control wells",17|D3,untouched,0.0,20,-0.12039328170447185,True,no,
+"Figshare culture 1, control wells",17|D3,untouched,0.0,40,,False,abstain,
+"Figshare culture 1, control wells",17|D4,A,0.0,20,-0.09558225438999286,True,no,9.5
+"Figshare culture 1, control wells",17|D4,A,0.0,40,-0.09897708021564183,True,no,9.5
+"Figshare culture 1, control wells",17|D4,B,0.2,20,0.05994482541327498,True,yes,9.5
+"Figshare culture 1, control wells",17|D4,B,0.2,40,0.13341304109917215,True,yes,9.5
+"Figshare culture 1, control wells",17|D4,B,0.4,20,0.3343318813904371,True,yes,9.5
+"Figshare culture 1, control wells",17|D4,B,0.4,40,0.44254982691176337,True,yes,9.5
+"Figshare culture 1, control wells",17|D4,C,0.2,20,0.043736590314003315,True,yes,9.5
+"Figshare culture 1, control wells",17|D4,C,0.2,40,0.12143654964438003,True,yes,9.5
+"Figshare culture 1, control wells",17|D4,C,0.4,20,0.3006011002036927,True,yes,9.5
+"Figshare culture 1, control wells",17|D4,C,0.4,40,0.402052353329639,True,yes,9.5
+"Figshare culture 1, control wells",17|D4,untouched,0.0,20,-0.09777759813838052,True,no,
+"Figshare culture 1, control wells",17|D4,untouched,0.0,40,,False,abstain,
+"Figshare culture 2, control wells",18|A1,A,0.0,20,-0.09657364854432399,True,no,2.5
+"Figshare culture 2, control wells",18|A1,A,0.0,40,-0.0473888495284866,True,no,2.5
+"Figshare culture 2, control wells",18|A1,B,0.2,20,0.07313186215961165,True,yes,2.5
+"Figshare culture 2, control wells",18|A1,B,0.2,40,0.12115308743094194,True,yes,2.5
+"Figshare culture 2, control wells",18|A1,B,0.4,20,0.3527525780641173,True,yes,2.5
+"Figshare culture 2, control wells",18|A1,B,0.4,40,0.34875714269703173,True,yes,2.5
+"Figshare culture 2, control wells",18|A1,C,0.2,20,0.056514831314371516,True,yes,2.5
+"Figshare culture 2, control wells",18|A1,C,0.2,40,0.09889681534674644,True,yes,2.5
+"Figshare culture 2, control wells",18|A1,C,0.4,20,0.32131291504507314,True,yes,2.5
+"Figshare culture 2, control wells",18|A1,C,0.4,40,0.36770528692067045,True,yes,2.5
+"Figshare culture 2, control wells",18|A1,untouched,0.0,20,-0.08953046261707215,True,no,
+"Figshare culture 2, control wells",18|A1,untouched,0.0,40,,False,abstain,
+"Figshare culture 2, control wells",18|B1,A,0.0,20,-0.09849479633114322,True,no,3.0
+"Figshare culture 2, control wells",18|B1,A,0.0,40,,False,abstain,3.0
+"Figshare culture 2, control wells",18|B1,B,0.2,20,0.09244853957010221,True,yes,3.0
+"Figshare culture 2, control wells",18|B1,B,0.2,40,0.14517740126449663,True,yes,3.0
+"Figshare culture 2, control wells",18|B1,B,0.4,20,0.4603763102771812,True,yes,3.0
+"Figshare culture 2, control wells",18|B1,B,0.4,40,0.435352557268217,True,yes,3.0
+"Figshare culture 2, control wells",18|B1,C,0.2,20,0.09975101911088496,True,yes,3.0
+"Figshare culture 2, control wells",18|B1,C,0.2,40,0.14193389257007194,True,yes,3.0
+"Figshare culture 2, control wells",18|B1,C,0.4,20,0.39700937721320195,True,yes,3.0
+"Figshare culture 2, control wells",18|B1,C,0.4,40,0.41726932416182483,True,yes,3.0
+"Figshare culture 2, control wells",18|B1,untouched,0.0,20,,False,abstain,
+"Figshare culture 2, control wells",18|B1,untouched,0.0,40,,False,abstain,
+"Figshare culture 2, control wells",18|C1,A,0.0,20,-0.09610577042171639,True,no,5.0
+"Figshare culture 2, control wells",18|C1,A,0.0,40,-0.07860922934263559,True,no,5.0
+"Figshare culture 2, control wells",18|C1,B,0.2,20,0.14240137364970398,True,yes,5.0
+"Figshare culture 2, control wells",18|C1,B,0.2,40,0.19832542928569596,True,yes,5.0
+"Figshare culture 2, control wells",18|C1,B,0.4,20,0.5083938645787826,True,yes,5.0
+"Figshare culture 2, control wells",18|C1,B,0.4,40,0.5281744972778641,True,yes,5.0
+"Figshare culture 2, control wells",18|C1,C,0.2,20,0.1316495458896743,True,yes,5.0
+"Figshare culture 2, control wells",18|C1,C,0.2,40,0.20386047577039174,True,yes,5.0
+"Figshare culture 2, control wells",18|C1,C,0.4,20,0.48160595867602596,True,yes,5.0
+"Figshare culture 2, control wells",18|C1,C,0.4,40,0.5020465160142172,True,yes,5.0
+"Figshare culture 2, control wells",18|C1,untouched,0.0,20,,False,abstain,
+"Figshare culture 2, control wells",18|C1,untouched,0.0,40,,False,abstain,
+"Figshare culture 2, control wells",18|C2,A,0.0,20,-0.09147388117414755,True,no,3.5
+"Figshare culture 2, control wells",18|C2,A,0.0,40,-0.10187514305529824,True,no,3.5
+"Figshare culture 2, control wells",18|C2,B,0.2,20,0.06732758994517793,True,yes,3.5
+"Figshare culture 2, control wells",18|C2,B,0.2,40,0.11548330173092342,True,yes,3.5
+"Figshare culture 2, control wells",18|C2,B,0.4,20,0.4377929444767221,True,yes,3.5
+"Figshare culture 2, control wells",18|C2,B,0.4,40,0.420168396616345,True,yes,3.5
+"Figshare culture 2, control wells",18|C2,C,0.2,20,0.07611614751733836,True,yes,3.5
+"Figshare culture 2, control wells",18|C2,C,0.2,40,0.1185126712362321,True,yes,3.5
+"Figshare culture 2, control wells",18|C2,C,0.4,20,0.3870594308744535,True,yes,3.5
+"Figshare culture 2, control wells",18|C2,C,0.4,40,0.41206128966867106,True,yes,3.5
+"Figshare culture 2, control wells",18|C2,untouched,0.0,20,,False,abstain,
+"Figshare culture 2, control wells",18|C2,untouched,0.0,40,,False,abstain,
+"Figshare culture 2, control wells",18|C3,A,0.0,20,-0.0950757235158629,True,no,7.0
+"Figshare culture 2, control wells",18|C3,A,0.0,40,-0.09703260474197406,True,no,7.0
+"Figshare culture 2, control wells",18|C3,B,0.2,20,0.1304289024587479,True,yes,7.0
+"Figshare culture 2, control wells",18|C3,B,0.2,40,0.1743721318554713,True,yes,7.0
+"Figshare culture 2, control wells",18|C3,B,0.4,20,0.4934296840176834,True,yes,7.0
+"Figshare culture 2, control wells",18|C3,B,0.4,40,0.5204309775734686,True,yes,7.0
+"Figshare culture 2, control wells",18|C3,C,0.2,20,0.10484033916745461,True,yes,7.0
+"Figshare culture 2, control wells",18|C3,C,0.2,40,0.16871470837985386,True,yes,7.0
+"Figshare culture 2, control wells",18|C3,C,0.4,20,0.39085192143459413,True,yes,7.0
+"Figshare culture 2, control wells",18|C3,C,0.4,40,0.4757906624222874,True,yes,7.0
+"Figshare culture 2, control wells",18|C3,untouched,0.0,20,,False,abstain,
+"Figshare culture 2, control wells",18|C3,untouched,0.0,40,,False,abstain,
+"Figshare culture 2, control wells",18|C4,A,0.0,20,-0.09382760215398307,True,no,4.0
+"Figshare culture 2, control wells",18|C4,A,0.0,40,-0.0857933369940721,True,no,4.0
+"Figshare culture 2, control wells",18|C4,B,0.2,20,0.19121391936735246,True,yes,4.0
+"Figshare culture 2, control wells",18|C4,B,0.2,40,0.29447733241992524,True,yes,4.0
+"Figshare culture 2, control wells",18|C4,B,0.4,20,0.6732052602679641,True,yes,4.0
+"Figshare culture 2, control wells",18|C4,B,0.4,40,0.6798258317673004,True,yes,4.0
+"Figshare culture 2, control wells",18|C4,C,0.2,20,0.18779636387766865,True,yes,4.0
+"Figshare culture 2, control wells",18|C4,C,0.2,40,0.27346776717634935,True,yes,4.0
+"Figshare culture 2, control wells",18|C4,C,0.4,20,0.6414234217428983,True,yes,4.0
+"Figshare culture 2, control wells",18|C4,C,0.4,40,0.6629121915086111,True,yes,4.0
+"Figshare culture 2, control wells",18|C4,untouched,0.0,20,,False,abstain,
+"Figshare culture 2, control wells",18|C4,untouched,0.0,40,,False,abstain,
+"Figshare culture 2, control wells",18|C5,A,0.0,20,-0.10319052257528777,True,no,7.0
+"Figshare culture 2, control wells",18|C5,A,0.0,40,-0.09596446207040271,True,no,7.0
+"Figshare culture 2, control wells",18|C5,B,0.2,20,0.09585844783618824,True,yes,7.0
+"Figshare culture 2, control wells",18|C5,B,0.2,40,0.1370240809485681,True,yes,7.0
+"Figshare culture 2, control wells",18|C5,B,0.4,20,0.3873767327019427,True,yes,7.0
+"Figshare culture 2, control wells",18|C5,B,0.4,40,0.41609690548628386,True,yes,7.0
+"Figshare culture 2, control wells",18|C5,C,0.2,20,0.08127309653584572,True,yes,7.0
+"Figshare culture 2, control wells",18|C5,C,0.2,40,0.12947110644702364,True,yes,7.0
+"Figshare culture 2, control wells",18|C5,C,0.4,20,0.3247849377628358,True,yes,7.0
+"Figshare culture 2, control wells",18|C5,C,0.4,40,0.40094735225265576,True,yes,7.0
+"Figshare culture 2, control wells",18|C5,untouched,0.0,20,-0.09919267266646557,True,no,
+"Figshare culture 2, control wells",18|C5,untouched,0.0,40,,False,abstain,
+"Figshare culture 2, control wells",18|C6,A,0.0,20,-0.08171564495841707,True,no,2.0
+"Figshare culture 2, control wells",18|C6,A,0.0,40,-0.09592241388424444,True,no,2.0
+"Figshare culture 2, control wells",18|C6,B,0.2,20,0.23804095262021552,True,yes,2.0
+"Figshare culture 2, control wells",18|C6,B,0.2,40,0.2829656681011816,True,yes,2.0
+"Figshare culture 2, control wells",18|C6,B,0.4,20,0.7180131150580793,True,yes,2.0
+"Figshare culture 2, control wells",18|C6,B,0.4,40,0.6461730192636905,True,yes,2.0
+"Figshare culture 2, control wells",18|C6,C,0.2,20,0.19764336863181087,True,yes,2.0
+"Figshare culture 2, control wells",18|C6,C,0.2,40,0.2325413639755699,True,yes,2.0
+"Figshare culture 2, control wells",18|C6,C,0.4,20,0.6202658701412562,True,yes,2.0
+"Figshare culture 2, control wells",18|C6,C,0.4,40,0.6025111292897041,True,yes,2.0
+"Figshare culture 2, control wells",18|C6,untouched,0.0,20,,False,abstain,
+"Figshare culture 2, control wells",18|C6,untouched,0.0,40,,False,abstain,
+"Figshare culture 2, control wells",18|D1,A,0.0,20,-0.11328834161361391,True,no,4.5
+"Figshare culture 2, control wells",18|D1,A,0.0,40,-0.09218862239247405,True,no,4.5
+"Figshare culture 2, control wells",18|D1,B,0.2,20,0.04322192473332817,True,yes,4.5
+"Figshare culture 2, control wells",18|D1,B,0.2,40,0.10032598056995418,True,yes,4.5
+"Figshare culture 2, control wells",18|D1,B,0.4,20,0.33553291537419017,True,yes,4.5
+"Figshare culture 2, control wells",18|D1,B,0.4,40,0.3856296268219631,True,yes,4.5
+"Figshare culture 2, control wells",18|D1,C,0.2,20,0.046530175552676856,True,yes,4.5
+"Figshare culture 2, control wells",18|D1,C,0.2,40,0.09542223176265496,True,yes,4.5
+"Figshare culture 2, control wells",18|D1,C,0.4,20,0.2967509109490889,True,yes,4.5
+"Figshare culture 2, control wells",18|D1,C,0.4,40,0.35362459529267704,True,yes,4.5
+"Figshare culture 2, control wells",18|D1,untouched,0.0,20,-0.12986490476853468,True,no,
+"Figshare culture 2, control wells",18|D1,untouched,0.0,40,,False,abstain,
+"Figshare culture 2, control wells",18|D2,A,0.0,20,-0.11917477784882362,True,no,3.0
+"Figshare culture 2, control wells",18|D2,A,0.0,40,-0.098971152649526,True,no,3.0
+"Figshare culture 2, control wells",18|D2,B,0.2,20,0.18622736991749772,True,yes,3.0
+"Figshare culture 2, control wells",18|D2,B,0.2,40,0.2516454868862162,True,yes,3.0
+"Figshare culture 2, control wells",18|D2,B,0.4,20,0.6372223564209942,True,yes,3.0
+"Figshare culture 2, control wells",18|D2,B,0.4,40,0.6301464672945146,True,yes,3.0
+"Figshare culture 2, control wells",18|D2,C,0.2,20,0.18564674636719486,True,yes,3.0
+"Figshare culture 2, control wells",18|D2,C,0.2,40,0.23499966317694393,True,yes,3.0
+"Figshare culture 2, control wells",18|D2,C,0.4,20,0.6052403564743449,True,yes,3.0
+"Figshare culture 2, control wells",18|D2,C,0.4,40,0.6232174834666544,True,yes,3.0
+"Figshare culture 2, control wells",18|D2,untouched,0.0,20,,False,abstain,
+"Figshare culture 2, control wells",18|D2,untouched,0.0,40,,False,abstain,
+"Figshare culture 2, control wells",18|D3,A,0.0,20,,False,abstain,0.5
+"Figshare culture 2, control wells",18|D3,A,0.0,40,,False,abstain,0.5
+"Figshare culture 2, control wells",18|D3,B,0.2,20,,False,abstain,0.5
+"Figshare culture 2, control wells",18|D3,B,0.2,40,,False,abstain,0.5
+"Figshare culture 2, control wells",18|D3,B,0.4,20,,False,abstain,0.5
+"Figshare culture 2, control wells",18|D3,B,0.4,40,,False,abstain,0.5
+"Figshare culture 2, control wells",18|D3,C,0.2,20,,False,abstain,0.5
+"Figshare culture 2, control wells",18|D3,C,0.2,40,,False,abstain,0.5
+"Figshare culture 2, control wells",18|D3,C,0.4,20,,False,abstain,0.5
+"Figshare culture 2, control wells",18|D3,C,0.4,40,,False,abstain,0.5
+"Figshare culture 2, control wells",18|D3,untouched,0.0,20,,False,abstain,
+"Figshare culture 2, control wells",18|D3,untouched,0.0,40,,False,abstain,
+"Figshare culture 2, control wells",18|D4,A,0.0,20,-0.10997860749690885,True,no,2.5
+"Figshare culture 2, control wells",18|D4,A,0.0,40,-0.09163673549566465,True,no,2.5
+"Figshare culture 2, control wells",18|D4,B,0.2,20,0.14706138241231975,True,yes,2.5
+"Figshare culture 2, control wells",18|D4,B,0.2,40,0.1949998684739903,True,yes,2.5
+"Figshare culture 2, control wells",18|D4,B,0.4,20,0.6062946039813943,True,yes,2.5
+"Figshare culture 2, control wells",18|D4,B,0.4,40,0.580903580672248,True,yes,2.5
+"Figshare culture 2, control wells",18|D4,C,0.2,20,0.17192911079726292,True,yes,2.5
+"Figshare culture 2, control wells",18|D4,C,0.2,40,0.2026737179392244,True,yes,2.5
+"Figshare culture 2, control wells",18|D4,C,0.4,20,0.5628224235698752,True,yes,2.5
+"Figshare culture 2, control wells",18|D4,C,0.4,40,0.5402485470907066,True,yes,2.5
+"Figshare culture 2, control wells",18|D4,untouched,0.0,20,,False,abstain,
+"Figshare culture 2, control wells",18|D4,untouched,0.0,40,,False,abstain,
+"Figshare culture 2, control wells",18|D5,A,0.0,20,-0.024846255390154892,True,no,1.5
+"Figshare culture 2, control wells",18|D5,A,0.0,40,0.19114515734829662,True,yes,1.5
+"Figshare culture 2, control wells",18|D5,B,0.2,20,0.33099943090309825,True,yes,1.5
+"Figshare culture 2, control wells",18|D5,B,0.2,40,0.39791403097774536,True,yes,1.5
+"Figshare culture 2, control wells",18|D5,B,0.4,20,0.9149469812824824,True,yes,1.5
+"Figshare culture 2, control wells",18|D5,B,0.4,40,0.8083039403663083,True,yes,1.5
+"Figshare culture 2, control wells",18|D5,C,0.2,20,0.32638370934842653,True,yes,1.5
+"Figshare culture 2, control wells",18|D5,C,0.2,40,0.396756854361216,True,yes,1.5
+"Figshare culture 2, control wells",18|D5,C,0.4,20,0.909343863065135,True,yes,1.5
+"Figshare culture 2, control wells",18|D5,C,0.4,40,0.8207314980311524,True,yes,1.5
+"Figshare culture 2, control wells",18|D5,untouched,0.0,20,,False,abstain,
+"Figshare culture 2, control wells",18|D5,untouched,0.0,40,,False,abstain,
+"Figshare culture 2, control wells",18|D6,A,0.0,20,-0.08231218780732415,True,no,2.5
+"Figshare culture 2, control wells",18|D6,A,0.0,40,,False,abstain,2.5
+"Figshare culture 2, control wells",18|D6,B,0.2,20,0.25293669992895634,True,yes,2.5
+"Figshare culture 2, control wells",18|D6,B,0.2,40,0.3305285856901521,True,yes,2.5
+"Figshare culture 2, control wells",18|D6,B,0.4,20,0.8026604652180916,True,yes,2.5
+"Figshare culture 2, control wells",18|D6,B,0.4,40,0.7206047042031136,True,yes,2.5
+"Figshare culture 2, control wells",18|D6,C,0.2,20,0.2216545100799719,True,yes,2.5
+"Figshare culture 2, control wells",18|D6,C,0.2,40,0.30748260402939076,True,yes,2.5
+"Figshare culture 2, control wells",18|D6,C,0.4,20,0.7574632077598922,True,yes,2.5
+"Figshare culture 2, control wells",18|D6,C,0.4,40,0.6820093554304459,True,yes,2.5
+"Figshare culture 2, control wells",18|D6,untouched,0.0,20,,False,abstain,
+"Figshare culture 2, control wells",18|D6,untouched,0.0,40,,False,abstain,
+"Tampere hPSC, baseline",A5,A,0.0,20,-0.10405672200483411,True,no,1.5
+"Tampere hPSC, baseline",A5,A,0.0,40,-0.10119119741993307,True,no,1.5
+"Tampere hPSC, baseline",A5,B,0.2,20,-0.0014904933923793884,True,no,1.5
+"Tampere hPSC, baseline",A5,B,0.2,40,0.09296141763579885,True,yes,1.5
+"Tampere hPSC, baseline",A5,B,0.4,20,0.10845045505233997,True,yes,1.5
+"Tampere hPSC, baseline",A5,B,0.4,40,0.38124828772687047,True,yes,1.5
+"Tampere hPSC, baseline",A5,C,0.2,20,-0.006893669088813087,True,no,1.5
+"Tampere hPSC, baseline",A5,C,0.2,40,0.08298298132565612,True,yes,1.5
+"Tampere hPSC, baseline",A5,C,0.4,20,0.10023185765640441,True,yes,1.5
+"Tampere hPSC, baseline",A5,C,0.4,40,0.33735493043472375,True,yes,1.5
+"Tampere hPSC, baseline",A5,untouched,0.0,20,-0.11808623016296688,True,no,
+"Tampere hPSC, baseline",A5,untouched,0.0,40,-0.20643394764280698,True,no,
+"Tampere hPSC, baseline",A6,A,0.0,20,-0.0895261484787238,True,no,1.5
+"Tampere hPSC, baseline",A6,A,0.0,40,-0.09709957268147751,True,no,1.5
+"Tampere hPSC, baseline",A6,B,0.2,20,-0.042205416703368054,True,no,1.5
+"Tampere hPSC, baseline",A6,B,0.2,40,0.04546298196135917,True,yes,1.5
+"Tampere hPSC, baseline",A6,B,0.4,20,0.04365061124515651,True,yes,1.5
+"Tampere hPSC, baseline",A6,B,0.4,40,0.28496291704125076,True,yes,1.5
+"Tampere hPSC, baseline",A6,C,0.2,20,-0.05771233236348862,True,no,1.5
+"Tampere hPSC, baseline",A6,C,0.2,40,0.032579679336537826,True,yes,1.5
+"Tampere hPSC, baseline",A6,C,0.4,20,0.06771467356568595,True,yes,1.5
+"Tampere hPSC, baseline",A6,C,0.4,40,0.2713611213862651,True,yes,1.5
+"Tampere hPSC, baseline",A6,untouched,0.0,20,-0.10973277695667348,True,no,
+"Tampere hPSC, baseline",A6,untouched,0.0,40,-0.12206251473884402,True,no,
+"Tampere hPSC, baseline",A7,A,0.0,20,-0.09566250260658535,True,no,1.0
+"Tampere hPSC, baseline",A7,A,0.0,40,0.004586765573715401,True,yes,1.0
+"Tampere hPSC, baseline",A7,B,0.2,20,-0.007095894903247496,True,no,1.0
+"Tampere hPSC, baseline",A7,B,0.2,40,0.1806418568615426,True,yes,1.0
+"Tampere hPSC, baseline",A7,B,0.4,20,0.26723178343738985,True,yes,1.0
+"Tampere hPSC, baseline",A7,B,0.4,40,0.3819537509305543,True,yes,1.0
+"Tampere hPSC, baseline",A7,C,0.2,20,0.009338892362090206,True,yes,1.0
+"Tampere hPSC, baseline",A7,C,0.2,40,0.11382557044424316,True,yes,1.0
+"Tampere hPSC, baseline",A7,C,0.4,20,0.24652663310296313,True,yes,1.0
+"Tampere hPSC, baseline",A7,C,0.4,40,0.4043804800743909,True,yes,1.0
+"Tampere hPSC, baseline",A7,untouched,0.0,20,-0.1821263225311438,True,no,
+"Tampere hPSC, baseline",A7,untouched,0.0,40,,False,abstain,
+"Tampere hPSC, baseline",A8,A,0.0,20,-0.06389343756285522,True,no,1.0
+"Tampere hPSC, baseline",A8,A,0.0,40,-0.07180807012016643,True,no,1.0
+"Tampere hPSC, baseline",A8,B,0.2,20,0.05805892701273685,True,yes,1.0
+"Tampere hPSC, baseline",A8,B,0.2,40,0.10756275233268697,True,yes,1.0
+"Tampere hPSC, baseline",A8,B,0.4,20,0.17982910038491884,True,yes,1.0
+"Tampere hPSC, baseline",A8,B,0.4,40,0.38446585152066304,True,yes,1.0
+"Tampere hPSC, baseline",A8,C,0.2,20,0.04267516810035099,True,yes,1.0
+"Tampere hPSC, baseline",A8,C,0.2,40,0.09107573456383006,True,yes,1.0
+"Tampere hPSC, baseline",A8,C,0.4,20,0.1629564102125497,True,yes,1.0
+"Tampere hPSC, baseline",A8,C,0.4,40,0.3585651101968268,True,yes,1.0
+"Tampere hPSC, baseline",A8,untouched,0.0,20,-0.022104245155649516,True,no,
+"Tampere hPSC, baseline",A8,untouched,0.0,40,-0.10546784081836075,True,no,
+"Tampere hPSC, baseline",B5,A,0.0,20,-0.10669673870574137,True,no,1.5
+"Tampere hPSC, baseline",B5,A,0.0,40,-0.11557468947619062,True,no,1.5
+"Tampere hPSC, baseline",B5,B,0.2,20,0.027237304068414292,True,yes,1.5
+"Tampere hPSC, baseline",B5,B,0.2,40,0.15898091660292207,True,yes,1.5
+"Tampere hPSC, baseline",B5,B,0.4,20,0.21980433839556324,True,yes,1.5
+"Tampere hPSC, baseline",B5,B,0.4,40,0.4576715701166927,True,yes,1.5
+"Tampere hPSC, baseline",B5,C,0.2,20,0.01994067461206714,True,yes,1.5
+"Tampere hPSC, baseline",B5,C,0.2,40,0.12819287689530573,True,yes,1.5
+"Tampere hPSC, baseline",B5,C,0.4,20,0.19619678793431095,True,yes,1.5
+"Tampere hPSC, baseline",B5,C,0.4,40,0.4004648494392824,True,yes,1.5
+"Tampere hPSC, baseline",B5,untouched,0.0,20,-0.13088440230087517,True,no,
+"Tampere hPSC, baseline",B5,untouched,0.0,40,-0.16893276953990596,True,no,
+"Tampere hPSC, baseline",B6,A,0.0,20,-0.10174796168875119,True,no,1.5
+"Tampere hPSC, baseline",B6,A,0.0,40,-0.10857228440398131,True,no,1.5
+"Tampere hPSC, baseline",B6,B,0.2,20,-0.02932091671329254,True,no,1.5
+"Tampere hPSC, baseline",B6,B,0.2,40,0.019196600706415323,True,yes,1.5
+"Tampere hPSC, baseline",B6,B,0.4,20,0.038780721683493335,True,yes,1.5
+"Tampere hPSC, baseline",B6,B,0.4,40,0.2309391877076884,True,yes,1.5
+"Tampere hPSC, baseline",B6,C,0.2,20,-0.03924241897266026,True,no,1.5
+"Tampere hPSC, baseline",B6,C,0.2,40,0.043459126871142506,True,yes,1.5
+"Tampere hPSC, baseline",B6,C,0.4,20,0.051139353113568875,True,yes,1.5
+"Tampere hPSC, baseline",B6,C,0.4,40,0.2680471979539888,True,yes,1.5
+"Tampere hPSC, baseline",B6,untouched,0.0,20,-0.11410300462417783,True,no,
+"Tampere hPSC, baseline",B6,untouched,0.0,40,-0.11969291728624487,True,no,
+"Tampere hPSC, baseline",B7,A,0.0,20,-0.09345331606974851,True,no,2.0
+"Tampere hPSC, baseline",B7,A,0.0,40,-0.08527979103952704,True,no,2.0
+"Tampere hPSC, baseline",B7,B,0.2,20,-0.027604297687283397,True,no,2.0
+"Tampere hPSC, baseline",B7,B,0.2,40,0.05627200796378534,True,yes,2.0
+"Tampere hPSC, baseline",B7,B,0.4,20,0.06361561052035025,True,yes,2.0
+"Tampere hPSC, baseline",B7,B,0.4,40,0.3205983887728254,True,yes,2.0
+"Tampere hPSC, baseline",B7,C,0.2,20,-0.04683976916616686,True,no,2.0
+"Tampere hPSC, baseline",B7,C,0.2,40,0.0511155587154451,True,yes,2.0
+"Tampere hPSC, baseline",B7,C,0.4,20,0.06084642193020076,True,yes,2.0
+"Tampere hPSC, baseline",B7,C,0.4,40,0.26273879917279497,True,yes,2.0
+"Tampere hPSC, baseline",B7,untouched,0.0,20,-0.0862983368374893,True,no,
+"Tampere hPSC, baseline",B7,untouched,0.0,40,-0.09257147539580973,True,no,
+"Tampere hPSC, baseline",B8,A,0.0,20,-0.0903636806175295,True,no,2.0
+"Tampere hPSC, baseline",B8,A,0.0,40,-0.08850263515102574,True,no,2.0
+"Tampere hPSC, baseline",B8,B,0.2,20,-0.03070605594412998,True,no,2.0
+"Tampere hPSC, baseline",B8,B,0.2,40,0.0639869713138993,True,yes,2.0
+"Tampere hPSC, baseline",B8,B,0.4,20,0.055136600619380055,True,yes,2.0
+"Tampere hPSC, baseline",B8,B,0.4,40,0.29654311644697195,True,yes,2.0
+"Tampere hPSC, baseline",B8,C,0.2,20,-0.06344224928442463,True,no,2.0
+"Tampere hPSC, baseline",B8,C,0.2,40,0.014825955282181835,True,yes,2.0
+"Tampere hPSC, baseline",B8,C,0.4,20,0.0534224151769955,True,yes,2.0
+"Tampere hPSC, baseline",B8,C,0.4,40,0.25666719007948424,True,yes,2.0
+"Tampere hPSC, baseline",B8,untouched,0.0,20,-0.10777914986910506,True,no,
+"Tampere hPSC, baseline",B8,untouched,0.0,40,-0.10441941052668588,True,no,
+"Tampere hPSC, baseline",C5,A,0.0,20,-0.09017551435591019,True,no,2.0
+"Tampere hPSC, baseline",C5,A,0.0,40,-0.06273287447699144,True,no,2.0
+"Tampere hPSC, baseline",C5,B,0.2,20,-0.03332441298391792,True,no,2.0
+"Tampere hPSC, baseline",C5,B,0.2,40,0.11668002306804365,True,yes,2.0
+"Tampere hPSC, baseline",C5,B,0.4,20,0.07868382833400586,True,yes,2.0
+"Tampere hPSC, baseline",C5,B,0.4,40,0.3482680730582056,True,yes,2.0
+"Tampere hPSC, baseline",C5,C,0.2,20,-0.030545189239774728,True,no,2.0
+"Tampere hPSC, baseline",C5,C,0.2,40,0.10212141695097765,True,yes,2.0
+"Tampere hPSC, baseline",C5,C,0.4,20,0.04393993388179265,True,yes,2.0
+"Tampere hPSC, baseline",C5,C,0.4,40,0.2597428925778318,True,yes,2.0
+"Tampere hPSC, baseline",C5,untouched,0.0,20,-0.0988779300052654,True,no,
+"Tampere hPSC, baseline",C5,untouched,0.0,40,-0.11009468536281874,True,no,
+"Tampere hPSC, baseline",C6,A,0.0,20,-0.10891091457770183,True,no,1.5
+"Tampere hPSC, baseline",C6,A,0.0,40,-0.12534354023274547,True,no,1.5
+"Tampere hPSC, baseline",C6,B,0.2,20,-0.0030801361065425636,True,no,1.5
+"Tampere hPSC, baseline",C6,B,0.2,40,0.08297322266690865,True,yes,1.5
+"Tampere hPSC, baseline",C6,B,0.4,20,0.10295769281535044,True,yes,1.5
+"Tampere hPSC, baseline",C6,B,0.4,40,0.2781407216439187,True,yes,1.5
+"Tampere hPSC, baseline",C6,C,0.2,20,-0.008274092664323857,True,no,1.5
+"Tampere hPSC, baseline",C6,C,0.2,40,-0.005901087661263293,True,no,1.5
+"Tampere hPSC, baseline",C6,C,0.4,20,0.10532597642060262,True,yes,1.5
+"Tampere hPSC, baseline",C6,C,0.4,40,0.26602784176501804,True,yes,1.5
+"Tampere hPSC, baseline",C6,untouched,0.0,20,-0.08297187765968324,True,no,
+"Tampere hPSC, baseline",C6,untouched,0.0,40,-0.10004926927919866,True,no,
+"Tampere hPSC, baseline",C7,A,0.0,20,-0.09454884960875583,True,no,1.5
+"Tampere hPSC, baseline",C7,A,0.0,40,-0.05262598518703682,True,no,1.5
+"Tampere hPSC, baseline",C7,B,0.2,20,-0.04437006880485034,True,no,1.5
+"Tampere hPSC, baseline",C7,B,0.2,40,0.059885312536042234,True,yes,1.5
+"Tampere hPSC, baseline",C7,B,0.4,20,0.08411035209244216,True,yes,1.5
+"Tampere hPSC, baseline",C7,B,0.4,40,0.323992352096928,True,yes,1.5
+"Tampere hPSC, baseline",C7,C,0.2,20,-0.037358451516960434,True,no,1.5
+"Tampere hPSC, baseline",C7,C,0.2,40,0.05946501961193523,True,yes,1.5
+"Tampere hPSC, baseline",C7,C,0.4,20,0.053269340727482295,True,yes,1.5
+"Tampere hPSC, baseline",C7,C,0.4,40,0.2901666045260608,True,yes,1.5
+"Tampere hPSC, baseline",C7,untouched,0.0,20,-0.09772493413503214,True,no,
+"Tampere hPSC, baseline",C7,untouched,0.0,40,-0.0644921596056944,True,no,
+"Tampere hPSC, baseline",C8,A,0.0,20,-0.09814817124692818,True,no,1.0
+"Tampere hPSC, baseline",C8,A,0.0,40,-0.12012072073901553,True,no,1.0
+"Tampere hPSC, baseline",C8,B,0.2,20,-0.035701195987141165,True,no,1.0
+"Tampere hPSC, baseline",C8,B,0.2,40,0.045101673695344346,True,yes,1.0
+"Tampere hPSC, baseline",C8,B,0.4,20,0.09243391712120991,True,yes,1.0
+"Tampere hPSC, baseline",C8,B,0.4,40,0.23567125996109528,True,yes,1.0
+"Tampere hPSC, baseline",C8,C,0.2,20,-0.03120899054603013,True,no,1.0
+"Tampere hPSC, baseline",C8,C,0.2,40,0.0583866133865297,True,yes,1.0
+"Tampere hPSC, baseline",C8,C,0.4,20,0.04988469271176796,True,yes,1.0
+"Tampere hPSC, baseline",C8,C,0.4,40,0.21948064369905418,True,yes,1.0
+"Tampere hPSC, baseline",C8,untouched,0.0,20,-0.08533626563630657,True,no,
+"Tampere hPSC, baseline",C8,untouched,0.0,40,-0.12583253161245733,True,no,
+"Tampere hPSC, baseline",D5,A,0.0,20,-0.09610363000668523,True,no,1.5
+"Tampere hPSC, baseline",D5,A,0.0,40,-0.15663542673215833,True,no,1.5
+"Tampere hPSC, baseline",D5,B,0.2,20,-0.021199304632368937,True,no,1.5
+"Tampere hPSC, baseline",D5,B,0.2,40,0.04040084776005454,True,yes,1.5
+"Tampere hPSC, baseline",D5,B,0.4,20,0.07746342026293568,True,yes,1.5
+"Tampere hPSC, baseline",D5,B,0.4,40,0.29328270156921205,True,yes,1.5
+"Tampere hPSC, baseline",D5,C,0.2,20,-0.02988094921213552,True,no,1.5
+"Tampere hPSC, baseline",D5,C,0.2,40,0.06850740910419018,True,yes,1.5
+"Tampere hPSC, baseline",D5,C,0.4,20,0.07095808049407393,True,yes,1.5
+"Tampere hPSC, baseline",D5,C,0.4,40,0.2613258956824739,True,yes,1.5
+"Tampere hPSC, baseline",D5,untouched,0.0,20,-0.1061371375263576,True,no,
+"Tampere hPSC, baseline",D5,untouched,0.0,40,-0.15262895326522355,True,no,
+"Tampere hPSC, baseline",D6,A,0.0,20,-0.10573169388722448,True,no,1.5
+"Tampere hPSC, baseline",D6,A,0.0,40,-0.12988569915847298,True,no,1.5
+"Tampere hPSC, baseline",D6,B,0.2,20,0.009620433485310692,True,yes,1.5
+"Tampere hPSC, baseline",D6,B,0.2,40,0.10685568402181356,True,yes,1.5
+"Tampere hPSC, baseline",D6,B,0.4,20,0.15332654629591613,True,yes,1.5
+"Tampere hPSC, baseline",D6,B,0.4,40,0.39235817422554453,True,yes,1.5
+"Tampere hPSC, baseline",D6,C,0.2,20,-0.008264906434673203,True,no,1.5
+"Tampere hPSC, baseline",D6,C,0.2,40,0.06949088762134048,True,yes,1.5
+"Tampere hPSC, baseline",D6,C,0.4,20,0.17076905781399349,True,yes,1.5
+"Tampere hPSC, baseline",D6,C,0.4,40,0.40024308304840006,True,yes,1.5
+"Tampere hPSC, baseline",D6,untouched,0.0,20,-0.07592398118728257,True,no,
+"Tampere hPSC, baseline",D6,untouched,0.0,40,-0.11586599210925624,True,no,
+"Tampere hPSC, baseline",D7,A,0.0,20,-0.08611991583302822,True,no,1.0
+"Tampere hPSC, baseline",D7,A,0.0,40,-0.11499333268403086,True,no,1.0
+"Tampere hPSC, baseline",D7,B,0.2,20,-0.0026498378951449186,True,no,1.0
+"Tampere hPSC, baseline",D7,B,0.2,40,0.03776352756259055,True,yes,1.0
+"Tampere hPSC, baseline",D7,B,0.4,20,0.1269393436378667,True,yes,1.0
+"Tampere hPSC, baseline",D7,B,0.4,40,0.2963393207465206,True,yes,1.0
+"Tampere hPSC, baseline",D7,C,0.2,20,-0.004182939282979942,True,no,1.0
+"Tampere hPSC, baseline",D7,C,0.2,40,0.04322225369039184,True,yes,1.0
+"Tampere hPSC, baseline",D7,C,0.4,20,0.108265888360356,True,yes,1.0
+"Tampere hPSC, baseline",D7,C,0.4,40,0.25139620141775754,True,yes,1.0
+"Tampere hPSC, baseline",D7,untouched,0.0,20,-0.0875591384422867,True,no,
+"Tampere hPSC, baseline",D7,untouched,0.0,40,-0.10599582590612738,True,no,
+"Tampere hPSC, baseline",D8,A,0.0,20,-0.09891872371432028,True,no,2.0
+"Tampere hPSC, baseline",D8,A,0.0,40,-0.1153979930067959,True,no,2.0
+"Tampere hPSC, baseline",D8,B,0.2,20,-0.02757109602579627,True,no,2.0
+"Tampere hPSC, baseline",D8,B,0.2,40,0.028669851308966626,True,yes,2.0
+"Tampere hPSC, baseline",D8,B,0.4,20,0.08502393139426362,True,yes,2.0
+"Tampere hPSC, baseline",D8,B,0.4,40,0.32473114533713043,True,yes,2.0
+"Tampere hPSC, baseline",D8,C,0.2,20,-0.029386156821677667,True,no,2.0
+"Tampere hPSC, baseline",D8,C,0.2,40,0.04253835383708221,True,yes,2.0
+"Tampere hPSC, baseline",D8,C,0.4,20,0.10432374027135527,True,yes,2.0
+"Tampere hPSC, baseline",D8,C,0.4,40,0.33881815585843145,True,yes,2.0
+"Tampere hPSC, baseline",D8,untouched,0.0,20,-0.11927531592205284,True,no,
+"Tampere hPSC, baseline",D8,untouched,0.0,40,-0.1468771651681947,True,no,
+"Tampere hPSC, baseline",E5,A,0.0,20,-0.09314633487713372,True,no,1.5
+"Tampere hPSC, baseline",E5,A,0.0,40,-0.08074471601583247,True,no,1.5
+"Tampere hPSC, baseline",E5,B,0.2,20,-0.0033950915144038696,True,no,1.5
+"Tampere hPSC, baseline",E5,B,0.2,40,0.06333888482256883,True,yes,1.5
+"Tampere hPSC, baseline",E5,B,0.4,20,0.16889217381521815,True,yes,1.5
+"Tampere hPSC, baseline",E5,B,0.4,40,0.41351044186477837,True,yes,1.5
+"Tampere hPSC, baseline",E5,C,0.2,20,-0.0172341548529234,True,no,1.5
+"Tampere hPSC, baseline",E5,C,0.2,40,0.11052396566992478,True,yes,1.5
+"Tampere hPSC, baseline",E5,C,0.4,20,0.1480518167715133,True,yes,1.5
+"Tampere hPSC, baseline",E5,C,0.4,40,0.37646551380426185,True,yes,1.5
+"Tampere hPSC, baseline",E5,untouched,0.0,20,-0.10672988615425846,True,no,
+"Tampere hPSC, baseline",E5,untouched,0.0,40,-0.09190908299649636,True,no,
+"Tampere hPSC, baseline",E6,A,0.0,20,-0.10507110490597737,True,no,1.0
+"Tampere hPSC, baseline",E6,A,0.0,40,-0.12452893607097662,True,no,1.0
+"Tampere hPSC, baseline",E6,B,0.2,20,-0.003932183893764957,True,no,1.0
+"Tampere hPSC, baseline",E6,B,0.2,40,0.09309332341725796,True,yes,1.0
+"Tampere hPSC, baseline",E6,B,0.4,20,0.19487118792624952,True,yes,1.0
+"Tampere hPSC, baseline",E6,B,0.4,40,0.2837385168575153,True,yes,1.0
+"Tampere hPSC, baseline",E6,C,0.2,20,-0.014280840359181785,True,no,1.0
+"Tampere hPSC, baseline",E6,C,0.2,40,0.01036388234135091,True,yes,1.0
+"Tampere hPSC, baseline",E6,C,0.4,20,0.13619751663539165,True,yes,1.0
+"Tampere hPSC, baseline",E6,C,0.4,40,0.28669910536752685,True,yes,1.0
+"Tampere hPSC, baseline",E6,untouched,0.0,20,-0.09124744843996745,True,no,
+"Tampere hPSC, baseline",E6,untouched,0.0,40,-0.1851550298163735,True,no,
+"Tampere hPSC, baseline",E7,A,0.0,20,-0.13383413971142005,True,no,1.5
+"Tampere hPSC, baseline",E7,A,0.0,40,-0.0876834766477306,True,no,1.5
+"Tampere hPSC, baseline",E7,B,0.2,20,-0.0593166793056118,True,no,1.5
+"Tampere hPSC, baseline",E7,B,0.2,40,0.09617869926909905,True,yes,1.5
+"Tampere hPSC, baseline",E7,B,0.4,20,0.061012249656407,True,yes,1.5
+"Tampere hPSC, baseline",E7,B,0.4,40,0.33487965357760796,True,yes,1.5
+"Tampere hPSC, baseline",E7,C,0.2,20,-0.04011217963200325,True,no,1.5
+"Tampere hPSC, baseline",E7,C,0.2,40,0.048039368880418654,True,yes,1.5
+"Tampere hPSC, baseline",E7,C,0.4,20,0.07202996283809543,True,yes,1.5
+"Tampere hPSC, baseline",E7,C,0.4,40,0.3214129528266031,True,yes,1.5
+"Tampere hPSC, baseline",E7,untouched,0.0,20,-0.11576419886213332,True,no,
+"Tampere hPSC, baseline",E7,untouched,0.0,40,-0.1650165787333689,True,no,
+"Tampere hPSC, baseline",E8,A,0.0,20,-0.08697347732053384,True,no,2.0
+"Tampere hPSC, baseline",E8,A,0.0,40,-0.08991061543656298,True,no,2.0
+"Tampere hPSC, baseline",E8,B,0.2,20,-0.028637496256366274,True,no,2.0
+"Tampere hPSC, baseline",E8,B,0.2,40,0.11184563304154238,True,yes,2.0
+"Tampere hPSC, baseline",E8,B,0.4,20,0.10946769670994994,True,yes,2.0
+"Tampere hPSC, baseline",E8,B,0.4,40,0.4055391047181537,True,yes,2.0
+"Tampere hPSC, baseline",E8,C,0.2,20,-0.011016357062015342,True,no,2.0
+"Tampere hPSC, baseline",E8,C,0.2,40,0.07553067262792662,True,yes,2.0
+"Tampere hPSC, baseline",E8,C,0.4,20,0.09857811992712379,True,yes,2.0
+"Tampere hPSC, baseline",E8,C,0.4,40,0.36587140002223084,True,yes,2.0
+"Tampere hPSC, baseline",E8,untouched,0.0,20,-0.10098338882642545,True,no,
+"Tampere hPSC, baseline",E8,untouched,0.0,40,-0.1371693528609334,True,no,
+"Tampere hPSC, baseline",F5,A,0.0,20,-0.07025763092107241,True,no,1.0
+"Tampere hPSC, baseline",F5,A,0.0,40,-0.03191857246686622,True,no,1.0
+"Tampere hPSC, baseline",F5,B,0.2,20,-0.04354267160382333,True,no,1.0
+"Tampere hPSC, baseline",F5,B,0.2,40,-0.002724791329021925,True,no,1.0
+"Tampere hPSC, baseline",F5,B,0.4,20,0.12072634376097341,True,yes,1.0
+"Tampere hPSC, baseline",F5,B,0.4,40,0.3018327331947444,True,yes,1.0
+"Tampere hPSC, baseline",F5,C,0.2,20,-0.012290006186789104,True,no,1.0
+"Tampere hPSC, baseline",F5,C,0.2,40,0.10407019039572374,True,yes,1.0
+"Tampere hPSC, baseline",F5,C,0.4,20,0.08134925727782183,True,yes,1.0
+"Tampere hPSC, baseline",F5,C,0.4,40,0.2898121742469947,True,yes,1.0
+"Tampere hPSC, baseline",F5,untouched,0.0,20,-0.07564630454002866,True,no,
+"Tampere hPSC, baseline",F5,untouched,0.0,40,-0.183632902083759,True,no,
+"Tampere hPSC, baseline",F6,A,0.0,20,-0.09437881881741268,True,no,0.5
+"Tampere hPSC, baseline",F6,A,0.0,40,-0.08094955194135647,True,no,0.5
+"Tampere hPSC, baseline",F6,B,0.2,20,-0.003770240977537087,True,no,0.5
+"Tampere hPSC, baseline",F6,B,0.2,40,-0.010217466966665506,True,no,0.5
+"Tampere hPSC, baseline",F6,B,0.4,20,0.09409164703381231,True,yes,0.5
+"Tampere hPSC, baseline",F6,B,0.4,40,0.16755553203362933,True,yes,0.5
+"Tampere hPSC, baseline",F6,C,0.2,20,-0.0282118332091231,True,no,0.5
+"Tampere hPSC, baseline",F6,C,0.2,40,0.020347493367444985,True,yes,0.5
+"Tampere hPSC, baseline",F6,C,0.4,20,0.09681071526324875,True,yes,0.5
+"Tampere hPSC, baseline",F6,C,0.4,40,0.16083733488805918,True,yes,0.5
+"Tampere hPSC, baseline",F6,untouched,0.0,20,-0.08989180310730603,True,no,
+"Tampere hPSC, baseline",F6,untouched,0.0,40,-0.2428455397610165,True,no,
+"Tampere hPSC, baseline",F7,A,0.0,20,,False,abstain,0.5
+"Tampere hPSC, baseline",F7,A,0.0,40,,False,abstain,0.5
+"Tampere hPSC, baseline",F7,B,0.2,20,,False,abstain,0.5
+"Tampere hPSC, baseline",F7,B,0.2,40,,False,abstain,0.5
+"Tampere hPSC, baseline",F7,B,0.4,20,,False,abstain,0.5
+"Tampere hPSC, baseline",F7,B,0.4,40,,False,abstain,0.5
+"Tampere hPSC, baseline",F7,C,0.2,20,,False,abstain,0.5
+"Tampere hPSC, baseline",F7,C,0.2,40,,False,abstain,0.5
+"Tampere hPSC, baseline",F7,C,0.4,20,,False,abstain,0.5
+"Tampere hPSC, baseline",F7,C,0.4,40,,False,abstain,0.5
+"Tampere hPSC, baseline",F7,untouched,0.0,20,,False,abstain,
+"Tampere hPSC, baseline",F7,untouched,0.0,40,,False,abstain,
+"Tampere hPSC, baseline",F8,A,0.0,20,-0.12134911733950737,True,no,1.0
+"Tampere hPSC, baseline",F8,A,0.0,40,-0.1442602197070636,True,no,1.0
+"Tampere hPSC, baseline",F8,B,0.2,20,-0.059497994912662264,True,no,1.0
+"Tampere hPSC, baseline",F8,B,0.2,40,0.030051326395435174,True,yes,1.0
+"Tampere hPSC, baseline",F8,B,0.4,20,0.06921845977544092,True,yes,1.0
+"Tampere hPSC, baseline",F8,B,0.4,40,0.2705120233528991,True,yes,1.0
+"Tampere hPSC, baseline",F8,C,0.2,20,-0.04683799755084406,True,no,1.0
+"Tampere hPSC, baseline",F8,C,0.2,40,0.01558005585436692,True,yes,1.0
+"Tampere hPSC, baseline",F8,C,0.4,20,0.041304348050933276,True,yes,1.0
+"Tampere hPSC, baseline",F8,C,0.4,40,0.28247832637588466,True,yes,1.0
+"Tampere hPSC, baseline",F8,untouched,0.0,20,-0.1474116606130139,True,no,
+"Tampere hPSC, baseline",F8,untouched,0.0,40,-0.2103774902108615,True,no,

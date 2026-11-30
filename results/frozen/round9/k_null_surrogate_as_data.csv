@@ -1,0 +1,453 @@
+group,unit,swap,sigma_ms,status,O segments late,E native late,native: late
+"mouse 1, control",17|A1,0,20,ok,616.0,620.25,as expected
+"mouse 1, control",17|A1,0,40,ok,257.0,256.6,as expected
+"mouse 1, control",17|A1,1,20,ok,772.0,768.395,as expected
+"mouse 1, control",17|A1,1,40,ok,306.0,297.18,as expected
+"mouse 1, bicuculline",17|A2,0,20,ok,236.0,242.48,as expected
+"mouse 1, bicuculline",17|A2,0,40,ok,51.0,58.04,as expected
+"mouse 1, bicuculline",17|A2,1,20,ok,228.0,216.31,as expected
+"mouse 1, bicuculline",17|A2,1,40,ok,41.0,47.67,fewer
+"mouse 1, bicuculline",17|A3,0,20,ok,133.0,139.36,as expected
+"mouse 1, bicuculline",17|A3,0,40,ok,50.0,49.765,as expected
+"mouse 1, bicuculline",17|A3,1,20,ok,126.0,118.12,as expected
+"mouse 1, bicuculline",17|A3,1,40,ok,9.0,7.025,not scorable
+"mouse 1, bicuculline",17|A4,0,20,ok,175.0,182.7,as expected
+"mouse 1, bicuculline",17|A4,0,40,ok,37.0,36.995,as expected
+"mouse 1, bicuculline",17|A4,1,20,ok,183.0,179.37,as expected
+"mouse 1, bicuculline",17|A4,1,40,ok,27.0,29.545,as expected
+"mouse 1, bicuculline",17|A5,0,20,ok,211.0,210.735,as expected
+"mouse 1, bicuculline",17|A5,0,40,ok,29.0,31.21,as expected
+"mouse 1, bicuculline",17|A5,1,20,ok,234.0,223.36,as expected
+"mouse 1, bicuculline",17|A5,1,40,ok,44.0,49.205,as expected
+"mouse 1, bicuculline",17|A6,0,20,ok,1228.0,1170.505,as expected
+"mouse 1, bicuculline",17|A6,0,40,ok,301.0,284.01,as expected
+"mouse 1, bicuculline",17|A6,1,20,ok,1313.0,1249.755,as expected
+"mouse 1, bicuculline",17|A6,1,40,ok,322.0,282.215,more
+"mouse 1, control",17|B1,0,20,ok,28.0,21.535,as expected
+"mouse 1, control",17|B1,0,40,ok,10.0,8.405,as expected
+"mouse 1, control",17|B1,1,20,ok,18.0,19.365,as expected
+"mouse 1, control",17|B1,1,40,ok,5.0,7.975,not scorable
+"mouse 1, bicuculline",17|B2,0,20,ok,139.0,129.695,as expected
+"mouse 1, bicuculline",17|B2,0,40,ok,6.0,10.01,as expected
+"mouse 1, bicuculline",17|B2,1,20,ok,126.0,132.855,as expected
+"mouse 1, bicuculline",17|B2,1,40,ok,1.0,5.275,not scorable
+"mouse 1, bicuculline",17|B3,0,20,ok,104.0,111.64,as expected
+"mouse 1, bicuculline",17|B3,0,40,ok,9.0,9.685,not scorable
+"mouse 1, bicuculline",17|B3,1,20,ok,121.0,112.95,as expected
+"mouse 1, bicuculline",17|B3,1,40,ok,6.0,10.595,fewer
+"mouse 1, bicuculline",17|B4,0,20,ok,256.0,251.86,as expected
+"mouse 1, bicuculline",17|B4,0,40,ok,25.0,26.44,as expected
+"mouse 1, bicuculline",17|B4,1,20,ok,207.0,206.415,as expected
+"mouse 1, bicuculline",17|B4,1,40,ok,17.0,23.26,as expected
+"mouse 1, bicuculline",17|B5,0,20,ok,598.0,604.265,as expected
+"mouse 1, bicuculline",17|B5,0,40,ok,59.0,61.51,as expected
+"mouse 1, bicuculline",17|B5,1,20,ok,565.0,546.005,as expected
+"mouse 1, bicuculline",17|B5,1,40,ok,56.0,63.135,as expected
+"mouse 1, bicuculline",17|B6,0,20,ok,627.0,577.8,as expected
+"mouse 1, bicuculline",17|B6,0,40,ok,113.0,108.97,as expected
+"mouse 1, bicuculline",17|B6,1,20,ok,596.0,566.355,as expected
+"mouse 1, bicuculline",17|B6,1,40,ok,120.0,110.9,as expected
+"mouse 1, control",17|C1,0,20,ok,152.0,170.63,as expected
+"mouse 1, control",17|C1,0,40,ok,24.0,26.0,as expected
+"mouse 1, control",17|C1,1,20,ok,125.0,134.445,as expected
+"mouse 1, control",17|C1,1,40,ok,53.0,57.86,as expected
+"mouse 1, control",17|C2,0,20,ok,457.0,440.24,as expected
+"mouse 1, control",17|C2,0,40,ok,96.0,99.15,as expected
+"mouse 1, control",17|C2,1,20,ok,580.0,565.525,as expected
+"mouse 1, control",17|C2,1,40,ok,136.0,139.035,as expected
+"mouse 1, control",17|C3,0,20,ok,486.0,460.98,as expected
+"mouse 1, control",17|C3,0,40,ok,196.0,200.88,as expected
+"mouse 1, control",17|C3,1,20,ok,566.0,587.99,as expected
+"mouse 1, control",17|C3,1,40,ok,304.0,312.995,as expected
+"mouse 1, control",17|C4,0,20,ok,124.0,132.705,as expected
+"mouse 1, control",17|C4,0,40,ok,8.0,6.17,not scorable
+"mouse 1, control",17|C4,1,20,ok,135.0,128.32,as expected
+"mouse 1, control",17|C4,1,40,ok,4.0,4.16,not scorable
+"mouse 1, control",17|C5,0,20,ok,520.0,511.03,as expected
+"mouse 1, control",17|C5,0,40,ok,126.0,127.595,as expected
+"mouse 1, control",17|C5,1,20,ok,528.0,531.88,as expected
+"mouse 1, control",17|C5,1,40,ok,128.0,133.025,as expected
+"mouse 1, control",17|C6,0,20,ok,1095.0,1135.605,as expected
+"mouse 1, control",17|C6,0,40,ok,514.0,526.31,as expected
+"mouse 1, control",17|C6,1,20,ok,994.0,1053.305,as expected
+"mouse 1, control",17|C6,1,40,ok,470.0,490.565,as expected
+"mouse 1, control",17|D1,0,20,ok,125.0,122.23,as expected
+"mouse 1, control",17|D1,0,40,ok,46.0,41.47,as expected
+"mouse 1, control",17|D1,1,20,ok,149.0,128.15,more
+"mouse 1, control",17|D1,1,40,ok,51.0,52.18,as expected
+"mouse 1, control",17|D2,0,20,ok,185.0,182.425,as expected
+"mouse 1, control",17|D2,0,40,ok,71.0,70.64,as expected
+"mouse 1, control",17|D2,1,20,ok,191.0,193.635,as expected
+"mouse 1, control",17|D2,1,40,ok,72.0,70.95,as expected
+"mouse 1, control",17|D3,0,20,ok,100.0,104.295,as expected
+"mouse 1, control",17|D3,0,40,ok,39.0,43.51,as expected
+"mouse 1, control",17|D3,1,20,ok,119.0,117.49,as expected
+"mouse 1, control",17|D3,1,40,ok,42.0,44.495,as expected
+"mouse 1, control",17|D4,0,20,ok,286.0,272.12,as expected
+"mouse 1, control",17|D4,0,40,ok,11.0,7.41,as expected
+"mouse 1, control",17|D4,1,20,ok,260.0,261.25,as expected
+"mouse 1, control",17|D4,1,40,ok,8.0,7.8,not scorable
+"mouse 1, control",17|D5,0,20,ok,1316.0,1362.895,as expected
+"mouse 1, control",17|D5,0,40,ok,595.0,615.21,as expected
+"mouse 1, control",17|D5,1,20,ok,1715.0,1739.23,as expected
+"mouse 1, control",17|D5,1,40,ok,778.0,785.705,as expected
+"mouse 1, control",17|D6,0,20,ok,583.0,627.875,as expected
+"mouse 1, control",17|D6,0,40,ok,211.0,219.69,as expected
+"mouse 1, control",17|D6,1,20,ok,567.0,578.605,as expected
+"mouse 1, control",17|D6,1,40,ok,232.0,241.955,as expected
+"mouse 2, control",18|A1,0,20,ok,132.0,147.405,as expected
+"mouse 2, control",18|A1,0,40,ok,4.0,3.61,not scorable
+"mouse 2, control",18|A1,1,20,ok,180.0,177.945,as expected
+"mouse 2, control",18|A1,1,40,ok,2.0,3.705,not scorable
+"mouse 2, bicuculline",18|A2,0,20,ok,753.0,733.045,as expected
+"mouse 2, bicuculline",18|A2,0,40,ok,391.0,364.82,as expected
+"mouse 2, bicuculline",18|A2,1,20,ok,795.0,764.89,as expected
+"mouse 2, bicuculline",18|A2,1,40,ok,334.0,318.795,as expected
+"mouse 2, bicuculline",18|A3,0,20,ok,856.0,820.665,as expected
+"mouse 2, bicuculline",18|A3,0,40,ok,392.0,361.895,as expected
+"mouse 2, bicuculline",18|A3,1,20,ok,773.0,757.475,as expected
+"mouse 2, bicuculline",18|A3,1,40,ok,323.0,307.78,as expected
+"mouse 2, bicuculline",18|A4,0,20,ok,408.0,393.055,as expected
+"mouse 2, bicuculline",18|A4,0,40,ok,100.0,102.245,as expected
+"mouse 2, bicuculline",18|A4,1,20,ok,463.0,446.875,as expected
+"mouse 2, bicuculline",18|A4,1,40,ok,122.0,113.82,as expected
+"mouse 2, bicuculline",18|A5,0,20,ok,676.0,678.83,as expected
+"mouse 2, bicuculline",18|A5,0,40,ok,308.0,311.075,as expected
+"mouse 2, bicuculline",18|A5,1,20,ok,544.0,553.99,as expected
+"mouse 2, bicuculline",18|A5,1,40,ok,263.0,268.67,as expected
+"mouse 2, bicuculline",18|A6,0,20,ok,454.0,449.9,as expected
+"mouse 2, bicuculline",18|A6,0,40,ok,230.0,218.55,as expected
+"mouse 2, bicuculline",18|A6,1,20,ok,478.0,452.265,as expected
+"mouse 2, bicuculline",18|A6,1,40,ok,238.0,226.45,as expected
+"mouse 2, control",18|B1,0,20,ok,88.0,95.99,as expected
+"mouse 2, control",18|B1,0,40,ok,2.0,2.34,not scorable
+"mouse 2, control",18|B1,1,20,ok,23.0,24.61,as expected
+"mouse 2, control",18|B1,1,40,ok,0.0,0.05,not scorable
+"mouse 2, bicuculline",18|B2,0,20,ok,72.0,75.665,as expected
+"mouse 2, bicuculline",18|B2,0,40,ok,6.0,3.56,not scorable
+"mouse 2, bicuculline",18|B2,1,20,ok,37.0,34.58,as expected
+"mouse 2, bicuculline",18|B2,1,40,ok,0.0,0.115,not scorable
+"mouse 2, bicuculline",18|B3,0,20,ok,50.0,54.11,as expected
+"mouse 2, bicuculline",18|B3,0,40,ok,2.0,2.365,not scorable
+"mouse 2, bicuculline",18|B3,1,20,ok,63.0,47.37,more
+"mouse 2, bicuculline",18|B3,1,40,ok,3.0,2.985,not scorable
+"mouse 2, bicuculline",18|B4,0,20,ok,37.0,40.24,as expected
+"mouse 2, bicuculline",18|B4,0,40,ok,1.0,0.415,not scorable
+"mouse 2, bicuculline",18|B4,1,20,ok,62.0,60.005,as expected
+"mouse 2, bicuculline",18|B4,1,40,ok,3.0,2.72,not scorable
+"mouse 2, bicuculline",18|B5,0,20,ok,95.0,92.095,as expected
+"mouse 2, bicuculline",18|B5,0,40,ok,1.0,0.795,not scorable
+"mouse 2, bicuculline",18|B5,1,20,ok,117.0,117.25,as expected
+"mouse 2, bicuculline",18|B5,1,40,ok,4.0,1.595,not scorable
+"mouse 2, bicuculline",18|B6,0,20,ok,684.0,674.99,as expected
+"mouse 2, bicuculline",18|B6,0,40,ok,232.0,232.525,as expected
+"mouse 2, bicuculline",18|B6,1,20,ok,658.0,638.335,as expected
+"mouse 2, bicuculline",18|B6,1,40,ok,223.0,223.32,as expected
+"mouse 2, control",18|C1,0,20,ok,22.0,24.625,as expected
+"mouse 2, control",18|C1,0,40,ok,14.0,14.255,as expected
+"mouse 2, control",18|C1,1,20,ok,30.0,34.105,as expected
+"mouse 2, control",18|C1,1,40,ok,13.0,16.32,as expected
+"mouse 2, control",18|C2,0,20,ok,36.0,36.18,as expected
+"mouse 2, control",18|C2,0,40,ok,0.0,2.4,not scorable
+"mouse 2, control",18|C2,1,20,ok,74.0,66.115,as expected
+"mouse 2, control",18|C2,1,40,ok,25.0,23.955,as expected
+"mouse 2, control",18|C3,0,20,ok,52.0,49.815,as expected
+"mouse 2, control",18|C3,0,40,ok,23.0,25.15,as expected
+"mouse 2, control",18|C3,1,20,ok,30.0,29.295,as expected
+"mouse 2, control",18|C3,1,40,ok,12.0,13.63,as expected
+"mouse 2, control",18|C4,0,20,ok,32.0,31.28,as expected
+"mouse 2, control",18|C4,0,40,ok,23.0,21.85,as expected
+"mouse 2, control",18|C4,1,20,ok,34.0,33.8,as expected
+"mouse 2, control",18|C4,1,40,ok,23.0,25.07,as expected
+"mouse 2, control",18|C5,0,20,ok,101.0,106.22,as expected
+"mouse 2, control",18|C5,0,40,ok,79.0,80.135,as expected
+"mouse 2, control",18|C5,1,20,ok,114.0,115.69,as expected
+"mouse 2, control",18|C5,1,40,ok,79.0,80.75,as expected
+"mouse 2, control",18|C6,0,20,ok,13.0,9.875,as expected
+"mouse 2, control",18|C6,0,40,ok,13.0,7.065,more
+"mouse 2, control",18|C6,1,20,ok,21.0,21.635,as expected
+"mouse 2, control",18|C6,1,40,ok,19.0,17.75,as expected
+"mouse 2, control",18|D1,0,20,ok,97.0,89.285,as expected
+"mouse 2, control",18|D1,0,40,ok,2.0,1.395,not scorable
+"mouse 2, control",18|D1,1,20,ok,66.0,66.0,as expected
+"mouse 2, control",18|D1,1,40,ok,4.0,1.275,not scorable
+"mouse 2, control",18|D2,0,20,ok,2.0,5.045,not scorable
+"mouse 2, control",18|D2,0,40,ok,0.0,0.055,not scorable
+"mouse 2, control",18|D2,1,20,ok,16.0,13.185,as expected
+"mouse 2, control",18|D2,1,40,ok,3.0,2.485,not scorable
+"mouse 2, control",18|D3,0,20,ok,1.0,1.075,not scorable
+"mouse 2, control",18|D3,0,40,ok,0.0,0.0,not scorable
+"mouse 2, control",18|D3,1,20,ok,0.0,0.0,not scorable
+"mouse 2, control",18|D3,1,40,ok,0.0,0.0,not scorable
+"mouse 2, control",18|D4,0,20,ok,41.0,44.645,as expected
+"mouse 2, control",18|D4,0,40,ok,35.0,36.345,as expected
+"mouse 2, control",18|D4,1,20,ok,57.0,61.88,as expected
+"mouse 2, control",18|D4,1,40,ok,46.0,50.555,as expected
+"mouse 2, control",18|D5,0,20,ok,9.0,9.47,not scorable
+"mouse 2, control",18|D5,0,40,ok,8.0,7.065,not scorable
+"mouse 2, control",18|D5,1,20,ok,4.0,2.44,not scorable
+"mouse 2, control",18|D5,1,40,ok,3.0,2.135,not scorable
+"mouse 2, control",18|D6,0,20,ok,16.0,13.34,as expected
+"mouse 2, control",18|D6,0,40,ok,0.0,0.0,not scorable
+"mouse 2, control",18|D6,1,20,ok,1.0,2.125,not scorable
+"mouse 2, control",18|D6,1,40,ok,0.0,0.0,not scorable
+"hPSC, baseline (all wells)",hpsc|A5,0,20,ok,417.0,426.005,as expected
+"hPSC, baseline (all wells)",hpsc|A5,0,40,ok,87.0,94.835,as expected
+"hPSC, baseline (all wells)",hpsc|A5,1,20,ok,463.0,478.54,as expected
+"hPSC, baseline (all wells)",hpsc|A5,1,40,ok,94.0,103.645,as expected
+"hPSC, after gabazine",hpsc|A5,0,20,ok,581.0,587.99,as expected
+"hPSC, after gabazine",hpsc|A5,0,40,ok,132.0,142.925,as expected
+"hPSC, after gabazine",hpsc|A5,1,20,ok,580.0,584.16,as expected
+"hPSC, after gabazine",hpsc|A5,1,40,ok,155.0,140.005,more
+"hPSC, baseline (all wells)",hpsc|A6,0,20,ok,324.0,312.94,as expected
+"hPSC, baseline (all wells)",hpsc|A6,0,40,ok,65.0,68.78,as expected
+"hPSC, baseline (all wells)",hpsc|A6,1,20,ok,655.0,661.955,as expected
+"hPSC, baseline (all wells)",hpsc|A6,1,40,ok,162.0,159.09,as expected
+"hPSC, after gabazine",hpsc|A6,0,20,ok,541.0,544.765,as expected
+"hPSC, after gabazine",hpsc|A6,0,40,ok,121.0,129.71,as expected
+"hPSC, after gabazine",hpsc|A6,1,20,ok,672.0,673.645,as expected
+"hPSC, after gabazine",hpsc|A6,1,40,ok,158.0,168.15,as expected
+"hPSC, baseline (all wells)",hpsc|A7,0,20,ok,103.0,100.315,as expected
+"hPSC, baseline (all wells)",hpsc|A7,0,40,ok,18.0,19.255,as expected
+"hPSC, baseline (all wells)",hpsc|A7,1,20,ok,679.0,670.75,as expected
+"hPSC, baseline (all wells)",hpsc|A7,1,40,ok,130.0,143.18,as expected
+"hPSC, after gabazine",hpsc|A7,0,20,ok,420.0,429.415,as expected
+"hPSC, after gabazine",hpsc|A7,0,40,ok,98.0,96.26,as expected
+"hPSC, after gabazine",hpsc|A7,1,20,ok,904.0,919.835,as expected
+"hPSC, after gabazine",hpsc|A7,1,40,ok,227.0,224.565,as expected
+"hPSC, baseline (all wells)",hpsc|A8,0,20,ok,405.0,390.04,as expected
+"hPSC, baseline (all wells)",hpsc|A8,0,40,ok,89.0,82.635,as expected
+"hPSC, baseline (all wells)",hpsc|A8,1,20,ok,234.0,231.845,as expected
+"hPSC, baseline (all wells)",hpsc|A8,1,40,ok,57.0,54.665,as expected
+"hPSC, after gabazine",hpsc|A8,0,20,ok,584.0,610.1,as expected
+"hPSC, after gabazine",hpsc|A8,0,40,ok,137.0,145.54,as expected
+"hPSC, after gabazine",hpsc|A8,1,20,ok,435.0,445.645,as expected
+"hPSC, after gabazine",hpsc|A8,1,40,ok,99.0,97.305,as expected
+"hPSC, baseline (all wells)",hpsc|B5,0,20,ok,332.0,355.545,as expected
+"hPSC, baseline (all wells)",hpsc|B5,0,40,ok,123.0,122.4,as expected
+"hPSC, baseline (all wells)",hpsc|B5,1,20,ok,293.0,286.155,as expected
+"hPSC, baseline (all wells)",hpsc|B5,1,40,ok,110.0,100.77,as expected
+"hPSC, baseline (all wells)",hpsc|B6,0,20,ok,647.0,654.22,as expected
+"hPSC, baseline (all wells)",hpsc|B6,0,40,ok,129.0,140.325,as expected
+"hPSC, baseline (all wells)",hpsc|B6,1,20,ok,585.0,590.405,as expected
+"hPSC, baseline (all wells)",hpsc|B6,1,40,ok,135.0,145.9,as expected
+"hPSC, baseline (all wells)",hpsc|B7,0,20,ok,867.0,866.45,as expected
+"hPSC, baseline (all wells)",hpsc|B7,0,40,ok,209.0,209.34,as expected
+"hPSC, baseline (all wells)",hpsc|B7,1,20,ok,746.0,747.6,as expected
+"hPSC, baseline (all wells)",hpsc|B7,1,40,ok,141.0,154.315,as expected
+"hPSC, baseline (all wells)",hpsc|B8,0,20,ok,421.0,414.965,as expected
+"hPSC, baseline (all wells)",hpsc|B8,0,40,ok,86.0,89.43,as expected
+"hPSC, baseline (all wells)",hpsc|B8,1,20,ok,875.0,865.64,as expected
+"hPSC, baseline (all wells)",hpsc|B8,1,40,ok,214.0,205.52,as expected
+"hPSC, baseline (all wells)",hpsc|C5,0,20,ok,225.0,220.315,as expected
+"hPSC, baseline (all wells)",hpsc|C5,0,40,ok,65.0,64.33,as expected
+"hPSC, baseline (all wells)",hpsc|C5,1,20,ok,919.0,919.87,as expected
+"hPSC, baseline (all wells)",hpsc|C5,1,40,ok,245.0,255.25,as expected
+"hPSC, baseline (all wells)",hpsc|C6,0,20,ok,234.0,239.125,as expected
+"hPSC, baseline (all wells)",hpsc|C6,0,40,ok,59.0,61.055,as expected
+"hPSC, baseline (all wells)",hpsc|C6,1,20,ok,568.0,561.845,as expected
+"hPSC, baseline (all wells)",hpsc|C6,1,40,ok,118.0,122.85,as expected
+"hPSC, baseline (all wells)",hpsc|C7,0,20,ok,548.0,526.65,as expected
+"hPSC, baseline (all wells)",hpsc|C7,0,40,ok,129.0,124.535,as expected
+"hPSC, baseline (all wells)",hpsc|C7,1,20,ok,506.0,519.76,as expected
+"hPSC, baseline (all wells)",hpsc|C7,1,40,ok,109.0,117.525,as expected
+"hPSC, baseline (all wells)",hpsc|C8,0,20,ok,605.0,607.545,as expected
+"hPSC, baseline (all wells)",hpsc|C8,0,40,ok,121.0,132.74,as expected
+"hPSC, baseline (all wells)",hpsc|C8,1,20,ok,544.0,569.675,as expected
+"hPSC, baseline (all wells)",hpsc|C8,1,40,ok,120.0,119.72,as expected
+"hPSC, baseline (all wells)",hpsc|D5,0,20,ok,658.0,667.105,as expected
+"hPSC, baseline (all wells)",hpsc|D5,0,40,ok,152.0,159.885,as expected
+"hPSC, baseline (all wells)",hpsc|D5,1,20,ok,263.0,260.865,as expected
+"hPSC, baseline (all wells)",hpsc|D5,1,40,ok,63.0,67.105,as expected
+"hPSC, baseline (all wells)",hpsc|D6,0,20,ok,437.0,450.74,as expected
+"hPSC, baseline (all wells)",hpsc|D6,0,40,ok,108.0,104.46,as expected
+"hPSC, baseline (all wells)",hpsc|D6,1,20,ok,329.0,333.57,as expected
+"hPSC, baseline (all wells)",hpsc|D6,1,40,ok,75.0,78.705,as expected
+"hPSC, baseline (all wells)",hpsc|D7,0,20,ok,338.0,359.115,as expected
+"hPSC, baseline (all wells)",hpsc|D7,0,40,ok,89.0,92.31,as expected
+"hPSC, baseline (all wells)",hpsc|D7,1,20,ok,332.0,335.52,as expected
+"hPSC, baseline (all wells)",hpsc|D7,1,40,ok,83.0,85.425,as expected
+"hPSC, baseline (all wells)",hpsc|D8,0,20,ok,759.0,754.145,as expected
+"hPSC, baseline (all wells)",hpsc|D8,0,40,ok,185.0,185.36,as expected
+"hPSC, baseline (all wells)",hpsc|D8,1,20,ok,317.0,321.48,as expected
+"hPSC, baseline (all wells)",hpsc|D8,1,40,ok,75.0,77.745,as expected
+"hPSC, baseline (all wells)",hpsc|E5,0,20,ok,344.0,350.17,as expected
+"hPSC, baseline (all wells)",hpsc|E5,0,40,ok,85.0,87.27,as expected
+"hPSC, baseline (all wells)",hpsc|E5,1,20,ok,286.0,289.555,as expected
+"hPSC, baseline (all wells)",hpsc|E5,1,40,ok,80.0,77.235,as expected
+"hPSC, baseline (all wells)",hpsc|E6,0,20,ok,410.0,404.555,as expected
+"hPSC, baseline (all wells)",hpsc|E6,0,40,ok,85.0,88.66,as expected
+"hPSC, baseline (all wells)",hpsc|E6,1,20,ok,121.0,126.805,as expected
+"hPSC, baseline (all wells)",hpsc|E6,1,40,ok,39.0,34.425,as expected
+"hPSC, baseline (all wells)",hpsc|E7,0,20,ok,617.0,639.88,as expected
+"hPSC, baseline (all wells)",hpsc|E7,0,40,ok,157.0,158.955,as expected
+"hPSC, baseline (all wells)",hpsc|E7,1,20,ok,334.0,348.265,as expected
+"hPSC, baseline (all wells)",hpsc|E7,1,40,ok,86.0,79.895,as expected
+"hPSC, baseline (all wells)",hpsc|E8,0,20,ok,808.0,806.06,as expected
+"hPSC, baseline (all wells)",hpsc|E8,0,40,ok,185.0,192.175,as expected
+"hPSC, baseline (all wells)",hpsc|E8,1,20,ok,649.0,659.88,as expected
+"hPSC, baseline (all wells)",hpsc|E8,1,40,ok,144.0,143.22,as expected
+"hPSC, baseline (all wells)",hpsc|F5,0,20,ok,189.0,196.62,as expected
+"hPSC, baseline (all wells)",hpsc|F5,0,40,ok,49.0,52.69,as expected
+"hPSC, baseline (all wells)",hpsc|F5,1,20,ok,498.0,517.455,as expected
+"hPSC, baseline (all wells)",hpsc|F5,1,40,ok,110.0,108.01,as expected
+"hPSC, baseline (all wells)",hpsc|F6,0,20,ok,567.0,556.22,as expected
+"hPSC, baseline (all wells)",hpsc|F6,0,40,ok,146.0,123.94,more
+"hPSC, baseline (all wells)",hpsc|F6,1,20,ok,274.0,267.91,as expected
+"hPSC, baseline (all wells)",hpsc|F6,1,40,ok,54.0,48.48,as expected
+"hPSC, baseline (all wells)",hpsc|F7,0,20,ok,58.0,58.215,as expected
+"hPSC, baseline (all wells)",hpsc|F7,0,40,ok,3.0,4.935,not scorable
+"hPSC, baseline (all wells)",hpsc|F7,1,20,ok,2.0,0.755,not scorable
+"hPSC, baseline (all wells)",hpsc|F7,1,40,ok,0.0,0.005,not scorable
+"hPSC, baseline (all wells)",hpsc|F8,0,20,ok,668.0,689.96,as expected
+"hPSC, baseline (all wells)",hpsc|F8,0,40,ok,154.0,151.39,as expected
+"hPSC, baseline (all wells)",hpsc|F8,1,20,ok,194.0,204.18,as expected
+"hPSC, baseline (all wells)",hpsc|F8,1,40,ok,59.0,60.665,as expected
+"rat, baseline (all wells)",rat|A2,0,20,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|A2,0,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|A2,1,20,ok,0.0,0.02,not scorable
+"rat, baseline (all wells)",rat|A2,1,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|A3,0,20,ok,227.0,212.355,as expected
+"rat, baseline (all wells)",rat|A3,0,40,ok,98.0,97.45,as expected
+"rat, baseline (all wells)",rat|A3,1,20,ok,54.0,36.54,more
+"rat, baseline (all wells)",rat|A3,1,40,ok,8.0,5.02,not scorable
+"rat, baseline (all wells)",rat|A4,0,20,ok,0.0,0.745,not scorable
+"rat, baseline (all wells)",rat|A4,0,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|A4,1,20,ok,32.0,29.85,as expected
+"rat, baseline (all wells)",rat|A4,1,40,ok,3.0,2.505,not scorable
+"rat, baseline (all wells)",rat|A5,0,20,ok,22.0,21.005,as expected
+"rat, baseline (all wells)",rat|A5,0,40,ok,1.0,0.855,not scorable
+"rat, baseline (all wells)",rat|A5,1,20,ok,66.0,52.51,more
+"rat, baseline (all wells)",rat|A5,1,40,ok,4.0,1.935,not scorable
+"rat, baseline (all wells)",rat|A6,0,20,ok,35.0,30.48,as expected
+"rat, baseline (all wells)",rat|A6,0,40,ok,5.0,2.705,not scorable
+"rat, baseline (all wells)",rat|A6,1,20,ok,160.0,133.585,more
+"rat, baseline (all wells)",rat|A6,1,40,ok,32.0,23.96,more
+"rat, baseline (all wells)",rat|A7,0,20,ok,0.0,0.135,not scorable
+"rat, baseline (all wells)",rat|A7,0,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|A7,1,20,ok,1.0,0.115,not scorable
+"rat, baseline (all wells)",rat|A7,1,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|A8,0,20,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|A8,0,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|A8,1,20,ok,0.0,0.12,not scorable
+"rat, baseline (all wells)",rat|A8,1,40,ok,0.0,0.0,not scorable
+"rat, after gabazine",rat|A8,0,20,ok,0.0,0.015,not scorable
+"rat, after gabazine",rat|A8,0,40,ok,0.0,0.0,not scorable
+"rat, after gabazine",rat|A8,1,20,ok,11.0,11.585,as expected
+"rat, after gabazine",rat|A8,1,40,ok,5.0,4.61,not scorable
+"rat, baseline (all wells)",rat|B2,0,20,ok,12.0,14.22,as expected
+"rat, baseline (all wells)",rat|B2,0,40,ok,0.0,1.465,not scorable
+"rat, baseline (all wells)",rat|B2,1,20,ok,57.0,38.575,more
+"rat, baseline (all wells)",rat|B2,1,40,ok,6.0,2.33,not scorable
+"rat, baseline (all wells)",rat|B3,0,20,ok,201.0,174.295,more
+"rat, baseline (all wells)",rat|B3,0,40,ok,53.0,35.535,more
+"rat, baseline (all wells)",rat|B3,1,20,ok,296.0,243.895,more
+"rat, baseline (all wells)",rat|B3,1,40,ok,88.0,56.0,more
+"rat, baseline (all wells)",rat|B4,0,20,ok,7.0,5.33,not scorable
+"rat, baseline (all wells)",rat|B4,0,40,ok,1.0,0.025,not scorable
+"rat, baseline (all wells)",rat|B4,1,20,ok,222.0,157.96,more
+"rat, baseline (all wells)",rat|B4,1,40,ok,45.0,22.615,more
+"rat, baseline (all wells)",rat|B5,0,20,ok,571.0,517.275,more
+"rat, baseline (all wells)",rat|B5,0,40,ok,264.0,197.455,more
+"rat, baseline (all wells)",rat|B5,1,20,ok,35.0,25.97,more
+"rat, baseline (all wells)",rat|B5,1,40,ok,4.0,1.67,not scorable
+"rat, baseline (all wells)",rat|B6,0,20,ok,358.0,272.8,more
+"rat, baseline (all wells)",rat|B6,0,40,ok,99.0,65.34,more
+"rat, baseline (all wells)",rat|B6,1,20,ok,467.0,398.485,more
+"rat, baseline (all wells)",rat|B6,1,40,ok,179.0,128.03,more
+"rat, baseline (all wells)",rat|B7,0,20,ok,440.0,365.085,more
+"rat, baseline (all wells)",rat|B7,0,40,ok,163.0,114.58,more
+"rat, baseline (all wells)",rat|B7,1,20,ok,18.0,15.43,as expected
+"rat, baseline (all wells)",rat|B7,1,40,ok,0.0,0.395,not scorable
+"rat, baseline (all wells)",rat|B8,0,20,ok,0.0,0.07,not scorable
+"rat, baseline (all wells)",rat|B8,0,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|B8,1,20,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|B8,1,40,ok,0.0,0.0,not scorable
+"rat, after gabazine",rat|B8,0,20,ok,1.0,1.015,not scorable
+"rat, after gabazine",rat|B8,0,40,ok,0.0,0.0,not scorable
+"rat, after gabazine",rat|B8,1,20,ok,3.0,1.775,not scorable
+"rat, after gabazine",rat|B8,1,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|C2,0,20,ok,3.0,1.525,not scorable
+"rat, baseline (all wells)",rat|C2,0,40,ok,0.0,0.005,not scorable
+"rat, baseline (all wells)",rat|C2,1,20,ok,12.0,7.2,as expected
+"rat, baseline (all wells)",rat|C2,1,40,ok,0.0,0.03,not scorable
+"rat, baseline (all wells)",rat|C3,0,20,ok,109.0,85.305,more
+"rat, baseline (all wells)",rat|C3,0,40,ok,12.0,6.31,as expected
+"rat, baseline (all wells)",rat|C3,1,20,ok,95.0,96.97,as expected
+"rat, baseline (all wells)",rat|C3,1,40,ok,47.0,41.07,as expected
+"rat, baseline (all wells)",rat|C4,0,20,ok,3.0,1.485,not scorable
+"rat, baseline (all wells)",rat|C4,0,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|C4,1,20,ok,33.0,37.875,as expected
+"rat, baseline (all wells)",rat|C4,1,40,ok,7.0,7.32,not scorable
+"rat, baseline (all wells)",rat|C5,0,20,ok,176.0,158.55,more
+"rat, baseline (all wells)",rat|C5,0,40,ok,83.0,55.725,more
+"rat, baseline (all wells)",rat|C5,1,20,ok,121.0,122.745,as expected
+"rat, baseline (all wells)",rat|C5,1,40,ok,52.0,47.03,as expected
+"rat, baseline (all wells)",rat|C6,0,20,ok,0.0,0.105,not scorable
+"rat, baseline (all wells)",rat|C6,0,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|C6,1,20,ok,261.0,249.02,as expected
+"rat, baseline (all wells)",rat|C6,1,40,ok,120.0,106.125,more
+"rat, baseline (all wells)",rat|C7,0,20,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|C7,0,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|C7,1,20,ok,58.0,41.795,more
+"rat, baseline (all wells)",rat|C7,1,40,ok,8.0,5.03,not scorable
+"rat, baseline (all wells)",rat|C8,0,20,ok,43.0,33.19,more
+"rat, baseline (all wells)",rat|C8,0,40,ok,0.0,0.39,not scorable
+"rat, baseline (all wells)",rat|C8,1,20,ok,35.0,36.43,as expected
+"rat, baseline (all wells)",rat|C8,1,40,ok,4.0,1.45,not scorable
+"rat, after gabazine",rat|C8,0,20,ok,119.0,117.635,as expected
+"rat, after gabazine",rat|C8,0,40,ok,56.0,47.325,as expected
+"rat, after gabazine",rat|C8,1,20,ok,129.0,119.99,as expected
+"rat, after gabazine",rat|C8,1,40,ok,84.0,83.16,as expected
+"rat, baseline (all wells)",rat|D2,0,20,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|D2,0,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|D2,1,20,ok,3.0,1.485,not scorable
+"rat, baseline (all wells)",rat|D2,1,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|D3,0,20,ok,85.0,58.725,more
+"rat, baseline (all wells)",rat|D3,0,40,ok,10.0,3.84,more
+"rat, baseline (all wells)",rat|D3,1,20,ok,6.0,5.855,not scorable
+"rat, baseline (all wells)",rat|D3,1,40,ok,1.0,0.05,not scorable
+"rat, baseline (all wells)",rat|D4,0,20,ok,140.0,131.045,as expected
+"rat, baseline (all wells)",rat|D4,0,40,ok,19.0,21.515,as expected
+"rat, baseline (all wells)",rat|D4,1,20,ok,5.0,5.27,not scorable
+"rat, baseline (all wells)",rat|D4,1,40,ok,0.0,0.205,not scorable
+"rat, baseline (all wells)",rat|D5,0,20,ok,5.0,4.52,not scorable
+"rat, baseline (all wells)",rat|D5,0,40,ok,0.0,0.005,not scorable
+"rat, baseline (all wells)",rat|D5,1,20,ok,43.0,33.365,as expected
+"rat, baseline (all wells)",rat|D5,1,40,ok,2.0,1.27,not scorable
+"rat, baseline (all wells)",rat|D6,0,20,ok,2.0,0.905,not scorable
+"rat, baseline (all wells)",rat|D6,0,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|D6,1,20,ok,25.0,18.035,as expected
+"rat, baseline (all wells)",rat|D6,1,40,ok,1.0,0.855,not scorable
+"rat, baseline (all wells)",rat|D7,0,20,ok,2.0,3.195,not scorable
+"rat, baseline (all wells)",rat|D7,0,40,ok,0.0,0.005,not scorable
+"rat, baseline (all wells)",rat|D7,1,20,ok,40.0,22.72,more
+"rat, baseline (all wells)",rat|D7,1,40,ok,1.0,0.305,not scorable
+"rat, baseline (all wells)",rat|D8,0,20,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|D8,0,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|D8,1,20,ok,9.0,5.325,not scorable
+"rat, baseline (all wells)",rat|D8,1,40,ok,0.0,0.165,not scorable
+"rat, after gabazine",rat|D8,0,20,ok,0.0,0.28,not scorable
+"rat, after gabazine",rat|D8,0,40,ok,0.0,0.0,not scorable
+"rat, after gabazine",rat|D8,1,20,ok,1.0,0.795,not scorable
+"rat, after gabazine",rat|D8,1,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|E2,0,20,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|E2,0,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|E2,1,20,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|E2,1,40,ok,0.0,0.0,not scorable
+"rat, after gabazine",rat|E2,0,20,ok,0.0,0.0,not scorable
+"rat, after gabazine",rat|E2,0,40,ok,0.0,0.0,not scorable
+"rat, after gabazine",rat|E2,1,20,ok,0.0,0.0,not scorable
+"rat, after gabazine",rat|E2,1,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|E5,0,20,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|E5,0,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|E5,1,20,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|E5,1,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|E6,0,20,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|E6,0,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|E6,1,20,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|E6,1,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|E7,0,20,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|E7,0,40,ok,0.0,0.0,not scorable
+"rat, baseline (all wells)",rat|E7,1,20,ok,2.0,2.155,not scorable
+"rat, baseline (all wells)",rat|E7,1,40,ok,0.0,0.0,not scorable

@@ -1,0 +1,173 @@
+
+=========== well 12, 6 months (161217), bicuculline: every row is one half of the electrodes locating and the other half being read
+stage  swap  sigma_ms  events  O late  E late  E late lo  E late hi one hump: late  readout pairs  readout difference  readout level  readout contrast  readout other event  readout hump  readout hump hi  readout label
+  pre     0      20.0      13    52.0   65.59      57.98      74.03          fewer           42.0               15.42           5.74              2.69                 0.10          0.28             0.33 event-specific
+  pre     1      20.0      10    37.0   40.89      34.98      46.03    as expected           27.0               24.77          13.12              1.89                -0.04          0.12             0.18 event-specific
+ post     0      20.0      32    74.0  102.94      90.98     114.00          fewer           56.0                5.37           0.82              6.51                 0.93          5.00             5.21 event-specific
+ post     1      20.0      27    21.0   22.75      20.00      25.00    as expected            1.0               15.82           7.91              2.00                 0.74          1.91             2.23   not scorable
+  pre     0      40.0      13    38.0   19.32      14.00      26.00           more           28.0               13.77           5.74              2.40                 0.09          0.20             0.25 event-specific
+  pre     1      40.0      10    35.0    9.46       5.00      14.00           more           25.0               17.60          13.08              1.35                 0.04          0.07             0.11 event-specific
+ post     0      40.0      32    27.0   36.24      30.98      42.00          fewer            9.0               13.84           0.82             16.79                 0.10         10.41            10.93   not scorable
+ post     1      40.0      27    20.0   20.24      20.00      21.00    as expected            0.0                 NaN           7.90               NaN                  NaN           NaN              NaN   not scorable
+ sigma_ms     clock stage  swap  events  events read  reach the window  still active  readable pairs  first peak on B  rise on B, all events  rise on B, still active  rise on B, readable pairs  rise / first peak  rise on B, other event  rise on B, one hump  one hump hi
+       20 main peak   pre     0      13           13                10            12              13            25.10                  13.80                    14.95                      13.80               0.55                    6.64                -0.10         0.70
+       20 main peak   pre     1      10           10                10            10              10            38.55                  20.09                    20.09                      20.09               0.52                   11.58                -0.15         0.95
+       20 main peak  post     0      32           32                21            12              15            14.02                   0.05                    -0.01                       0.05               0.00                   -0.03                -0.03         0.03
+       20 main peak  post     1      27           27                 3             7               6            24.62                  -0.08                    -0.24                       0.01              -0.00                   -0.79                -0.17        -0.11
+       20     start   pre     0      13           13                10            13               8            25.10                   6.11                     6.11                       8.61               0.24                   -3.68                -0.49         0.25
+       20     start   pre     1      10           10                10            10               9            38.55                  14.67                    14.67                      16.02               0.38                    2.70                -2.52        -1.34
+       20     start  post     0      32           32                27            16              18            14.02                   1.84                     3.51                       3.20               0.13                    1.65                 1.84         1.98
+       20     start  post     1      27           27                24            10              19            24.62                  11.54                    11.04                      15.44               0.47                    6.06                11.48        11.87
+       40 main peak   pre     0      13           13                10            13              11            21.81                   7.53                     7.53                       8.81               0.35                    4.25                -0.73        -0.31
+       40 main peak   pre     1      10           10                10             9               9            35.07                  11.17                    10.76                      12.18               0.32                    3.62                -0.93        -0.25
+       40 main peak  post     0      32           32                22            13              14            12.59                   0.02                    -0.01                       0.03               0.00                   -0.05                -0.03         0.01
+       40 main peak  post     1      27           27                 4             7               5            22.90                  -0.13                    -0.24                      -0.17              -0.01                   -0.40                -0.22        -0.18
+       40     start   pre     0      13           13                10            13               6            21.81                   2.94                     2.94                       7.17               0.13                   -4.32                -0.23         0.29
+       40     start   pre     1      10           10                10            10               7            35.07                   6.88                     6.88                       9.18               0.20                   -1.02                -3.14        -2.30
+       40     start  post     0      32           32                27            16              17            12.59                   1.63                     3.09                       3.01               0.13                    1.57                 1.62         1.73
+       40     start  post     1      27           27                24            10              19            22.90                  10.91                     9.98                      14.77               0.48                    6.90                10.97        11.46
+
+=========== well 12, 8 months (170207), bicuculline: every row is one half of the electrodes locating and the other half being read
+stage  swap  sigma_ms  events  O late  E late  E late lo  E late hi one hump: late  readout pairs  readout difference  readout level  readout contrast  readout other event  readout hump  readout hump hi  readout label
+  pre     0      20.0      38    59.0   46.30      39.00      53.03           more           21.0                9.20           8.40              1.10                 0.27          0.24             0.30 event-specific
+  pre     1      20.0      38    50.0   30.84      24.98      38.00           more           13.0               13.81          19.79              0.70                 0.29          0.14             0.18 event-specific
+ post     0      20.0      74    54.0   56.54      49.00      64.00    as expected           14.0               13.43           6.35              2.11                 0.58          1.31             1.43 event-specific
+ post     1      20.0      58    35.0   30.15      23.98      36.00    as expected            0.0                 NaN          19.18               NaN                  NaN           NaN              NaN   not scorable
+  pre     0      40.0      38    33.0    6.48       3.00      10.00           more            0.0                 NaN           8.40               NaN                  NaN           NaN              NaN   not scorable
+  pre     1      40.0      38    32.0    2.28       0.00       5.00           more            0.0                 NaN          19.65               NaN                  NaN           NaN              NaN   not scorable
+ post     0      40.0      74    41.0   21.98      19.00      26.00           more           10.0                9.97           6.35              1.57                 0.23          0.91             1.00 event-specific
+ post     1      40.0      58    23.0    3.80       0.98       8.00           more            0.0                 NaN          19.04               NaN                  NaN           NaN              NaN   not scorable
+ sigma_ms     clock stage  swap  events  events read  reach the window  still active  readable pairs  first peak on B  rise on B, all events  rise on B, still active  rise on B, readable pairs  rise / first peak  rise on B, other event  rise on B, one hump  one hump hi
+       20 main peak   pre     0      38           38                38            38              31            27.83                   7.08                     7.08                       9.02               0.25                    1.99                -0.53        -0.13
+       20 main peak   pre     1      38           38                38            38              31            41.07                   8.67                     8.67                      11.48               0.21                    0.33                -1.16        -0.70
+       20 main peak  post     0      74           74                60            70              31            20.49                   1.81                     1.91                       5.48               0.09                   -1.02                -0.81        -0.60
+       20 main peak  post     1      58           58                56            57              19            38.45                   1.94                     1.98                      11.72               0.05                   -1.22                -2.35        -2.00
+       20     start   pre     0      38           38                38            38               6            27.83                   1.24                     1.24                       6.84               0.04                   -3.76                -1.28        -0.97
+       20     start   pre     1      38           38                38            38              30            41.07                   4.91                     4.91                       6.00               0.12                   -2.36                -2.28        -1.76
+       20     start  post     0      74           74                60            64              38            20.49                   5.16                     5.52                       9.76               0.25                    1.56                 4.40         4.68
+       20     start  post     1      58           58                57            58              24            38.45                   2.92                     2.92                       9.90               0.08                   -0.19                -1.76        -1.33
+       40 main peak   pre     0      38           38                38            38              21            24.03                   3.58                     3.58                       6.03               0.15                    0.84                -1.03        -0.77
+       40 main peak   pre     1      38           38                38            38              23            37.63                   4.62                     4.62                       7.57               0.12                    0.92                -1.61        -1.29
+       40 main peak  post     0      74           74                61            70              27            17.18                   0.59                     0.62                       3.12               0.03                   -0.36                -0.90        -0.79
+       40 main peak  post     1      58           58                56            57              17            34.52                   0.16                     0.17                       6.97               0.00                   -1.42                -2.42        -2.20
+       40     start   pre     0      38           38                38            38               2            24.03                  -0.22                    -0.22                      11.07              -0.01                   -1.96                -0.68        -0.53
+       40     start   pre     1      38           38                38            38               8            37.63                   1.24                     1.24                       2.72               0.03                   -1.98                -2.98        -2.65
+       40     start  post     0      74           74                60            65              35            17.18                   3.61                     3.75                       8.51               0.21                    1.15                 3.43         3.61
+       40     start  post     1      58           58                57            58              17            34.52                   0.73                     0.73                       6.23               0.02                   -0.54                -1.88        -1.63
+
+=========== all wells and days, 20 ms, main-peak clock and start clock: sums over the two assignments of the halves (events) and means (rises)
+   day  well    group     clock stage  events  reach  active  pairs  first peak B  rise B  rise B, active  rise/first  other event  one hump  one hump hi second rise stated
+161217     5  control main peak   pre       8      3       6      3         17.36    0.59            0.75       0.034        -0.61     -0.23         0.77                 no
+161217     5  control main peak  post      15     12      13      3         35.94    0.21            0.24       0.006        -1.31     -0.93         0.47                 no
+161217     6  control main peak  post       5      3       5      5         16.31   11.36           11.36       0.697         5.22     -0.03         0.97                yes
+161217     7 CNQX+AP5 main peak  post       6      0       3      5          0.03   -0.03           -0.05      -1.235        -0.03      0.00         0.00                 no
+161217     8      BIC main peak   pre       8      8       8      7         30.89    3.31            3.31       0.113        -2.23     -1.39         0.08                yes
+161217     8      BIC main peak  post      16     16      13      8         29.96    4.99            6.11       0.167         0.32     -0.37         0.56                yes
+161217     9  control main peak   pre      12     12      12     10         22.76    7.79            7.79       0.342        -2.06     -1.37        -0.44                yes
+161217     9  control main peak  post      16     16      11     16         23.14   11.44            9.42       0.494         2.76     -0.12         0.79                yes
+161217    10  control main peak   pre      18     18      18     14         34.42    7.92            7.92       0.230        -0.18     -0.77         0.40                yes
+161217    10  control main peak  post      27     25      20     19         30.71   11.29            9.74       0.368         7.63     -0.47         0.45                yes
+161217    11 CNQX+AP5 main peak   pre      15     14      11     15         20.48    9.90            9.01       0.479         0.35     -0.72         0.15                yes
+161217    11 CNQX+AP5 main peak  post      37      6      29     37          0.07   -0.02           -0.03      -0.339        -0.04     -0.01         0.01                 no
+161217    12      BIC main peak   pre      23     20      22     23         31.83   16.94           17.52       0.535         9.11     -0.13         0.82                yes
+161217    12      BIC main peak  post      59     24      19     21         19.32   -0.02           -0.12       0.000        -0.41     -0.10        -0.04                 no
+170207     5  control main peak   pre      14     12      13     11         38.85    5.67            5.96       0.144        -2.35     -0.50         1.06                yes
+170207     5  control main peak  post      36     26      34     21         32.45    4.28            4.55       0.133        -3.11     -0.69         0.05                yes
+170207     6 baclofen main peak   pre      10      9      10      8         29.19    3.86            3.86       0.144        -2.72     -1.22         0.12                yes
+170207     6 baclofen main peak  post      22      2      17     22          0.03   -0.02           -0.02      -0.452        -0.03     -0.01         0.00                 no
+170207     7 CNQX+AP5 main peak   pre      30     20      25     28         27.42   11.95           13.27       0.447         5.67     -0.12         0.64                yes
+170207     8      BIC main peak   pre      45     38      44     27         24.51    3.94            4.02       0.163        -3.09     -0.71        -0.17                yes
+170207     8      BIC main peak  post      86     84      83     28         32.54    2.22            1.97       0.068        -0.62     -1.78        -1.40                yes
+170207     9  control main peak   pre      58     58      53     29         26.99    5.29            4.94       0.198         1.04     -0.63        -0.21                yes
+170207     9  control main peak  post      74     72      47     24         27.23    3.51            1.30       0.129        -0.74     -0.71        -0.42                yes
+170207    10 baclofen main peak   pre      79     77      78     16         27.73    0.72            0.73       0.026        -0.62     -0.98        -0.67                 no
+170207    11 CNQX+AP5 main peak   pre      26     24      23     23         25.40    7.42            7.55       0.292        -1.30     -1.41        -0.76                yes
+170207    12      BIC main peak   pre      76     76      76     62         34.45    7.87            7.87       0.233         1.16     -0.84        -0.41                yes
+170207    12      BIC main peak  post     132    116     127     50         29.47    1.87            1.95       0.069        -1.12     -1.58        -1.30                yes
+161217     5  control     start   pre       8      3       5      3         17.36    3.57            5.68       0.206        -2.04      3.17         3.99                 no
+161217     5  control     start  post      15     12      11     10         35.94   19.81           22.95       0.542        14.83     19.61        21.16                 no
+161217     6  control     start  post       5      3       4      4         16.31    5.15            6.44       0.316        -6.33      3.40         4.42                yes
+161217     7 CNQX+AP5     start  post       6      0       3      5          0.03   -0.06           -0.05      -2.212        -0.06      0.00         0.00                 no
+161217     8      BIC     start   pre       8      8       8      2         30.89    2.14            2.14       0.093        -0.76      2.33         3.59                 no
+161217     8      BIC     start  post      16     16      16     15         29.96   15.93           15.93       0.537        12.25     15.76        17.09                 no
+161217     9  control     start   pre      12     12      10     12         22.76    7.70            6.92       0.338        -0.37     -0.93         0.05                yes
+161217     9  control     start  post      16     16      16     16         23.14    8.18            8.18       0.353        -0.28     -1.59        -0.85                yes
+161217    10  control     start   pre      18     18      17     12         34.42    8.71            6.92       0.252        -2.22      2.83         3.95                yes
+161217    10  control     start  post      27     25      20     18         30.71   14.17           14.03       0.466        -0.56     10.89        11.92                yes
+161217    11 CNQX+AP5     start   pre      15     14      13     15         20.48   10.61           10.79       0.509         0.43     -0.07         0.82                yes
+161217    11 CNQX+AP5     start  post      37     10      32     37          0.07   -0.00            0.00      -0.022         0.00      0.01         0.04                 no
+161217    12      BIC     start   pre      23     20      23     17         31.83   10.39           10.39       0.312        -0.49     -1.51        -0.55                yes
+161217    12      BIC     start  post      59     51      26     37         19.32    6.69            7.28       0.300         3.86      6.66         6.93                 no
+170207     5  control     start   pre      14     12      13      4         38.85    3.54            3.94       0.101        -4.38      1.26         2.74                 no
+170207     5  control     start  post      36     27      32     16         32.45    5.46            3.40       0.170        -1.32      3.71         4.44                 no
+170207     6 baclofen     start   pre      10      9      10      3         29.19   -0.86           -0.86      -0.030        -3.01     -1.28         0.02                 no
+170207     6 baclofen     start  post      22      2      16     22          0.03   -0.01            0.00      -0.195        -0.02     -0.01         0.00                 no
+170207     7 CNQX+AP5     start   pre      30     20      25     18         27.42    3.53            3.92       0.133        -4.64      1.19         1.97                 no
+170207     8      BIC     start   pre      45     41      41     19         24.51    3.04            3.35       0.132        -3.37      1.99         2.62                 no
+170207     8      BIC     start  post      86     84      86     30         32.54    1.24            1.24       0.036        -1.56     -2.02        -1.59                yes
+170207     9  control     start   pre      58     58      58     17         26.99    0.94            0.94       0.037        -3.01     -1.23        -0.76                 no
+170207     9  control     start  post      74     74      74     22         27.23    2.33            2.33       0.087        -1.80     -0.94        -0.62                yes
+170207    10 baclofen     start   pre      79     77      78      7         27.73   -1.06           -1.06      -0.036        -3.28     -1.42        -1.00                 no
+170207    11 CNQX+AP5     start   pre      26     24      24     22         25.40    4.92            5.18       0.188        -3.42     -1.14        -0.40                yes
+170207    12      BIC     start   pre      76     76      76     36         34.45    3.07            3.07       0.082        -3.06     -1.78        -1.36                yes
+170207    12      BIC     start  post     132    117     122     62         29.47    4.04            4.22       0.164         0.69      1.32         1.68                 no
+
+=========== all wells and days: the tool on the same lists (two halves per row)
+-- 20 ms
+   day  well    group stage  events  O late  E late                    halves  pairs  difference  level  contrast  other  hump                          labels    O/E
+161217     5  control   pre     8.0    50.0    74.2                     fewer   47.0        7.68   9.26      0.83   0.09  0.11                  event-specific   0.67
+161217     5  control  post     7.5   106.5   123.2       as expected / fewer  201.0        7.07   9.27      0.77   0.09  0.12 event-specific / event-specific   0.86
+161217     6  control  post     5.0    22.0    26.4               as expected   19.0       11.62   5.01      2.32  -0.57  0.34                  event-specific   0.83
+161217     7 CNQX+AP5  post     6.0     0.0     0.0              not scorable    0.0         NaN   0.03       NaN    NaN   NaN                    not scorable E < 10
+161217     8      BIC   pre     4.0    24.5    19.9 as expected / as expected   41.0        7.37   9.06      0.81   0.12  0.16 event-specific / event-specific   1.23
+161217     8      BIC  post     8.0    25.0    20.1        as expected / more   35.0        6.25   7.12      0.95   0.41  0.61 event-specific / event-specific   1.24
+161217     9  control   pre     6.0    35.0    31.9        as expected / more   58.0       10.09   4.74      2.17  -0.16  0.09 event-specific / event-specific    1.1
+161217     9  control  post     8.0    40.5    37.1        as expected / more   65.0        9.67   5.86      1.68   0.03  0.08 event-specific / event-specific   1.09
+161217    10  control   pre     9.0    56.0    97.7             fewer / fewer   94.0       13.14   6.87      1.92  -0.06  0.17 event-specific / event-specific   0.57
+161217    10  control  post    13.5    65.0   111.5             fewer / fewer  105.0       12.79   7.17      1.80   0.13  0.29 event-specific / event-specific   0.58
+161217    11 CNQX+AP5   pre     7.5    40.5    37.5 as expected / as expected   67.0       10.30   5.21      1.99  -0.12  0.09 event-specific / event-specific   1.08
+161217    11 CNQX+AP5  post    37.0     0.0     0.8              not scorable    0.0         NaN   0.10       NaN    NaN   NaN                    not scorable E < 10
+161217    12      BIC   pre    11.5    44.5    53.2       fewer / as expected   69.0       20.09   9.43      2.29   0.03  0.20 event-specific / event-specific   0.84
+161217    12      BIC  post    29.5    47.5    62.8       fewer / as expected   57.0       10.59   4.36      4.26   0.84  3.45   event-specific / not scorable   0.76
+170207     5  control   pre     7.0    57.0    80.0             fewer / fewer  102.0       11.37   8.64      1.33   0.11  0.19 event-specific / event-specific   0.71
+170207     5  control  post    18.0    76.0    78.8       as expected / fewer  126.0       11.77   9.20      1.28   0.17  0.37 event-specific / event-specific   0.96
+170207     6 baclofen   pre     5.0    13.0    18.3       fewer / as expected   17.0        9.96  11.20      0.97  -0.09  0.21     not scorable / not scorable   0.71
+170207     6 baclofen  post    22.0     0.0     0.0              not scorable    0.0         NaN   0.02       NaN    NaN   NaN                    not scorable E < 10
+170207     7 CNQX+AP5   pre    15.0    29.5    34.3       as expected / fewer   39.0       12.80  10.03      1.28   0.36  0.38 event-specific / event-specific   0.86
+170207     8      BIC   pre    22.5    37.0    38.7 as expected / as expected   38.0       12.58   9.94      1.33   0.00  0.39 event-specific / event-specific   0.96
+170207     8      BIC  post    43.0    27.0    24.1 as expected / as expected    4.0        8.86  13.87      0.63   0.26  0.54     not scorable / not scorable   1.12
+170207     9  control   pre    29.0    43.5    43.2 as expected / as expected   43.0       10.76   8.54      1.28   0.28  0.11 event-specific / event-specific   1.01
+170207     9  control  post    37.0    43.5    62.6       as expected / fewer   40.0       12.65   8.74      1.49   0.03  0.11 event-specific / event-specific   0.69
+170207    10 baclofen   pre    39.5    12.0    20.1             fewer / fewer    2.0        6.20  10.36      0.61   0.24 -0.03     not scorable / not scorable    0.6
+170207    11 CNQX+AP5   pre    13.0    60.0    71.6              fewer / more   96.0       13.54   7.24      2.36   0.11  0.09 event-specific / event-specific   0.84
+170207    12      BIC   pre    38.0    54.5    38.6               more / more   34.0       11.51  14.09      0.90   0.28  0.19 event-specific / event-specific   1.41
+170207    12      BIC  post    66.0    44.5    43.3 as expected / as expected   14.0       13.43  12.77      2.11   0.58  1.31   event-specific / not scorable   1.03
+-- 40 ms
+   day  well    group stage  events  O late  E late                      halves  pairs  difference  level  contrast  other  hump                          labels    O/E
+161217     5  control   pre     8.0    23.0    30.5                       fewer   20.0       15.59   9.26      1.68   0.22  0.26                  event-specific   0.75
+161217     5  control  post     7.5    52.0    45.7          more / as expected   92.0       13.05   9.27      1.39   0.26  0.25 event-specific / event-specific   1.14
+161217     6  control  post     5.0    15.0     9.8                        more   12.0       11.74   5.01      2.34  -0.78  0.37                  event-specific E < 10
+161217     7 CNQX+AP5  post     6.0     0.0     0.0                not scorable    0.0         NaN   0.03       NaN    NaN   NaN                    not scorable E < 10
+161217     8      BIC   pre     4.0    15.0     4.7                 more / more   22.0        7.07   9.05      0.79   0.12  0.16   not scorable / event-specific E < 10
+161217     8      BIC  post     8.0    12.5     9.0          as expected / more   10.0       10.51   7.12      1.56   0.84  1.06     not scorable / not scorable E < 10
+161217     9  control   pre     6.0    32.5     6.6                 more / more   53.0        6.12   4.72      1.32  -0.08  0.05 event-specific / event-specific E < 10
+161217     9  control  post     8.0    31.0     8.4                 more / more   46.0        7.51   5.84      1.28   0.04  0.07 event-specific / event-specific E < 10
+161217    10  control   pre     9.0    47.5    34.8                 more / more   77.0       12.50   6.87      1.83  -0.13  0.16 event-specific / event-specific   1.36
+161217    10  control  post    13.5    57.5    44.0                 more / more   90.0       12.25   7.17      1.73   0.09  0.28 event-specific / event-specific   1.31
+161217    11 CNQX+AP5   pre     7.5    38.5     7.5                 more / more   63.0        7.00   5.20      1.36  -0.09  0.06 event-specific / event-specific E < 10
+161217    11 CNQX+AP5  post    37.0     0.0     0.1                not scorable    0.0         NaN   0.10       NaN    NaN   NaN                    not scorable E < 10
+161217    12      BIC   pre    11.5    36.5    14.4                 more / more   53.0       15.68   9.41      1.87   0.07  0.14 event-specific / event-specific   2.53
+161217    12      BIC  post    29.5    23.5    28.2         fewer / as expected    9.0       13.84   4.36     16.79   0.10 10.41     not scorable / not scorable   0.83
+170207     5  control   pre     7.0    27.0    28.1   as expected / as expected   42.0       22.58   8.64      2.63   0.35  0.38 event-specific / event-specific   0.96
+170207     5  control  post    18.0    31.5    24.2          more / as expected   37.0       20.65   9.19      2.29   0.41  0.57 event-specific / event-specific    1.3
+170207     6 baclofen   pre     5.0     8.0     5.7  as expected / not scorable    8.0       13.47  11.19      1.21   0.08  0.39     not scorable / not scorable E < 10
+170207     6 baclofen  post    22.0     0.0     0.0                not scorable    0.0         NaN   0.02       NaN    NaN   NaN                    not scorable E < 10
+170207     7 CNQX+AP5   pre    15.0    16.0    12.0          as expected / more   12.0       21.98  10.02      2.31   0.75  0.61     not scorable / not scorable   1.33
+170207     8      BIC   pre    22.5    24.5    13.0                 more / more   18.0       13.04   9.92      1.41  -0.05  0.40   not scorable / event-specific   1.88
+170207     8      BIC  post    43.0    14.5     3.2                 more / more    0.0         NaN  13.80       NaN    NaN   NaN     not scorable / not scorable E < 10
+170207     9  control   pre    29.0    23.5    11.2                 more / more    7.0       10.60   8.49      1.25   0.24  0.12     not scorable / not scorable    2.1
+170207     9  control  post    37.0    31.0    18.4                 more / more   17.0       13.05   8.71      1.53  -0.53  0.11     not scorable / not scorable   1.68
+170207    10 baclofen   pre    39.5     7.0     5.6 not scorable / not scorable    0.0         NaN  10.33       NaN    NaN   NaN     not scorable / not scorable E < 10
+170207    11 CNQX+AP5   pre    13.0    50.0    20.2                 more / more   76.0       10.36   7.22      1.83   0.03  0.06 event-specific / event-specific   2.48
+170207    12      BIC   pre    38.0    32.5     4.4                 more / more    0.0         NaN  14.03       NaN    NaN   NaN     not scorable / not scorable E < 10
+170207    12      BIC  post    66.0    32.0    12.9                 more / more   10.0        9.97  12.70      1.57   0.23  0.91   event-specific / not scorable   2.48

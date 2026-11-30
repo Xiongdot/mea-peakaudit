@@ -1,0 +1,9 @@
+# Source text is stored and checked out with LF line ends on every platform, so that MANIFEST.sha256 verifies anywhere.
+* text=auto eol=lf
+
+# Frozen tables, derived inputs and published figures are kept byte for byte.
+results/frozen/** -text
+data/derived/** -text
+figures/paper/** -text
+*.npz binary
+*.pdf binary

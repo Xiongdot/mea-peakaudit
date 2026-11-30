@@ -1,0 +1,136 @@
+== wells with results per method (Figshare 1 / Figshare 2 / rat / hPSC): pooled rule (100 ms): 14/14/9/14; local-first rule: 14/14/9/14; outer events (1 s): 14/14/9/14; logISI on the pooled train: 14/14/9/14; autoMEA default: network bursts: 14/14/9/14; autoMEA default: network reverberations: 14/14/9/14; autoMEA model: network bursts: 14/14/9/14; autoMEA model: network reverberations: 14/14/9/14; logISI per electrode, summed: 14/14/9/14; autoMEA default: electrode bursts: 14/14/9/14; autoMEA model: electrode bursts: 14/14/9/14
+
+== the same wells for every method (51 wells, those run with the trained model): statements in the studies with a written change (changes 1-7)
+score                                    correct  reversed  false change  missed  no statement  studies
+method                                                                                                 
+pooled rule (100 ms)                          17         0             5       3             3       28
+local-first rule                              19         0             1       7             1       28
+outer events (1 s)                            15         0             2       5             6       28
+logISI on the pooled train                     8         0             6       6             8       28
+autoMEA default: network bursts                8         0             0       4            16       28
+autoMEA default: network reverberations        8         0             0       4            16       28
+autoMEA model: network bursts                  7         0             0       4            17       28
+autoMEA model: network reverberations          6         0             0       4            18       28
+logISI per electrode, summed                  15         0             4       4             5       28
+autoMEA default: electrode bursts             21         0             2       3             2       28
+autoMEA model: electrode bursts               22         0             2       3             1       28
+
+== median ratio copy / original over the four backgrounds, per change (TRUE = change in the number of network events)
+method                                            pooled rule (100 ms)  local-first rule  outer events (1 s)  logISI on the pooled train  autoMEA default: network bursts  autoMEA default: network reverberations  autoMEA model: network bursts  autoMEA model: network reverberations  logISI per electrode, summed  autoMEA default: electrode bursts  autoMEA model: electrode bursts  TRUE
+change                                                                                                                                                                                                                                                                                                                                                                                          
+0 none (second half / first half)                                 0.95              0.99                0.98                        1.05                             1.19                                     1.20                           1.14                                   1.14                          0.95                               0.96                             0.92   1.0
+1 extra electrode, regular 12 Hz                                  0.01              1.00                1.00                        0.00                             0.99                                     0.98                           0.99                                   0.95                          1.00                               1.00                             1.00   1.0
+2 extra electrode, Poisson 12 Hz                                  1.00              1.05                1.00                        1.78                             0.99                                     0.98                           0.99                                   0.95                          1.51                               1.00                             1.00   1.0
+3 plateau after every event                                       0.99              1.05                0.78                        0.91                             1.00                                     1.00                           1.03                                   1.17                          1.15                               1.25                             1.25   1.0
+4 every second event removed                                      0.53              0.51                0.50                        0.86                             0.49                                     0.49                           0.49                                   0.48                          0.54                               0.52                             0.51   0.5
+5 every second removed, plateau after the others                  0.54              0.56                0.50                        0.77                             0.50                                     0.50                           0.50                                   0.52                          0.67                               0.64                             0.66   0.5
+6 travelling waves added, 30 ms per electrode                     1.30              1.00                1.02                        1.00                             1.00                                     1.00                           1.00                                   1.00                          1.16                               1.23                             1.23   1.5
+7 travelling waves added, 150 ms per electrode                    1.00              1.00                1.00                        1.02                             1.00                                     1.00                           1.00                                   1.00                          1.06                               1.18                             1.16   1.5
+8 half of the spikes deleted at random                            0.93              1.00                1.00                        0.86                             0.94                                     0.86                           0.90                                   0.64                          0.77                               0.43                             0.42   1.0
+9 three quarters of the spikes deleted at random                  0.79              0.99                0.85                        0.73                              NaN                                      NaN                            NaN                                    NaN                          0.53                               0.13                             0.06   1.0
+10 sparse background spikes, 1 Hz per electrode                   1.00              1.09                0.99                        1.71                             1.00                                     1.00                           1.02                                   1.02                          1.13                               1.03                             1.03   1.0
+11 shallow common pause inside every event                        1.00              1.00                1.00                        1.00                             1.00                                     1.02                           1.00                                   1.00                          1.00                               1.00                             1.00   1.0
+
+== statements in the 28 studies with a written change (4 backgrounds x changes 1-7), network endpoints
+score                                    correct  reversed  false change  missed  no statement  studies
+method                                                                                                 
+pooled rule (100 ms)                          17         0             5       3             3       28
+local-first rule                              19         0             1       7             1       28
+outer events (1 s)                            15         0             2       5             6       28
+logISI on the pooled train                     8         0             6       6             8       28
+autoMEA default: network bursts                8         0             0       4            16       28
+autoMEA default: network reverberations        8         0             0       4            16       28
+autoMEA model: network bursts                  7         0             0       4            17       28
+autoMEA model: network reverberations          6         0             0       4            18       28
+-- local endpoints (the methods' own; scored against the change in NETWORK events)
+score                              correct  reversed  false change  missed  no statement  studies
+method                                                                                           
+logISI per electrode, summed            15         0             4       4             5       28
+autoMEA default: electrode bursts       21         0             2       3             2       28
+autoMEA model: electrode bursts         22         0             2       3             1       28
+
+== time placebo: second half / first half of the untouched recording (4 backgrounds); truth 'same' only if nothing drifts
+background                              Figshare culture 1, control wells Figshare culture 2, control wells Tampere hPSC, baseline Tampere rat, baseline
+method                                                                                                                                                  
+pooled rule (100 ms)                                                n0.97                             n1.01                  d0.64                 n0.92
+local-first rule                                                    n0.99                             n1.01                  d0.78                 n0.99
+outer events (1 s)                                                  n0.96                             n1.01                  d0.74                 ?1.17
+logISI on the pooled train                                           n1.0                             n0.97                  n1.15                  n1.1
+autoMEA default: network bursts                                      n1.0                             u1.39                    NaN                   NaN
+autoMEA default: network reverberations                              n1.0                             u1.39                    NaN                   NaN
+autoMEA model: network bursts                                        n1.0                             u1.28                    NaN                   NaN
+autoMEA model: network reverberations                               n0.97                             u1.31                    NaN                   NaN
+logISI per electrode, summed                                        n0.98                             n1.04                  d0.67                 n0.92
+autoMEA default: electrode bursts                                   n0.98                             n1.14                  d0.67                 ?0.94
+autoMEA model: electrode bursts                                     n0.98                             ?1.15                  d0.65                 ?0.86
+
+== new kinds of change (round-8 review): statements in the four backgrounds (u up, d down, n no change, ? not enough evidence); truth for network events: no change
+change                                  8 half of the spikes deleted at random 9 three quarters of the spikes deleted at random 10 sparse background spikes, 1 Hz per electrode 11 shallow common pause inside every event
+method                                                                                                                                                                                                                    
+pooled rule (100 ms)                                                      nn?d                                             nndd                                            nn?u                                       nnnn
+local-first rule                                                          nnd?                                             nn??                                            nn??                                       nnnn
+outer events (1 s)                                                        nn?d                                             nndd                                            nndu                                       nnnn
+logISI on the pooled train                                                ?n?n                                             d??d                                            ?udd                                       nnnn
+autoMEA default: network bursts                                           ????                                             ????                                            nn??                                       nn??
+autoMEA default: network reverberations                                   ????                                             ????                                            nn??                                       nn??
+autoMEA model: network bursts                                             ????                                             ????                                            nn??                                       nn??
+autoMEA model: network reverberations                                     ?d??                                             ????                                            nn??                                       nn??
+logISI per electrode, summed                                              nndd                                             nddd                                            nn?u                                       nnnn
+autoMEA default: electrode bursts                                         nddd                                             dd?d                                            nnnn                                       nnnn
+autoMEA model: electrode bursts                                           ?ddd                                             dd?d                                            nn?n                                       nnnn
+score                                    correct  reversed  false change  missed  no statement  studies
+method                                                                                                 
+pooled rule (100 ms)                          10         0             4       0             2       16
+local-first rule                              10         0             1       0             5       16
+outer events (1 s)                            10         0             5       0             1       16
+logISI on the pooled train                     6         0             5       0             5       16
+autoMEA default: network bursts                4         0             0       0            12       16
+autoMEA default: network reverberations        4         0             0       0            12       16
+autoMEA model: network bursts                  4         0             0       0            12       16
+autoMEA model: network reverberations          4         0             1       0            11       16
+-- local endpoints
+score                              correct  reversed  false change  missed  no statement  studies
+method                                                                                           
+logISI per electrode, summed             9         0             6       0             1       16
+autoMEA default: electrode bursts        9         0             6       0             1       16
+autoMEA model: electrode bursts          7         0             6       0             3       16
+
+== per change: statements in the four backgrounds, changes 1-7
+change                                  1 extra electrode, regular 12 Hz 2 extra electrode, Poisson 12 Hz 3 plateau after every event 4 every second event removed 5 every second removed, plateau after the others 6 travelling waves added, 30 ms per electrode 7 travelling waves added, 150 ms per electrode
+method                                                                                                                                                                                                                                                                                                          
+pooled rule (100 ms)                                                dddd                             nn?u                        nnnn                         dddd                                             dddd                                          ?u?u                                           nnnu
+local-first rule                                                    nnnn                             nnnn                        nnnu                         dddd                                             ddd?                                          nnnu                                           nnnn
+outer events (1 s)                                                  nn??                             nn??                        dndn                         dddd                                             dddd                                          nn?u                                           nn?n
+logISI on the pooled train                                          ?ddd                             ?ud?                        dn?n                         dnd?                                             d?d?                                          nunn                                           ?unn
+autoMEA default: network bursts                                     n???                             n???                        nn??                         dd??                                             dd??                                          nn??                                           nn??
+autoMEA default: network reverberations                             n???                             n???                        nn??                         dd??                                             dd??                                          nn??                                           nn??
+autoMEA model: network bursts                                       n???                             n???                        n???                         dd??                                             dd??                                          nn??                                           nn??
+autoMEA model: network reverberations                               n???                             n???                        ????                         dd??                                             dd??                                          nn??                                           nn??
+logISI per electrode, summed                                        nnnn                             uuuu                        ???n                         dddd                                             dddd                                          ?u?n                                           nunn
+autoMEA default: electrode bursts                                   nnnn                             nnnn                        uunn                         dddd                                             ?ddd                                          nu?u                                           nunu
+autoMEA model: electrode bursts                                     nnnn                             nnnn                        uunn                         dddd                                             dddd                                          nu?u                                           nunu
+TRUTH                                                               same                             same                        same                         down                                             down                                            up                                             up
+
+== errors at equal coverage (changes 1-7): each method keeps its k most confident statements
+                                        wrong of 5 wrong of 10 wrong of 15 wrong of 20
+pooled rule (100 ms)                           4/5        4/10        5/15        7/20
+local-first rule                               0/5        2/10        6/15        7/20
+outer events (1 s)                             0/5        1/10        3/15        6/20
+logISI on the pooled train                     3/5        5/10        9/15       12/20
+autoMEA default: network bursts                0/5        4/10     only 12     only 12
+autoMEA default: network reverberations        0/5        4/10     only 12     only 12
+autoMEA model: network bursts                  1/5        4/10     only 11     only 11
+autoMEA model: network reverberations          1/5        4/10     only 10     only 10
+
+== written travelling waves: share overlapped by at least one event of the method, and by exactly one (all wells)
+                                                    written                                   recall                             as one event                     
+waves                                   30 ms per electrode 150 ms per electrode 30 ms per electrode 150 ms per electrode 30 ms per electrode 150 ms per electrode
+method                                                                                                                                                            
+pooled rule (100 ms)                                   1842                 1288                0.99                 0.26                0.99                 0.16
+local-first rule                                       1842                 1288                0.22                 0.01                0.22                 0.01
+outer events (1 s)                                     1842                 1288                0.32                 0.14                0.32                 0.14
+logISI on the pooled train                             1842                 1288                0.77                 0.71                0.77                 0.02
+autoMEA default: network bursts                        1842                 1288                0.00                 0.00                0.00                 0.00
+autoMEA default: network reverberations                1842                 1288                0.00                 0.00                0.00                 0.00
+autoMEA model: network bursts                          1842                 1288                0.00                 0.00                0.00                 0.00
+autoMEA model: network reverberations                  1842                 1288                0.00                 0.00                0.00                 0.00

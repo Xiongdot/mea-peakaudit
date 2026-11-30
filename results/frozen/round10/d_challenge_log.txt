@@ -1,0 +1,424 @@
+
+== synthetic wells, spike trains: poisson (24 wells; statements of each reading)
+-- filter 20 ms
+                      A: says yes (false) A: abstains B 0.1: yes C 0.1: yes B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       24/24        0/24      24/24      24/24      24/24      24/24      24/24      24/24                   0/96
+peaks per event                     24/24        0/24      24/24      24/24      24/24      24/24      24/24      24/24                   0/96
+peaks per active s                   0/24        0/24       0/24       0/24       0/24       0/24       0/24       0/24                   0/96
+one hump                             0/24        0/24       6/24       5/24      13/24      13/24      12/24      13/24                   0/96
+other half                           0/24        6/24      14/24      11/24      21/24      22/24      24/24      24/24                   5/96
+one hump + other half                0/24        0/24       4/24       2/24      11/24      11/24      12/24      13/24                   4/96
+thinned                              0/24       17/24       6/24       6/24       8/24       8/24      10/24      10/24                  56/96
+native                               0/24        0/24       0/24       0/24       0/24       8/24       0/24       8/24                   0/96
+same minus other                     0/24        6/24       0/24      11/24       0/24      22/24       0/24      24/24                   5/96
+-- filter 40 ms
+                      A: says yes (false) A: abstains B 0.1: yes C 0.1: yes B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       14/24        0/24      15/24      15/24      20/24      19/24      24/24      24/24                   0/96
+peaks per event                     14/24        0/24      15/24      15/24      20/24      19/24      24/24      24/24                   0/96
+peaks per active s                   0/24        0/24       0/24       0/24       0/24       0/24       0/24       0/24                   0/96
+one hump                             1/24       10/24      15/24      15/24      20/24      20/24      24/24      24/24                   8/96
+other half                           0/24       15/24      10/24      10/24      14/24      14/24      20/24      19/24                  29/96
+one hump + other half                0/24       11/24      10/24      10/24      14/24      14/24      20/24      19/24                  29/96
+thinned                              0/24       23/24       2/24       2/24       5/24       6/24       9/24       8/24                  68/96
+native                               0/24       10/24       0/24      11/24       0/24      17/24       0/24      15/24                   8/96
+same minus other                     0/24       15/24       0/24      10/24       0/24      14/24       0/24      19/24                  29/96
+-- the reader looks at 20 and 40 ms and says yes if either does
+                      A: says yes (false) A: abstains B 0.1: yes C 0.1: yes B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       24/24        0/24      24/24      24/24      24/24      24/24      24/24      24/24                   0/96
+peaks per event                     24/24        0/24      24/24      24/24      24/24      24/24      24/24      24/24                   0/96
+peaks per active s                   0/24        0/24       0/24       0/24       0/24       0/24       0/24       0/24                   0/96
+one hump                             1/24        0/24      18/24      16/24      23/24      24/24      24/24      24/24                   0/96
+other half                           0/24        6/24      14/24      11/24      21/24      22/24      24/24      24/24                   5/96
+one hump + other half                0/24        0/24      13/24      11/24      21/24      22/24      24/24      24/24                   4/96
+thinned                              0/24       17/24       7/24       7/24       9/24       9/24      11/24      11/24                  56/96
+native                               0/24        0/24       0/24      11/24       0/24      22/24       0/24      15/24                   0/96
+same minus other                     0/24        6/24       0/24      12/24       0/24      22/24       0/24      24/24                   5/96
+
+== synthetic wells, spike trains: regular (24 wells; statements of each reading)
+-- filter 20 ms
+                      A: says yes (false) A: abstains B 0.1: yes C 0.1: yes B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       15/24        0/24      18/24      18/24      22/24      23/24      24/24      24/24                   0/96
+peaks per event                     15/24        0/24      18/24      18/24      22/24      23/24      24/24      24/24                   0/96
+peaks per active s                   0/24        0/24       0/24       0/24       0/24       0/24       0/24       0/24                   0/96
+one hump                             0/24        9/24      16/24      16/24      20/24      21/24      23/24      23/24                   5/96
+other half                           0/24       13/24      14/24      14/24      18/24      17/24      24/24      24/24                  13/96
+one hump + other half                0/24        9/24      13/24      13/24      17/24      16/24      23/24      23/24                  13/96
+thinned                              0/24       18/24       6/24       6/24       8/24       8/24       8/24       8/24                  60/96
+native                               0/24        9/24       0/24      12/24       0/24      13/24       0/24       9/24                   5/96
+same minus other                     0/24       13/24       0/24      14/24       0/24      17/24       0/24      24/24                  13/96
+-- filter 40 ms
+                      A: says yes (false) A: abstains B 0.1: yes C 0.1: yes B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                        3/24        0/24      10/24      10/24      15/24      16/24      22/24      22/24                   0/96
+peaks per event                      3/24        0/24      10/24      10/24      15/24      16/24      22/24      22/24                   0/96
+peaks per active s                   0/24        0/24       0/24       0/24       0/24       0/24       0/24       0/24                   0/96
+one hump                             0/24       20/24       9/24       9/24      15/24      15/24      21/24      20/24                  25/96
+other half                           0/24       24/24       8/24       8/24      12/24      12/24      18/24      17/24                  37/96
+one hump + other half                0/24       20/24       8/24       8/24      12/24      12/24      18/24      17/24                  37/96
+thinned                              0/24       23/24       1/24       1/24       5/24       5/24       7/24       7/24                  72/96
+native                               0/24       20/24       0/24       9/24       0/24      14/24       0/24      11/24                  25/96
+same minus other                     0/24       24/24       0/24       8/24       0/24      12/24       0/24      17/24                  37/96
+-- the reader looks at 20 and 40 ms and says yes if either does
+                      A: says yes (false) A: abstains B 0.1: yes C 0.1: yes B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       15/24        0/24      18/24      18/24      22/24      23/24      24/24      24/24                   0/96
+peaks per event                     15/24        0/24      18/24      18/24      22/24      23/24      24/24      24/24                   0/96
+peaks per active s                   0/24        0/24       0/24       0/24       0/24       0/24       0/24       0/24                   0/96
+one hump                             0/24        9/24      17/24      17/24      21/24      22/24      24/24      24/24                   5/96
+other half                           0/24       13/24      14/24      14/24      18/24      17/24      24/24      24/24                  13/96
+one hump + other half                0/24        9/24      14/24      14/24      18/24      17/24      24/24      24/24                  13/96
+thinned                              0/24       18/24       7/24       7/24       9/24       9/24       9/24       9/24                  60/96
+native                               0/24        9/24       0/24      17/24       0/24      21/24       0/24      15/24                   5/96
+same minus other                     0/24       13/24       0/24      14/24       0/24      17/24       0/24      24/24                  13/96
+
+== synthetic wells, spike trains: bursty (24 wells; statements of each reading)
+-- filter 20 ms
+                      A: says yes (false) A: abstains B 0.1: yes C 0.1: yes B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       24/24        0/24      24/24      24/24      24/24      24/24      24/24      24/24                   0/96
+peaks per event                     24/24        0/24      24/24      24/24      24/24      24/24      24/24      24/24                   0/96
+peaks per active s                   0/24        0/24       0/24       0/24       0/24       0/24       0/24       0/24                   0/96
+one hump                             8/24        0/24       6/24       7/24       9/24       7/24       8/24       7/24                   0/96
+other half                           0/24        0/24       1/24       0/24      21/24      20/24      24/24      24/24                   0/96
+one hump + other half                0/24        0/24       0/24       0/24       6/24       4/24       8/24       7/24                   0/96
+thinned                              0/24       15/24       0/24       0/24       7/24       5/24       8/24      11/24                  54/96
+native                               0/24        0/24       0/24       0/24       0/24       0/24       0/24       1/24                   0/96
+same minus other                     0/24        0/24       0/24       1/24       1/24      20/24       0/24      24/24                   0/96
+-- filter 40 ms
+                      A: says yes (false) A: abstains B 0.1: yes C 0.1: yes B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       24/24        0/24      24/24      24/24      24/24      24/24      24/24      24/24                   0/96
+peaks per event                     21/24        0/24      22/24      23/24      23/24      24/24      24/24      24/24                   0/96
+peaks per active s                   0/24        0/24       0/24       0/24       0/24       0/24       0/24       0/24                   0/96
+one hump                             3/24        1/24      14/24      14/24      21/24      21/24      23/24      23/24                   0/96
+other half                           0/24       10/24      13/24      11/24      16/24      16/24      24/24      22/24                  18/96
+one hump + other half                0/24        1/24       9/24       7/24      15/24      15/24      23/24      21/24                  14/96
+thinned                              0/24       19/24       1/24       1/24       6/24       6/24       8/24       8/24                  65/96
+native                               0/24        1/24       0/24       0/24       0/24       7/24       0/24      13/24                   0/96
+same minus other                     0/24       10/24       0/24       8/24       0/24      16/24       0/24      22/24                  18/96
+-- the reader looks at 20 and 40 ms and says yes if either does
+                      A: says yes (false) A: abstains B 0.1: yes C 0.1: yes B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       24/24        0/24      24/24      24/24      24/24      24/24      24/24      24/24                   0/96
+peaks per event                     24/24        0/24      24/24      24/24      24/24      24/24      24/24      24/24                   0/96
+peaks per active s                   0/24        0/24       0/24       0/24       0/24       0/24       0/24       0/24                   0/96
+one hump                            10/24        0/24      18/24      17/24      23/24      22/24      23/24      23/24                   0/96
+other half                           0/24        0/24      13/24      11/24      21/24      20/24      24/24      24/24                   0/96
+one hump + other half                0/24        0/24       9/24       7/24      20/24      19/24      23/24      23/24                   0/96
+thinned                              0/24       15/24       1/24       1/24       9/24       7/24      10/24      13/24                  54/96
+native                               0/24        0/24       0/24       0/24       0/24       7/24       0/24      13/24                   0/96
+same minus other                     0/24        0/24       0/24       8/24       1/24      20/24       0/24      24/24                   0/96
+
+== R1: can the reading separate B and C (depth 0.2 and 0.4) from A?  area under the ROC curve of the statistic each reading thresholds; 20 ms | 40 ms
+                            AUC 20 ms  AUC 40 ms
+poisson peaks per min            0.55       0.79
+        peaks per event          0.55       0.79
+        peaks per active s       0.53       0.79
+        one hump                 0.65       1.00
+        other half               1.00       1.00
+regular peaks per min            0.81       0.90
+        peaks per event          0.81       0.90
+        peaks per active s       0.84       0.87
+        one hump                 0.97       1.00
+        other half               1.00       1.00
+bursty  peaks per min            0.47       0.65
+        peaks per event          0.46       0.65
+        peaks per active s       0.41       0.74
+        one hump                 0.38       0.91
+        other half               1.00       0.99
+
+-- the same for the simple readings by density of the plateau (thirds of the wells; all spike-train statistics pooled; 20 ms)
+                                 peaks per min  peaks per event  peaks per active s  one hump  other half
+sparse (0.6-0.8 spikes per bin)           0.81             0.83                0.74      0.97        0.99
+middle (0.9-2.2 spikes per bin)           0.63             0.63                0.62      0.67        1.00
+dense (2.6-7.0 spikes per bin)            0.43             0.43                0.36      0.31        1.00
+
+== sensitivity at the same false-positive rate: threshold of each statistic set so that 1 of the 24 A wells (per spike-train statistic) is called yes; share of B and C wells above it
+              peaks per min, depth 0.2 peaks per min, depth 0.4 peaks per event, depth 0.2 peaks per event, depth 0.4 peaks per active s, depth 0.2 peaks per active s, depth 0.4 one hump, depth 0.2 one hump, depth 0.4 other half, depth 0.2 other half, depth 0.4
+poisson 20 ms                     0/48                     0/48                       0/48                       0/48                          2/48                          0/48               28/48               28/48                 48/48                 48/48
+        40 ms                    18/48                    24/48                      18/48                      24/48                         24/48                         36/48               45/48               46/48                 44/48                 48/48
+regular 20 ms                    12/48                    13/48                      13/48                      13/48                         29/48                         40/48               46/48               45/48                 48/48                 48/48
+        40 ms                    30/48                    40/48                      30/48                      40/48                         36/48                         40/48               36/48               35/48                 33/48                 48/48
+bursty  20 ms                     0/48                     0/48                       0/48                       0/48                          2/48                          0/48               11/48               13/48                 48/48                 48/48
+        40 ms                     7/48                     7/48                       7/48                       7/48                         22/48                         33/48               31/48               35/48                 46/48                 48/48
+
+== old reading wrong -> new right, old right -> new wrong (new = one hump + other half; wells A and B, C at depth 0.2 and 0.4; all spike-train statistics)
+-- 20 ms
+                                          both right  old wrong, new right  old right, new wrong  both wrong  new abstains  judgments
+peaks per min      one hump + other half         151                    63                   120           0            26        360
+                   other half                    263                    53                     7           0            37        360
+peaks per event    one hump + other half         151                    63                   120           0            26        360
+                   other half                    263                    53                     7           0            37        360
+peaks per active s one hump + other half          63                   151                     0         120            26        360
+                   other half                     53                   263                     0           7            37        360
+one hump           one hump + other half         206                     8                     6         114            26        360
+                   other half                    196                   120                     6           1            37        360
+other half         one hump + other half         204                    10                   112           8            26        360
+same minus other   one hump + other half         127                    87                    58          62            26        360
+                   other half                    184                   132                     1           6            37        360
+native             one hump + other half          95                   119                     0         120            26        360
+                   other half                     85                   231                     0           7            37        360
+-- 40 ms
+                                          both right  old wrong, new right  old right, new wrong  both wrong  new abstains  judgments
+peaks per min      one hump + other half         201                    39                     8           0           112        360
+                   other half                    204                    23                     0           0           133        360
+peaks per event    one hump + other half         204                    36                     7           1           112        360
+                   other half                    204                    23                     0           0           133        360
+peaks per active s one hump + other half          40                   200                     0           8           112        360
+                   other half                     23                   204                     0           0           133        360
+one hump           one hump + other half         237                     3                     0           8           112        360
+                   other half                    220                     7                     0           0           133        360
+other half         one hump + other half         223                    17                     4           4           112        360
+same minus other   one hump + other half         121                   119                     2           6           112        360
+                   other half                    123                   104                     0           0           133        360
+native             one hump + other half          95                   145                     0           8           112        360
+                   other half                     78                   149                     0           0           133        360
+
+== R4: label of the read-out among the wells that the other half recognises (depth 0.2 and 0.4)
+-- 20 ms
+label               event-specific  halves disagree  stable template
+background version                                                  
+bursty     B                     0                2               43
+           C                    44                0                0
+poisson    B                     0                0               45
+           C                    46                0                0
+regular    B                     0                0               42
+           C                    41                0                0
+-- 40 ms
+label               event-specific  stable template
+background version                                 
+bursty     B                     0               40
+           C                    38                0
+poisson    B                     0               34
+           C                    33                0
+regular    B                     0               30
+           C                    29                0
+
+== R5: outer starts per minute, version / R of the same well (20 ms rows; the events do not depend on the filter)
+                    median within 0.8-1.25 within 1.4-1.6
+background version                                       
+bursty     A         1.000           23/24           0/24
+           B         1.000           72/72           0/72
+           C         1.000           72/72           0/72
+           N         1.497            0/24          15/24
+poisson    A         1.000           24/24           0/24
+           B         1.000           72/72           0/72
+           C         1.000           72/72           0/72
+           N         1.497            0/24          15/24
+regular    A         1.000           24/24           0/24
+           B         1.000           72/72           0/72
+           C         1.000           72/72           0/72
+           N         1.494            0/24          15/24
+
+-- what the simple readings say about N (only the number of events rose 1.5-fold; truth for 'more common rises inside events': no)
+           peaks per min peaks per event peaks per active s
+background                                                 
+bursty             24/24            0/24               0/24
+poisson            24/24            0/24               0/24
+regular            24/24            0/24               0/24
+
+== real backgrounds: statements on the untouched recordings (yes = a common rise beyond one rise and fall is stated before anything is written)
+                                  one hump       other half       one hump + other half       native      
+                                        20    40         20    40                    20    40     20    40
+background                                                                                                
+Figshare culture 1, control wells     0/14  0/14       5/14  5/14                  0/14  0/14   0/14  0/14
+Figshare culture 2, control wells     0/14  0/14       0/14  0/14                  0/14  0/14   0/14  0/14
+Tampere hPSC, baseline                0/24  0/24       0/24  0/24                  0/24  0/24   0/24  0/24
+label                                       event-specific  halves disagree  no shared rise  not scorable  stable template
+background                        sigma_ms                                                                                
+Figshare culture 1, control wells 20                     4                1               7             1                1
+                                  40                     4                1               0             9                0
+Figshare culture 2, control wells 20                     0                0               3            11                0
+                                  40                     0                0               0            14                0
+Tampere hPSC, baseline            20                     0                0              23             1                0
+                                  40                     0                1              21             2                0
+
+== tails written into real wells: Figshare culture 1, control wells (14 wells)
+-- filter 20 ms
+                      A: says yes (false) A: abstains B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       13/14        0/14      13/14      13/14      13/14      13/14                   0/56
+peaks per event                     13/14        0/14      13/14      13/14      13/14      13/14                   0/56
+peaks per active s                  13/14        0/14      13/14      13/14      13/14      13/14                   0/56
+one hump                             0/14        0/14       0/14       0/14       0/14       0/14                   0/56
+other half                           5/14        0/14      14/14      14/14      14/14      14/14                   0/56
+one hump + other half                0/14        0/14       0/14       0/14       0/14       0/14                   0/56
+thinned                              0/14        0/14       0/14       0/14       0/14       1/14                   0/56
+native                               0/14        0/14       0/14       0/14       0/14       0/14                   0/56
+same minus other                     3/14        0/14      10/14      14/14      13/14      14/14                   0/56
+-- filter 40 ms
+                      A: says yes (false) A: abstains B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       12/14        0/14      14/14      14/14      14/14      14/14                   0/56
+peaks per event                     12/14        0/14      14/14      14/14      14/14      14/14                   0/56
+peaks per active s                  11/14        0/14      14/14      14/14      14/14      14/14                   0/56
+one hump                             0/14        0/14       8/14       7/14       7/14       7/14                   0/56
+other half                           8/14        0/14      14/14      14/14      14/14      14/14                   0/56
+one hump + other half                0/14        0/14       8/14       7/14       7/14       7/14                   0/56
+thinned                              3/14        0/14      14/14      14/14      14/14      14/14                   0/56
+native                               0/14        0/14       2/14       9/14       0/14       1/14                   0/56
+same minus other                     6/14        0/14      10/14      14/14      13/14      14/14                   0/56
+-- the reader looks at 20 and 40 ms and says yes if either does
+                      A: says yes (false) A: abstains B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       13/14        0/14      14/14      14/14      14/14      14/14                   0/56
+peaks per event                     13/14        0/14      14/14      14/14      14/14      14/14                   0/56
+peaks per active s                  13/14        0/14      14/14      14/14      14/14      14/14                   0/56
+one hump                             0/14        0/14       8/14       7/14       7/14       7/14                   0/56
+other half                           8/14        0/14      14/14      14/14      14/14      14/14                   0/56
+one hump + other half                0/14        0/14       8/14       7/14       7/14       7/14                   0/56
+thinned                              3/14        0/14      14/14      14/14      14/14      14/14                   0/56
+native                               0/14        0/14       2/14       9/14       0/14       1/14                   0/56
+same minus other                     6/14        0/14      10/14      14/14      13/14      14/14                   0/56
+
+== tails written into real wells: Figshare culture 2, control wells (14 wells)
+-- filter 20 ms
+                      A: says yes (false) A: abstains B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       14/14        0/14      14/14      14/14      14/14      14/14                   0/56
+peaks per event                     13/14        0/14      14/14      13/14      14/14      14/14                   0/56
+peaks per active s                  12/14        0/14      12/14      12/14      12/14      12/14                   0/56
+one hump                             0/14        0/14       0/14       0/14       0/14       0/14                   0/56
+other half                           0/14        1/14      13/14      13/14      13/14      13/14                   4/56
+one hump + other half                0/14        0/14       0/14       0/14       0/14       0/14                   0/56
+thinned                              0/14        1/14       6/14       4/14       9/14      10/14                   4/56
+native                               0/14        1/14       0/14       0/14       0/14       0/14                   4/56
+same minus other                     1/14        1/14       8/14      13/14      10/14      13/14                   4/56
+-- filter 40 ms
+                      A: says yes (false) A: abstains B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       14/14        0/14      14/14      14/14      14/14      14/14                   0/56
+peaks per event                     13/14        0/14      13/14      13/14      13/14      13/14                   0/56
+peaks per active s                   5/14        0/14      10/14      10/14      12/14      12/14                   0/56
+one hump                             0/14        1/14      13/14      11/14      13/14      13/14                   4/56
+other half                           1/14        3/14      13/14      13/14      13/14      13/14                   4/56
+one hump + other half                0/14        1/14      13/14      11/14      13/14      13/14                   4/56
+thinned                              0/14        2/14       9/14       8/14      10/14       9/14                   8/56
+native                               0/14        1/14       5/14      13/14       2/14       6/14                   4/56
+same minus other                     4/14        3/14       8/14      13/14      10/14      13/14                   4/56
+-- the reader looks at 20 and 40 ms and says yes if either does
+                      A: says yes (false) A: abstains B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       14/14        0/14      14/14      14/14      14/14      14/14                   0/56
+peaks per event                     13/14        0/14      14/14      13/14      14/14      14/14                   0/56
+peaks per active s                  12/14        0/14      12/14      12/14      12/14      12/14                   0/56
+one hump                             0/14        0/14      13/14      11/14      13/14      13/14                   0/56
+other half                           1/14        1/14      13/14      13/14      13/14      13/14                   4/56
+one hump + other half                0/14        0/14      13/14      11/14      13/14      13/14                   0/56
+thinned                              0/14        1/14      10/14       8/14      13/14      13/14                   4/56
+native                               0/14        1/14       5/14      13/14       2/14       6/14                   4/56
+same minus other                     4/14        1/14       8/14      13/14      10/14      13/14                   4/56
+
+== tails written into real wells: Tampere hPSC, baseline (24 wells)
+-- filter 20 ms
+                      A: says yes (false) A: abstains B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                        4/24        0/24       4/24       5/24       4/24       4/24                   0/96
+peaks per event                      5/24        0/24       5/24       5/24       5/24       5/24                   0/96
+peaks per active s                   4/24        0/24       4/24       4/24       4/24       4/24                   0/96
+one hump                             0/24        0/24       0/24       0/24       0/24       0/24                   0/96
+other half                           0/24        1/24       3/24       3/24      23/24      23/24                   4/96
+one hump + other half                0/24        0/24       0/24       0/24       0/24       0/24                   0/96
+thinned                              0/24        3/24       0/24       0/24       1/24       0/24                  12/96
+native                               0/24        0/24       0/24       0/24       0/24       0/24                   0/96
+same minus other                     0/24        1/24      21/24      19/24      23/24      23/24                   4/96
+-- filter 40 ms
+                      A: says yes (false) A: abstains B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       16/24        0/24      24/24      24/24      24/24      24/24                   0/96
+peaks per event                     17/24        0/24      24/24      24/24      24/24      24/24                   0/96
+peaks per active s                  14/24        0/24      24/24      24/24      24/24      24/24                   0/96
+one hump                             0/24        1/24       1/24       1/24       8/24       7/24                   1/96
+other half                           1/24        1/24      21/24      22/24      23/24      23/24                   4/96
+one hump + other half                0/24        1/24       1/24       0/24       8/24       7/24                   1/96
+thinned                              0/24        8/24       0/24       0/24       3/24       3/24                  35/96
+native                               0/24        1/24       4/24       2/24       6/24       3/24                   4/96
+same minus other                    19/24        1/24      23/24      23/24      23/24      23/24                   4/96
+-- the reader looks at 20 and 40 ms and says yes if either does
+                      A: says yes (false) A: abstains B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       16/24        0/24      24/24      24/24      24/24      24/24                   0/96
+peaks per event                     17/24        0/24      24/24      24/24      24/24      24/24                   0/96
+peaks per active s                  14/24        0/24      24/24      24/24      24/24      24/24                   0/96
+one hump                             0/24        0/24       1/24       1/24       8/24       7/24                   0/96
+other half                           1/24        1/24      21/24      22/24      23/24      23/24                   4/96
+one hump + other half                0/24        0/24       1/24       0/24       8/24       7/24                   0/96
+thinned                              0/24        3/24       0/24       0/24       4/24       3/24                  12/96
+native                               0/24        0/24       4/24       2/24       6/24       3/24                   0/96
+same minus other                    19/24        1/24      23/24      23/24      23/24      23/24                   4/96
+
+-- the same, only wells whose untouched recording the other half does NOT call a shared rise at that width
+
+== Figshare culture 1, control wells (9 wells with a quiet read-out before writing)
+-- filter 20 ms
+                      A: says yes (false) A: abstains B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                         9/9         0/9        9/9        9/9        9/9        9/9                   0/36
+peaks per event                       9/9         0/9        9/9        9/9        9/9        9/9                   0/36
+peaks per active s                    9/9         0/9        9/9        9/9        9/9        9/9                   0/36
+one hump                              0/9         0/9        0/9        0/9        0/9        0/9                   0/36
+other half                            0/9         0/9        9/9        9/9        9/9        9/9                   0/36
+one hump + other half                 0/9         0/9        0/9        0/9        0/9        0/9                   0/36
+thinned                               0/9         0/9        0/9        0/9        0/9        0/9                   0/36
+native                                0/9         0/9        0/9        0/9        0/9        0/9                   0/36
+same minus other                      0/9         0/9        6/9        9/9        9/9        9/9                   0/36
+-- filter 40 ms
+                      A: says yes (false) A: abstains B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                         9/9         0/9        9/9        9/9        9/9        9/9                   0/36
+peaks per event                       9/9         0/9        9/9        9/9        9/9        9/9                   0/36
+peaks per active s                    9/9         0/9        9/9        9/9        9/9        9/9                   0/36
+one hump                              0/9         0/9        8/9        7/9        7/9        7/9                   0/36
+other half                            3/9         0/9        9/9        9/9        9/9        9/9                   0/36
+one hump + other half                 0/9         0/9        8/9        7/9        7/9        7/9                   0/36
+thinned                               0/9         0/9        9/9        9/9        9/9        9/9                   0/36
+native                                0/9         0/9        2/9        6/9        0/9        0/9                   0/36
+same minus other                      1/9         0/9        6/9        9/9        9/9        9/9                   0/36
+
+== Figshare culture 2, control wells (14 wells with a quiet read-out before writing)
+-- filter 20 ms
+                      A: says yes (false) A: abstains B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       14/14        0/14      14/14      14/14      14/14      14/14                   0/56
+peaks per event                     13/14        0/14      14/14      13/14      14/14      14/14                   0/56
+peaks per active s                  12/14        0/14      12/14      12/14      12/14      12/14                   0/56
+one hump                             0/14        0/14       0/14       0/14       0/14       0/14                   0/56
+other half                           0/14        1/14      13/14      13/14      13/14      13/14                   4/56
+one hump + other half                0/14        0/14       0/14       0/14       0/14       0/14                   0/56
+thinned                              0/14        1/14       6/14       4/14       9/14      10/14                   4/56
+native                               0/14        1/14       0/14       0/14       0/14       0/14                   4/56
+same minus other                     1/14        1/14       8/14      13/14      10/14      13/14                   4/56
+-- filter 40 ms
+                      A: says yes (false) A: abstains B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       14/14        0/14      14/14      14/14      14/14      14/14                   0/56
+peaks per event                     13/14        0/14      13/14      13/14      13/14      13/14                   0/56
+peaks per active s                   5/14        0/14      10/14      10/14      12/14      12/14                   0/56
+one hump                             0/14        1/14      13/14      11/14      13/14      13/14                   4/56
+other half                           1/14        3/14      13/14      13/14      13/14      13/14                   4/56
+one hump + other half                0/14        1/14      13/14      11/14      13/14      13/14                   4/56
+thinned                              0/14        2/14       9/14       8/14      10/14       9/14                   8/56
+native                               0/14        1/14       5/14      13/14       2/14       6/14                   4/56
+same minus other                     4/14        3/14       8/14      13/14      10/14      13/14                   4/56
+
+== Tampere hPSC, baseline (24 wells with a quiet read-out before writing)
+-- filter 20 ms
+                      A: says yes (false) A: abstains B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                        4/24        0/24       4/24       5/24       4/24       4/24                   0/96
+peaks per event                      5/24        0/24       5/24       5/24       5/24       5/24                   0/96
+peaks per active s                   4/24        0/24       4/24       4/24       4/24       4/24                   0/96
+one hump                             0/24        0/24       0/24       0/24       0/24       0/24                   0/96
+other half                           0/24        1/24       3/24       3/24      23/24      23/24                   4/96
+one hump + other half                0/24        0/24       0/24       0/24       0/24       0/24                   0/96
+thinned                              0/24        3/24       0/24       0/24       1/24       0/24                  12/96
+native                               0/24        0/24       0/24       0/24       0/24       0/24                   0/96
+same minus other                     0/24        1/24      21/24      19/24      23/24      23/24                   4/96
+-- filter 40 ms
+                      A: says yes (false) A: abstains B 0.2: yes C 0.2: yes B 0.4: yes C 0.4: yes B, C at 0.2+: abstains
+peaks per min                       16/24        0/24      24/24      24/24      24/24      24/24                   0/96
+peaks per event                     17/24        0/24      24/24      24/24      24/24      24/24                   0/96
+peaks per active s                  14/24        0/24      24/24      24/24      24/24      24/24                   0/96
+one hump                             0/24        1/24       1/24       1/24       8/24       7/24                   1/96
+other half                           1/24        1/24      21/24      22/24      23/24      23/24                   4/96
+one hump + other half                0/24        1/24       1/24       0/24       8/24       7/24                   1/96
+thinned                              0/24        8/24       0/24       0/24       3/24       3/24                  35/96
+native                               0/24        1/24       4/24       2/24       6/24       3/24                   4/96
+same minus other                    19/24        1/24      23/24      23/24      23/24      23/24                   4/96
+
+== real backgrounds, label of the read-out among recognised wells
+label                                               event-specific  halves disagree  stable template
+background                        sigma_ms version                                                  
+Figshare culture 1, control wells 20       B                     9                0               19
+                                           C                    28                0                0
+                                  40       B                     8                1               19
+                                           C                    28                0                0
+Figshare culture 2, control wells 20       B                     3                2               21
+                                           C                    26                0                0
+                                  40       B                     3                2               21
+                                           C                    26                0                0
+Tampere hPSC, baseline            20       B                    20                6                0
+                                           C                    26                0                0
+                                  40       B                    36                7                1
+                                           C                    45                0                0

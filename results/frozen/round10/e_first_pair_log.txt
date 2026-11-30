@@ -1,0 +1,83 @@
+== challenge wells (Poisson trains, 24 wells): wells called 'common rise' by the read-out on the other electrodes; A = plateau (should be 0), B / C = waves
+-- 1 wave(s) per event
+                                             yes                             abstain                         pairs (median)                            
+what                                           A  B 0.2  B 0.4  C 0.2  C 0.4       A B 0.2 B 0.4 C 0.2 C 0.4              A  B 0.2  B 0.4  C 0.2  C 0.4
+pairing                           sigma_ms                                                                                                             
+consecutive late peaks (default)  20        0/24   3/24   0/24   9/24   3/24      14    20    23    14    15           13.0    8.5    2.5   18.0    6.0
+                                  40        0/24   0/24   0/24   0/24   0/24      24    24    24    24    24            0.0    0.0    0.0    0.0    0.0
+late peak with the peak before it 20        1/24  24/24  24/24  24/24  24/24       4     0     0     0     0          106.5  151.0  145.0  155.0  151.0
+                                  40        0/24  20/24  24/24  18/24  24/24      15     4     0     6     0            9.0   91.5  137.0   85.0  137.0
+label                                               event-specific  mixed  stable template
+pairing                           sigma_ms version                                        
+consecutive late peaks (default)  20       B                     0      0                3
+                                           C                    12      0                0
+late peak with the peak before it 20       B                     0      0               48
+                                           C                    46      2                0
+                                  40       B                     0      0               44
+                                           C                    37      5                0
+-- 3 wave(s) per event
+                                             yes                             abstain                         pairs (median)                            
+what                                           A  B 0.2  B 0.4  C 0.2  C 0.4       A B 0.2 B 0.4 C 0.2 C 0.4              A  B 0.2  B 0.4  C 0.2  C 0.4
+pairing                           sigma_ms                                                                                                             
+consecutive late peaks (default)  20        0/24  20/24  24/24  21/24  24/24       7     4     0     3     0          197.5  285.0  300.5  274.5  305.5
+                                  40        0/24  15/24  20/24  14/24  20/24      15     9     4    10     4            5.0   88.5  254.5   74.5  238.5
+late peak with the peak before it 20        1/24  24/24  24/24  24/24  24/24       0     0     0     0     0          341.5  432.0  447.0  421.5  452.5
+                                  40        0/24  20/24  24/24  20/24  24/24       9     4     0     4     0           62.5  220.0  389.5  208.5  375.0
+label                                               event-specific  mixed  stable template
+pairing                           sigma_ms version                                        
+consecutive late peaks (default)  20       B                     0      0               44
+                                           C                    45      0                0
+                                  40       B                     0      0               35
+                                           C                    34      0                0
+late peak with the peak before it 20       B                     0      0               48
+                                           C                    48      0                0
+                                  40       B                     0      0               44
+                                           C                    43      1                0
+
+== organoid recordings (Trujillo), bicuculline and control wells: pairs summed over the two halves; read-out same event / one hump (means); labels of the two halves
+-- 20 ms
+                            pairs          same         other          hump                                 labels                                 
+pairing                   default first default first default first default first                          default                            first
+day    well group   stage                                                                                                                          
+161217 5    control pre        47    49    0.83  0.69    0.11 -0.02    0.11 -0.02                   event-specific                   event-specific
+                    post      201   206    0.77  0.65    0.09  0.01    0.12  0.01  event-specific / event-specific  event-specific / event-specific
+       6    control post       19    20    2.32  1.86   -0.54 -0.63    0.34 -0.02                   event-specific                   event-specific
+       8    BIC     pre        41    48    0.81  0.58    0.08 -0.06    0.16 -0.02  event-specific / event-specific  event-specific / event-specific
+                    post       35    39    0.95  0.39    0.40 -0.21    0.62 -0.05  event-specific / event-specific  event-specific / event-specific
+       9    control pre        58    70    2.17  2.07   -0.15 -0.18    0.09 -0.01  event-specific / event-specific  event-specific / event-specific
+                    post       65    81    1.68  1.62    0.03 -0.02    0.08 -0.02  event-specific / event-specific  event-specific / event-specific
+       10   control pre        94   110    1.92  1.69   -0.06 -0.11    0.16 -0.01  event-specific / event-specific  event-specific / event-specific
+                    post      105   120    1.80  1.61    0.13 -0.07    0.28  0.05  event-specific / event-specific  event-specific / event-specific
+       12   BIC     pre        69    88    2.29  2.02    0.04 -0.05    0.20 -0.01  event-specific / event-specific  event-specific / event-specific
+                    post       57    62    4.26  5.92    0.82  1.18    3.45  5.02    event-specific / not scorable    event-specific / not scorable
+170207 5    control pre       102   113    1.33  1.09    0.12 -0.09    0.19 -0.01  event-specific / event-specific  event-specific / event-specific
+                    post      126   148    1.28  0.84    0.18 -0.13    0.36 -0.01  event-specific / event-specific  event-specific / event-specific
+       8    BIC     pre        38    67    1.33  1.02   -0.01 -0.26    0.38  0.04  event-specific / event-specific  event-specific / event-specific
+                    post        4    54    0.63  0.54    0.23 -0.08    0.54 -0.03      not scorable / not scorable  event-specific / event-specific
+       9    control pre        43    87    1.28  1.22    0.26  0.23    0.11 -0.03  event-specific / event-specific  event-specific / event-specific
+                    post       40    87    1.49  1.48    0.01  0.07    0.11 -0.01  event-specific / event-specific  event-specific / event-specific
+       12   BIC     pre        34   108    0.90  0.62    0.29  0.01    0.19 -0.02  event-specific / event-specific  event-specific / event-specific
+                    post       14    72    2.11  0.75    0.61  0.05    1.30  0.02    event-specific / not scorable  event-specific / event-specific
+-- 40 ms
+                            pairs          same          other          hump                                  labels                                  
+pairing                   default first default  first default first default  first                          default                             first
+day    well group   stage                                                                                                                             
+161217 5    control pre        20    22    1.68   1.30    0.21 -0.01    0.25  -0.02                   event-specific                    event-specific
+                    post       92    96    1.39   1.07    0.25  0.01    0.25  -0.02  event-specific / event-specific   event-specific / event-specific
+       6    control post       12    13    2.34   2.02   -0.75 -0.78    0.37  -0.03                   event-specific                    event-specific
+       8    BIC     pre        22    29    0.79   0.50    0.07 -0.12    0.15  -0.05    not scorable / event-specific   event-specific / event-specific
+                    post       10    13    1.56   0.69    0.85 -0.25    1.06  -0.03      not scorable / not scorable       not scorable / not scorable
+       9    control pre        53    65    1.32   1.25   -0.07 -0.16    0.05  -0.04  event-specific / event-specific   event-specific / event-specific
+                    post       46    62    1.28   1.24    0.01  0.01    0.07  -0.02  event-specific / event-specific   event-specific / event-specific
+       10   control pre        77    93    1.83   1.57   -0.09 -0.20    0.17  -0.02  event-specific / event-specific   event-specific / event-specific
+                    post       90   103    1.73   1.50    0.11 -0.06    0.28   0.00  event-specific / event-specific   event-specific / event-specific
+       12   BIC     pre        53    72    1.87   1.67    0.05 -0.04    0.14  -0.04  event-specific / event-specific   event-specific / event-specific
+                    post        9     9   16.79  18.14    0.09  0.20   10.47  11.84      not scorable / not scorable       not scorable / not scorable
+170207 5    control pre        42    53    2.63   2.03    0.45 -0.11    0.38  -0.02  event-specific / event-specific   event-specific / event-specific
+                    post       37    59    2.29   1.71    0.38 -0.23    0.57  -0.04  event-specific / event-specific   event-specific / event-specific
+       8    BIC     pre        18    39    1.41   1.11   -0.07 -0.27    0.41  -0.04    not scorable / event-specific   event-specific / event-specific
+                    post        0    29     NaN   0.56     NaN -0.06     NaN  -0.08      not scorable / not scorable   event-specific / event-specific
+       9    control pre         7    47    1.25   1.41    0.22  0.55    0.11  -0.03      not scorable / not scorable  stable template / event-specific
+                    post       17    62    1.53   1.49   -0.53  0.04    0.11  -0.03      not scorable / not scorable   event-specific / event-specific
+       12   BIC     pre         0    64     NaN   0.53     NaN -0.00     NaN  -0.07      not scorable / not scorable   event-specific / event-specific
+                    post       10    46    1.57   0.52    0.19 -0.05    0.92  -0.10    event-specific / not scorable   event-specific / event-specific

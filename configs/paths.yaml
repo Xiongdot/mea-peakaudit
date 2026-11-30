@@ -1,0 +1,8 @@
+# Where the raw public recordings are read from. Relative paths are relative to the repository root.
+# The environment variable MEA_PEAKAUDIT_DATA overrides data_root.
+# data/SOURCES.md says how each folder is obtained; nothing under data/raw is part of the repository.
+paths:
+  data_root: "data/raw"
+  figshare_dir: "figshare_27110542"      # mouse cortical cultures, two plates (DIV17, DIV18)
+  tampere_repo: "tampere_gin/repo"       # clone of the G-Node repository (pointer files, experiment logs)
+  tampere_files: "tampere_gin/files"     # spike files fetched by analysis/00_fetch_tampere.py

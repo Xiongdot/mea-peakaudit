@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below and this repository."
+title: "mea-peakaudit: interpreting population-rate peaks in multielectrode array recordings"
+type: software
+authors:
+  - family-names: Xiong
+    given-names: Xiong
+  - family-names: Teng
+    given-names: Yue
+version: 1.0.0
+date-released: "2026-11-30"
+repository-code: "https://github.com/Xiongdot/mea-peakaudit"
+license: BSD-3-Clause
+keywords:
+  - microelectrode arrays
+  - neuronal cultures
+  - network bursts
+  - peak detection
+  - calibration
+preferred-citation:
+  type: unpublished
+  title: "More Peaks, Fewer Network Starts: Interpreting Population-Rate Peaks in Multielectrode Array Recordings"
+  authors:
+    - family-names: Xiong
+      given-names: Xiong
+    - family-names: Teng
+      given-names: Yue
+  year: 2026
+  notes: "Manuscript; this entry will be replaced by the journal reference."

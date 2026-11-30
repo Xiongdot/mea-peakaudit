@@ -1,0 +1,19 @@
+== the review's read-out recomputed (mean of the two electrode splits): first peaks and late rise / first peak, before -> after
+   161217 well  5 control   events   4.5 ->   7.5   late rise +0.271 -> +0.144
+   161217 well  6 control   events   3.0 ->   3.0   late rise +0.519 -> +0.674
+   161217 well  7 CNQX+AP5  events   3.0 ->   0.0   late rise +0.368 -> +nan
+   161217 well  8 BIC       events   4.0 ->   8.0   late rise +0.130 -> +0.166
+   161217 well  9 control   events   6.0 ->   8.0   late rise +0.361 -> +0.514
+   161217 well 10 control   events  10.0 ->  12.0   late rise +0.274 -> +0.417
+   161217 well 11 CNQX+AP5  events   7.0 ->   0.0   late rise +0.484 -> +nan
+   161217 well 12 BIC       events  11.0 ->  20.0   late rise +0.532 -> +0.000
+   170207 well  5 control   events  10.0 ->  20.0   late rise +0.112 -> +0.092
+   170207 well  6 baclofen  events   5.0 ->   0.0   late rise +0.108 -> +nan
+   170207 well  7 CNQX+AP5  events  10.0 ->   0.0   late rise +0.407 -> +nan
+   170207 well  8 BIC       events  16.0 ->  42.0   late rise +0.183 -> +0.077
+   170207 well  9 control   events  29.0 ->  39.0   late rise +0.201 -> +0.124
+   170207 well 10 baclofen  events  38.0 ->   0.0   late rise +0.027 -> +nan
+   170207 well 11 CNQX+AP5  events  13.0 ->   0.0   late rise +0.279 -> +nan
+   170207 well 12 BIC       events  38.0 ->  56.0   late rise +0.244 -> +0.074
+-- well 12, events still active 200-280 ms after the first peak (10 % | 20 % of the peak), per split: 161217 pre split 0: 12 | 11 of 12; 161217 pre split 1: 10 | 4 of 10; 161217 post split 0: 1 | 0 of 20; 161217 post split 1: 1 | 0 of 20; 170207 pre split 0: 38 | 38 of 38; 170207 pre split 1: 38 | 38 of 38; 170207 post split 0: 56 | 56 of 56; 170207 post split 1: 56 | 56 of 56
+-- against the review's table (16 well-days): events identical before 16, after 16; largest difference in the late rise: before 0.0000, after 0.0000

@@ -1,0 +1,11 @@
+# The versions with which the numbers of the paper were computed (Python 3.12).
+# Model draws depend on the random-number streams of numpy and on the peak finder of scipy: with these versions the
+# refit of Fig. 3 equals the frozen export to the last digit; with other versions the counts and decisions are the
+# same kind of quantity but single draws may differ.
+numpy==2.5.0
+scipy==1.18.0
+pandas==3.0.3
+scikit-learn==1.9.0
+matplotlib==3.11.1
+pyyaml==6.0.3
+pytest==8.4.2

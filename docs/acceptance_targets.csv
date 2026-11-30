@@ -1,0 +1,163 @@
+paper_location,key,paper_value,decimals,note
+Fig. 1 / Results A,fig1.gabazine.starts_median,0.64,2,four gabazine wells of one plate; median of post/pre
+Fig. 1 / Results A,fig1.gabazine.peaks_median,1.47,2,
+Fig. 1 / Results A,fig1.gabazine.expected_median,1.45,2,single-rise expectation
+Supplementary Table S6,tableS6.A5.1s.starts,0.586,3,merge gap 1 s (primary)
+Supplementary Table S6,tableS6.A5.1s.peaks,1.221,3,
+Supplementary Table S6,tableS6.A6.1s.starts,0.486,3,
+Supplementary Table S6,tableS6.A6.1s.peaks,1.107,3,
+Supplementary Table S6,tableS6.A7.1s.starts,0.838,3,
+Supplementary Table S6,tableS6.A7.1s.peaks,1.722,3,
+Supplementary Table S6,tableS6.A8.1s.starts,0.690,3,
+Supplementary Table S6,tableS6.A8.1s.peaks,1.730,3,
+Supplementary Table S6,tableS6.A7.2s.starts,1.076,3,merge gap 2 s: starts and peaks both rise in this well
+Supplementary Table S6,tableS6.A7.2s.peaks,1.738,3,
+Fig. 2,fig2.div17_control.median_all_spikes,427,0,median late-inclusive peak count of the DIV17 control wells
+Fig. 2,fig2.div17_control.median_scaled_half,230,0,smoothed count multiplied by 0.5
+Fig. 2,fig2.div17_control.median_random_half,623,0,half of the spikes kept at random
+Fig. 2,fig2.random_above_scaled,48/48,,all wells of both plates
+Fig. 2,fig2.div17_control.random_above_all,13/14,,DIV17 control wells only
+Fig. 3,fig3.A_to_B.observed_late_peaks,469,0,DIV18 well A4; first electrode assignment
+Fig. 3,fig3.B_to_A.observed_late_peaks,542,0,second electrode assignment
+Fig. 3,fig3.A_to_B.expected_late_peaks,474.3,1,mean of 200 draws with the seed of the paper
+Fig. 3,fig3.B_to_A.expected_late_peaks,534.2,1,
+Fig. 3,fig3.A_to_B.heldout_contrast,0.74,2,
+Fig. 3,fig3.B_to_A.heldout_contrast,0.62,2,
+Fig. 4b,fig4b.deep.versions,94,,47 backgrounds x 2 deep-wave versions; matched versions not independent wells
+Fig. 4b,fig4b.deep.count_excess_positive,0/94,,
+Fig. 4b,fig4b.deep.heldout_positive,90/94,,
+Fig. 4b,fig4b.deep.heldout_abstention,4/94,,
+Fig. 4c,fig4c.versions,360,,matched synthetic versions at 20 ms
+Fig. 4c,fig4c.peak_rate.correct,294,,
+Fig. 4c,fig4c.peak_rate.wrong,66,,
+Fig. 4c,fig4c.heldout.correct,316,,
+Fig. 4c,fig4c.heldout.wrong,7,,
+Fig. 4c,fig4c.heldout.abstain,37,,
+Fig. 4c,fig4c.plateau_errors.corrected,53,,plateau versions that the peak rate called wrongly and the held-out read-out called rightly
+Fig. 4c,fig4c.plateau_errors.abstained,10,,
+Fig. 4c,fig4c.shallow_errors.abstained,3,,
+Fig. 5b,fig5b.hpsc_shallow_positive.20ms,6/48,,sparse hPSC backgrounds; shallow waves
+Fig. 5b,fig5b.hpsc_shallow_positive.40ms,43/48,,
+Fig. 5b,fig5b.plateau_positive.20ms,0/47,,the cost: plateaus called positive
+Fig. 5b,fig5b.plateau_positive.40ms,5/47,,
+Table II,table2.sd100ms.control.multipeak_windows_1_to_2s,0/843,,windows of both electrode assignments; not independent events
+Table II,table2.sd100ms.BIC.multipeak_windows_1_to_2s,181/356,,
+Supplementary Table S2,tableS2.peaks per min.synthetic.20ms.plateau,63/72,,
+Supplementary Table S2,tableS2.peaks per min.synthetic.20ms.waves0.2,141/144,,
+Supplementary Table S2,tableS2.peaks per min.synthetic.20ms.waves0.4,144/144,,
+Supplementary Table S2,tableS2.peaks per min.synthetic.40ms.plateau,41/72,,
+Supplementary Table S2,tableS2.peaks per min.synthetic.40ms.waves0.2,118/144,,
+Supplementary Table S2,tableS2.peaks per min.synthetic.40ms.waves0.4,140/144,,
+Supplementary Table S2,tableS2.peaks per min.real.20ms.plateau,27/47,,
+Supplementary Table S2,tableS2.peaks per min.real.20ms.waves0.2,55/94,,
+Supplementary Table S2,tableS2.peaks per min.real.20ms.waves0.4,54/94,,
+Supplementary Table S2,tableS2.peaks per event.synthetic.20ms.plateau,63/72,,
+Supplementary Table S2,tableS2.peaks per event.synthetic.20ms.waves0.2,141/144,,
+Supplementary Table S2,tableS2.peaks per event.synthetic.20ms.waves0.4,144/144,,
+Supplementary Table S2,tableS2.peaks per event.synthetic.40ms.plateau,38/72,,
+Supplementary Table S2,tableS2.peaks per event.synthetic.40ms.waves0.2,117/144,,
+Supplementary Table S2,tableS2.peaks per event.synthetic.40ms.waves0.4,140/144,,
+Supplementary Table S2,tableS2.peaks per event.real.20ms.plateau,27/47,,
+Supplementary Table S2,tableS2.peaks per event.real.20ms.waves0.2,55/94,,
+Supplementary Table S2,tableS2.peaks per event.real.20ms.waves0.4,56/94,,
+Supplementary Table S2,tableS2.peaks per active s.synthetic.20ms.plateau,0/72,,
+Supplementary Table S2,tableS2.peaks per active s.synthetic.20ms.waves0.2,0/144,,
+Supplementary Table S2,tableS2.peaks per active s.synthetic.20ms.waves0.4,0/144,,
+Supplementary Table S2,tableS2.peaks per active s.synthetic.40ms.plateau,0/72,,
+Supplementary Table S2,tableS2.peaks per active s.synthetic.40ms.waves0.2,0/144,,
+Supplementary Table S2,tableS2.peaks per active s.synthetic.40ms.waves0.4,0/144,,
+Supplementary Table S2,tableS2.peaks per active s.real.20ms.plateau,25/47,,
+Supplementary Table S2,tableS2.peaks per active s.real.20ms.waves0.2,50/94,,
+Supplementary Table S2,tableS2.peaks per active s.real.20ms.waves0.4,50/94,,
+Supplementary Table S2,tableS2.one hump.synthetic.20ms.plateau,8/72,,
+Supplementary Table S2,tableS2.one hump.synthetic.20ms.waves0.2,83/144,,
+Supplementary Table S2,tableS2.one hump.synthetic.20ms.waves0.4,86/144,,
+Supplementary Table S2,tableS2.one hump.synthetic.40ms.plateau,4/72,,
+Supplementary Table S2,tableS2.one hump.synthetic.40ms.waves0.2,112/144,,
+Supplementary Table S2,tableS2.one hump.synthetic.40ms.waves0.4,135/144,,
+Supplementary Table S2,tableS2.one hump.real.20ms.plateau,0/47,,
+Supplementary Table S2,tableS2.one hump.real.20ms.waves0.2,0/94,,
+Supplementary Table S2,tableS2.one hump.real.20ms.waves0.4,0/94,,
+Supplementary Table S2,tableS2.thinned.synthetic.20ms.plateau,0/72,,
+Supplementary Table S2,tableS2.thinned.synthetic.20ms.waves0.2,44/144,,
+Supplementary Table S2,tableS2.thinned.synthetic.20ms.waves0.4,55/144,,
+Supplementary Table S2,tableS2.thinned.synthetic.40ms.plateau,0/72,,
+Supplementary Table S2,tableS2.thinned.synthetic.40ms.waves0.2,33/144,,
+Supplementary Table S2,tableS2.thinned.synthetic.40ms.waves0.4,47/144,,
+Supplementary Table S2,tableS2.thinned.real.20ms.plateau,0/47,,
+Supplementary Table S2,tableS2.thinned.real.20ms.waves0.2,10/94,,
+Supplementary Table S2,tableS2.thinned.real.20ms.waves0.4,20/94,,
+Supplementary Table S2,tableS2.native.synthetic.20ms.plateau,0/72,,
+Supplementary Table S2,tableS2.native.synthetic.20ms.waves0.2,21/144,,
+Supplementary Table S2,tableS2.native.synthetic.20ms.waves0.4,18/144,,
+Supplementary Table S2,tableS2.native.synthetic.40ms.plateau,0/72,,
+Supplementary Table S2,tableS2.native.synthetic.40ms.waves0.2,38/144,,
+Supplementary Table S2,tableS2.native.synthetic.40ms.waves0.4,39/144,,
+Supplementary Table S2,tableS2.native.real.20ms.plateau,0/47,,
+Supplementary Table S2,tableS2.native.real.20ms.waves0.2,0/94,,
+Supplementary Table S2,tableS2.native.real.20ms.waves0.4,0/94,,
+Supplementary Table S2,tableS2.same minus other.synthetic.20ms.plateau,0/72,,
+Supplementary Table S2,tableS2.same minus other.synthetic.20ms.waves0.2,60/144,,
+Supplementary Table S2,tableS2.same minus other.synthetic.20ms.waves0.4,72/144,,
+Supplementary Table S2,tableS2.same minus other.synthetic.40ms.plateau,0/72,,
+Supplementary Table S2,tableS2.same minus other.synthetic.40ms.waves0.2,42/144,,
+Supplementary Table S2,tableS2.same minus other.synthetic.40ms.waves0.4,58/144,,
+Supplementary Table S2,tableS2.same minus other.real.20ms.plateau,1/47,,
+Supplementary Table S2,tableS2.same minus other.real.20ms.waves0.2,76/94,,
+Supplementary Table S2,tableS2.same minus other.real.20ms.waves0.4,87/94,,
+Supplementary Table S2,tableS2.other half.synthetic.20ms.plateau,0/72,,
+Supplementary Table S2,tableS2.other half.synthetic.20ms.waves0.2,119/144,,
+Supplementary Table S2,tableS2.other half.synthetic.20ms.waves0.4,144/144,,
+Supplementary Table S2,tableS2.other half.synthetic.40ms.plateau,0/72,,
+Supplementary Table S2,tableS2.other half.synthetic.40ms.waves0.2,84/144,,
+Supplementary Table S2,tableS2.other half.synthetic.40ms.waves0.4,120/144,,
+Supplementary Table S2,tableS2.other half.real.20ms.plateau,0/47,,
+Supplementary Table S2,tableS2.other half.real.20ms.waves0.2,50/94,,
+Supplementary Table S2,tableS2.other half.real.20ms.waves0.4,90/94,,
+Supplementary Table S2,tableS2.one hump + other half.synthetic.20ms.plateau,0/72,,
+Supplementary Table S2,tableS2.one hump + other half.synthetic.20ms.waves0.2,65/144,,
+Supplementary Table S2,tableS2.one hump + other half.synthetic.20ms.waves0.4,86/144,,
+Supplementary Table S2,tableS2.one hump + other half.synthetic.40ms.plateau,0/72,,
+Supplementary Table S2,tableS2.one hump + other half.synthetic.40ms.waves0.2,82/144,,
+Supplementary Table S2,tableS2.one hump + other half.synthetic.40ms.waves0.4,118/144,,
+Supplementary Table S2,tableS2.one hump + other half.real.20ms.plateau,0/47,,
+Supplementary Table S2,tableS2.one hump + other half.real.20ms.waves0.2,0/94,,
+Supplementary Table S2,tableS2.one hump + other half.real.20ms.waves0.4,0/94,,
+Supplementary Table S4,tableS4.sd100ms.lt1.control,338 0 2114,,"windows with no peak, with two or more, all"
+Supplementary Table S4,tableS4.sd100ms.lt1.BIC,2 0 934,,"windows with no peak, with two or more, all"
+Supplementary Table S4,tableS4.sd100ms.1to2.control,3 0 843,,"windows with no peak, with two or more, all"
+Supplementary Table S4,tableS4.sd100ms.1to2.BIC,0 181 356,,"windows with no peak, with two or more, all"
+Supplementary Table S4,tableS4.sd100ms.ge2.control,0 1 7,,"windows with no peak, with two or more, all"
+Supplementary Table S4,tableS4.sd100ms.ge2.BIC,0 433 435,,"windows with no peak, with two or more, all"
+Supplementary Table S4,tableS4.sd20ms.lt1.control,239 0 2114,,"windows with no peak, with two or more, all"
+Supplementary Table S4,tableS4.sd20ms.lt1.BIC,2 0 934,,"windows with no peak, with two or more, all"
+Supplementary Table S4,tableS4.sd20ms.1to2.control,0 2 843,,"windows with no peak, with two or more, all"
+Supplementary Table S4,tableS4.sd20ms.1to2.BIC,0 293 356,,"windows with no peak, with two or more, all"
+Supplementary Table S4,tableS4.sd20ms.ge2.control,0 2 7,,"windows with no peak, with two or more, all"
+Supplementary Table S4,tableS4.sd20ms.ge2.BIC,0 435 435,,"windows with no peak, with two or more, all"
+Table II,table2.control.median_windows,87.50,2,median over wells of the mean of the two assignments
+Table II,table2.BIC.median_windows,87.25,2,
+Table II,table2.sd100ms.control.median_peaks,78.5,1,
+Table II,table2.sd100ms.control.median_peaks_after_the_first,0,1,
+Table II,table2.sd100ms.BIC.median_peaks,130.0,1,
+Table II,table2.sd100ms.BIC.median_peaks_after_the_first,50.5,1,
+Table II,table2.sd20ms.control.median_peaks,78.5,1,
+Table II,table2.sd20ms.control.median_peaks_after_the_first,0,1,
+Table II,table2.sd20ms.control.multipeak_windows_1_to_2s,2/843,,
+Table II,table2.sd20ms.BIC.median_peaks,146.5,1,
+Table II,table2.sd20ms.BIC.median_peaks_after_the_first,72.5,1,
+Table II,table2.sd20ms.BIC.multipeak_windows_1_to_2s,293/356,,
+Supplementary Table S6,tableS6.A5.0.5s.starts,0.506,3,
+Supplementary Table S6,tableS6.A5.0.5s.peaks,1.236,3,
+Supplementary Table S6,tableS6.A5.2s.starts,0.672,3,
+Supplementary Table S6,tableS6.A5.2s.peaks,1.247,3,
+Supplementary Table S6,tableS6.A6.0.5s.starts,0.421,3,
+Supplementary Table S6,tableS6.A6.0.5s.peaks,1.102,3,
+Supplementary Table S6,tableS6.A6.2s.starts,0.678,3,
+Supplementary Table S6,tableS6.A6.2s.peaks,1.107,3,
+Supplementary Table S6,tableS6.A7.0.5s.starts,0.681,3,
+Supplementary Table S6,tableS6.A7.0.5s.peaks,1.735,3,
+Supplementary Table S6,tableS6.A8.0.5s.starts,0.576,3,
+Supplementary Table S6,tableS6.A8.0.5s.peaks,1.730,3,
+Supplementary Table S6,tableS6.A8.2s.starts,0.763,3,
+Supplementary Table S6,tableS6.A8.2s.peaks,1.740,3,

@@ -1,0 +1,42 @@
+# Primary setting of the paper: Gaussian smoothing with a standard deviation of 20 ms.
+#
+# `fixed` records the constants of the method in one place. They are defaults in the code (netresp/waves.py,
+# netresp/peaknull.py); tests/test_configs.py fails if a value here and its default in the code differ.
+# `calibrate` holds the options of the command-line entry:
+#     python -m netresp.calibrate spikes.csv --duration 900 --config configs/primary_20ms.yaml --out out_dir
+fixed:
+  bin_ms: 10                    # spike counts per electrode
+  active_min_rate_hz: 0.1       # electrodes below this rate are not used
+  halves: alternating           # sorted electrode labels, every second one; every analysis is run with the roles exchanged
+  event_window_ms: 50           # trailing window of the participation count
+  event_on_fraction: 0.5        # an event starts when at least this share of the locating electrodes fired in the window ...
+  event_on_min_electrodes: 3    # ... and never fewer than this
+  event_off_fraction: 0.2       # it ends when at most this share did
+  merge_gap_s: 1.0              # bouts less than this apart are one event (0.5 and 2 s in merge_0p5_1_2s.yaml)
+  event_lead_bins: 5            # the event window opens 50 ms before the first bout
+  peak_height: 1.5              # spikes per bin of the smoothed pooled count
+  peak_prominence: 1.0
+  peak_min_distance_ms: 80
+  late_from_ms: 300             # 'late' peaks lie this long or more after the start of their event
+  reference_draws: 200          # draws of the single-rise model; the band is their central 95 %
+  count_margin: 0.10            # 'more' / 'fewer': outside the band AND this far from the mean of the draws
+  min_peaks_scorable: 10        # both O and E below this: not scorable; no ratio is printed for E below this
+  readout_margin: 0.10          # held-out contrast must exceed its single-rise baseline band and its mean by this
+  readout_min_pairs: 10         # fewer peak-trough pairs: not scorable
+  template_share: 0.5           # share of the excess that another event must reach for the label 'stable template'
+  thinned_keep: 0.25            # thinned reference: share of spikes kept
+  thinned_repeats: 20
+calibrate:
+  sigmas_ms: [20]
+  per_half: 8                   # at most eight electrodes per half (thresholds were set for six to eight)
+  draws: 200
+  seed: 1
+  min_events: 10
+paper:
+  note: >
+    Settings of individual results. hPSC paired wells (Fig. 1, Table S6): twelve electrodes evenly spaced over those
+    active before the drug, six per half, the same before and after; 24 alternative random choices of twelve.
+    Organoid recordings (four minutes): scored from four events per half.
+  hpsc_electrodes_per_half: 6
+  hpsc_alternative_choices: 24
+  organoid_min_events: 4

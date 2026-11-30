@@ -1,0 +1,49 @@
+second plate: 24 wells; electrodes per well [6, 10, 11, 12]
+== ratio of group medians, bicuculline / control, second plate (split 0 = alternating electrodes; 1-24 random 6+6)
+-- peaks counted on the other half as the events: alternating split  starts 1.015  peaks 5.302  late peaks 14.579
+        starts  peaks  late peaks
+min      0.994  5.230      12.796
+median   1.016  5.517      15.229
+max      1.030  5.679      16.333
+-- peaks counted on the same half as the events: alternating split  starts 1.015  peaks 5.302  late peaks 14.905
+        starts  peaks  late peaks
+min      0.994  5.232      12.715
+median   1.016  5.516      15.094
+max      1.030  5.679      16.568
+== peaks / time = starts / time x event time / start x peaks / event time (events and peaks on the same half of the electrodes, 1-s joining, 20 ms; bicuculline / control)
+                         starts  event time per start  peaks per s of event  peaks per time  product of the three
+1 group totals per well   0.719                 0.594                 2.262           0.966                 0.966
+  ratio of well medians   0.708                 0.681                 2.037           0.773                 0.983
+2 group totals per well   0.810                 1.953                 2.522           3.990                 3.990
+  ratio of well medians   1.015                 1.912                 2.462           5.302                 4.777
+
+== the same identity within wells, after / before (Tampere hPSC, 20 ms)
+   group unit  starts/min x  s/start x  peaks/s x  peaks/min x
+gabazine   A5          0.40       1.55       1.73         1.08
+gabazine   A6          0.45       1.41       1.60         1.00
+gabazine   A7          0.95       0.84       1.99         1.58
+gabazine   A8          0.52       1.47       1.90         1.47
+ vehicle   C5          0.98       0.91       1.13         1.00
+ vehicle   C6          0.62       1.25       1.34         1.03
+ vehicle   C7          0.97       0.70       1.16         0.79
+ vehicle   C8          0.69       1.33       1.44         1.32
+          starts/min x  s/start x  peaks/s x  peaks/min x
+group                                                    
+gabazine          0.49       1.44       1.82         1.27
+vehicle           0.83       1.08       1.25         1.02
+== a quantity of one half of the time against the effect of deleting half of the spikes in the other half (late peaks, 20 ms; 48 wells of two plates)
+                                                                    wells pooled rank correlation within plate and treatment the same, rate of the predicting half removed                 by group
+roughness of the 10-ms counts (no peak counted) predict from half 1    45                  -0.624                     -0.699                                        -0.554  -0.79 -0.83 -0.53 -0.62
+                                                predict from half 2    46                  -0.693                     -0.782                                        -0.594  -0.87 -0.86 -0.81 -0.59
+private dispersion at 20 ms (no peak counted)   predict from half 1    45                  -0.356                      -0.58                                        -0.476  -0.60 -0.72 -0.75 -0.27
+                                                predict from half 2    46                  -0.324                     -0.516                                        -0.371  -0.60 -0.77 -0.27 -0.35
+dispersion at 10 ms (no peak counted)           predict from half 1    45                  -0.799                       -0.7                                         -0.59  -0.66 -0.87 -0.71 -0.54
+                                                predict from half 2    46                  -0.753                     -0.574                                         -0.37  -0.67 -0.80 +0.01 -0.71
+mean rate in the late part of the events        predict from half 1    45                   0.448                      0.513                                           NaN  +0.55 +0.88 +0.01 +0.50
+                                                predict from half 2    46                   0.534                      0.638                                           NaN  +0.48 +0.82 +0.49 +0.69
+ln(O/E), one-hump reference                     predict from half 1    45                  -0.717                     -0.448                                        -0.443  -0.76 -0.58 +0.01 -0.43
+                                                predict from half 2    46                  -0.716                     -0.377                                        -0.501  -0.65 -0.66 +0.30 -0.38
+
+-- within one and the same half (the round-9 form, where O is on both sides): ln(O/E) against ln(O_q/O)
+   half 1: 46 wells, pooled rank correlation -0.762
+   half 2: 45 wells, pooled rank correlation -0.777

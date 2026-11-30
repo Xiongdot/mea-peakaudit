@@ -1,0 +1,195 @@
+== margin of the statements: recordings stated 'more' (both halves), filter SD 20 ms | 40 ms
+-- margin 5 %
+                              20 ms                   40 ms               
+                           one hump thinned native one hump thinned native
+group                                                                     
+mouse 1, control               0/14    0/14   0/14     0/14    4/14   1/14
+mouse 1, bicuculline           3/10    1/10   6/10     1/10    1/10   2/10
+mouse 2, control               0/14    0/14   0/14     0/14    0/14   0/14
+mouse 2, bicuculline           6/10    6/10   8/10     4/10    6/10   5/10
+hPSC, baseline (all wells)     0/24    0/24   0/24     0/24    0/24   0/24
+hPSC, after gabazine            0/4     0/4    0/4      0/4     0/4    0/4
+rat, baseline (all wells)      3/32    0/32  16/32     2/32    0/32   7/32
+rat, after gabazine             0/5     0/5    0/5      0/5     0/5    0/5
+-- margin 10 %
+                              20 ms                   40 ms               
+                           one hump thinned native one hump thinned native
+group                                                                     
+mouse 1, control               0/14    0/14   0/14     0/14    4/14   0/14
+mouse 1, bicuculline           3/10    1/10   6/10     0/10    1/10   2/10
+mouse 2, control               0/14    0/14   0/14     0/14    0/14   0/14
+mouse 2, bicuculline           6/10    6/10   4/10     4/10    6/10   4/10
+hPSC, baseline (all wells)     0/24    0/24   0/24     0/24    0/24   0/24
+hPSC, after gabazine            0/4     0/4    0/4      0/4     0/4    0/4
+rat, baseline (all wells)      3/32    0/32  15/32     2/32    0/32   6/32
+rat, after gabazine             0/5     0/5    0/5      0/5     0/5    0/5
+-- margin 20 %
+                              20 ms                   40 ms               
+                           one hump thinned native one hump thinned native
+group                                                                     
+mouse 1, control               0/14    0/14   0/14     0/14    2/14   0/14
+mouse 1, bicuculline           1/10    1/10   4/10     0/10    0/10   2/10
+mouse 2, control               0/14    0/14   0/14     0/14    0/14   0/14
+mouse 2, bicuculline           5/10    6/10   2/10     4/10    6/10   1/10
+hPSC, baseline (all wells)     0/24    0/24   0/24     0/24    0/24   0/24
+hPSC, after gabazine            0/4     0/4    0/4      0/4     0/4    0/4
+rat, baseline (all wells)      3/32    0/32  15/32     2/32    0/32   6/32
+rat, after gabazine             0/5     0/5    0/5      0/5     0/5    0/5
+
+== late threshold and detector thresholds: recordings stated 'more' (both halves) at 20 ms | 40 ms
+-- default (300 ms, x1)
+                              20 ms                   40 ms               
+                           one hump thinned native one hump thinned native
+group                                                                     
+mouse 1, control               0/14    0/14   0/14     0/14    4/14   0/14
+mouse 1, bicuculline           3/10    1/10   6/10     0/10    1/10   2/10
+mouse 2, control               0/14    0/14   0/14     0/14    0/14   0/14
+mouse 2, bicuculline           6/10    6/10   4/10     4/10    6/10   4/10
+hPSC, baseline (all wells)     0/24    0/24   0/24     0/24    0/24   0/24
+hPSC, after gabazine            0/4     0/4    0/4      0/4     0/4    0/4
+rat, baseline (all wells)      3/32    0/32  15/32     2/32    0/32   6/32
+rat, after gabazine             0/5     0/5    0/5      0/5     0/5    0/5
+-- late200
+                              20 ms                   40 ms               
+                           one hump thinned native one hump thinned native
+group                                                                     
+mouse 1, control               0/14    0/14   0/14     0/14    3/14   0/14
+mouse 1, bicuculline           3/10    1/10   6/10     0/10    1/10   2/10
+mouse 2, control               0/14    0/14   0/14     0/14    0/14   0/14
+mouse 2, bicuculline           6/10    6/10   4/10     4/10    6/10   4/10
+hPSC, baseline (all wells)     0/24    0/24   0/24     0/24    0/24   0/24
+hPSC, after gabazine            0/4     0/4    0/4      0/4     0/4    0/4
+rat, baseline (all wells)      3/32    0/32  14/32     2/32    0/32   6/32
+rat, after gabazine             0/5     0/5    0/5      0/5     0/5    0/5
+-- late400
+                              20 ms                   40 ms               
+                           one hump thinned native one hump thinned native
+group                                                                     
+mouse 1, control               0/14    0/14   0/14     0/14    4/14   0/14
+mouse 1, bicuculline           2/10    1/10   6/10     0/10    1/10   2/10
+mouse 2, control               0/14    0/14   0/14     0/14    0/14   0/14
+mouse 2, bicuculline           6/10    6/10   4/10     4/10    6/10   4/10
+hPSC, baseline (all wells)     0/24    0/24   0/24     0/24    0/24   0/24
+hPSC, after gabazine            0/4     0/4    0/4      0/4     0/4    0/4
+rat, baseline (all wells)      3/32    0/32  14/32     2/32    0/32   6/32
+rat, after gabazine             0/5     0/5    0/5      0/5     0/5    0/5
+-- thr075
+                              20 ms                   40 ms               
+                           one hump thinned native one hump thinned native
+group                                                                     
+mouse 1, control               0/14    0/14   0/14     0/14    1/14   0/14
+mouse 1, bicuculline           3/10    1/10   6/10     0/10    0/10   3/10
+mouse 2, control               0/14    0/14   0/14     0/14    0/14   0/14
+mouse 2, bicuculline           5/10    5/10   2/10     4/10    6/10   3/10
+hPSC, baseline (all wells)     0/24    0/24   0/24     0/24    0/24   0/24
+hPSC, after gabazine            0/4     0/4    0/4      0/4     0/4    0/4
+rat, baseline (all wells)      2/32    0/32  14/32     3/32    0/32  13/32
+rat, after gabazine             0/5     0/5    1/5      0/5     0/5    0/5
+-- thr133
+                              20 ms                   40 ms               
+                           one hump thinned native one hump thinned native
+group                                                                     
+mouse 1, control               0/14    3/14   0/14     0/14    5/14   0/14
+mouse 1, bicuculline           3/10    1/10   5/10     0/10    1/10   1/10
+mouse 2, control               0/14    0/14   0/14     0/14    0/14   0/14
+mouse 2, bicuculline           6/10    6/10   8/10     4/10    4/10   5/10
+hPSC, baseline (all wells)     0/24    0/24   4/24     0/24    0/24   4/24
+hPSC, after gabazine            0/4     0/4    0/4      0/4     0/4    0/4
+rat, baseline (all wells)      1/32    0/32   6/32     0/32    0/32   3/32
+rat, after gabazine             0/5     0/5    0/5      0/5     0/5    0/5
+
+-- Q1: mouse controls and hPSC (56 recordings) against the bicuculline wells of the second culture, 20 ms
+             setting reference  quiet groups stated more (of 56)  culture 2 BIC stated more (of 10)
+default (300 ms, x1)  one hump                                 0                                  6
+default (300 ms, x1)   thinned                                 0                                  6
+default (300 ms, x1)    native                                 0                                  4
+             late200  one hump                                 0                                  6
+             late200   thinned                                 0                                  6
+             late200    native                                 0                                  4
+             late400  one hump                                 0                                  6
+             late400   thinned                                 0                                  6
+             late400    native                                 0                                  4
+              thr075  one hump                                 0                                  5
+              thr075   thinned                                 0                                  5
+              thr075    native                                 0                                  2
+              thr133  one hump                                 0                                  6
+              thr133   thinned                                 3                                  6
+              thr133    native                                 4                                  8
+
+== synthetic truth under the same settings (8 wells per kind): wells stated 'more' at 20 ms | 40 ms
+-- late200
+                                                      20 ms                   40 ms               
+                                                   one hump thinned native one hump thinned native
+group                                                                                             
+single peaks, nothing after them                        0/8     0/8    0/8      0/8     0/8    0/8
+smooth plateau of 1.5 s, no wave in it                  0/8     0/8    0/8      0/8     0/8    0/8
+four true inner waves, 200 ms apart                     8/8     7/8    0/8      8/8     0/8    8/8
+four true inner waves, 400 ms apart                     8/8     8/8    0/8      8/8     0/8    7/8
+plateau of 1.5 s and four true waves, 400 ms apart      0/8     7/8    0/8      8/8     0/8    7/8
+-- late400
+                                                      20 ms                   40 ms               
+                                                   one hump thinned native one hump thinned native
+group                                                                                             
+single peaks, nothing after them                        0/8     0/8    0/8      0/8     0/8    0/8
+smooth plateau of 1.5 s, no wave in it                  0/8     0/8    0/8      1/8     0/8    0/8
+four true inner waves, 200 ms apart                     8/8     7/8    0/8      8/8     0/8    8/8
+four true inner waves, 400 ms apart                     8/8     8/8    0/8      8/8     0/8    7/8
+plateau of 1.5 s and four true waves, 400 ms apart      5/8     7/8    0/8      8/8     0/8    7/8
+-- thr075
+                                                      20 ms                   40 ms               
+                                                   one hump thinned native one hump thinned native
+group                                                                                             
+single peaks, nothing after them                        0/8     0/8    0/8      0/8     0/8    0/8
+smooth plateau of 1.5 s, no wave in it                  0/8     0/8    0/8      0/8     0/8    0/8
+four true inner waves, 200 ms apart                     8/8     8/8    0/8      8/8     0/8    8/8
+four true inner waves, 400 ms apart                     5/8     8/8    0/8      8/8     0/8    0/8
+plateau of 1.5 s and four true waves, 400 ms apart      0/8     8/8    0/8      8/8     7/8    0/8
+-- thr133
+                                                      20 ms                   40 ms               
+                                                   one hump thinned native one hump thinned native
+group                                                                                             
+single peaks, nothing after them                        0/8     0/8    0/8      0/8     0/8    0/8
+smooth plateau of 1.5 s, no wave in it                  0/8     0/8    0/8      0/8     0/8    0/8
+four true inner waves, 200 ms apart                     8/8     0/8    0/8      8/8     0/8    8/8
+four true inner waves, 400 ms apart                     8/8     0/8    4/8      8/8     0/8    8/8
+plateau of 1.5 s and four true waves, 400 ms apart      8/8     5/8    0/8      8/8     0/8    8/8
+
+== Q2: false statements on 120 synthetic wells without waves (scorable wells; 95 % interval of the rate)
+                 stated 'more' stated 'fewer'
+one hump, 20 ms  1/120 (0-5 %)  1/120 (0-5 %)
+thinned, 20 ms   0/29 (0-12 %)  0/29 (0-12 %)
+native, 20 ms    0/120 (0-3 %)  0/120 (0-3 %)
+one hump, 40 ms  4/86 (1-11 %)   0/86 (0-4 %)
+thinned, 40 ms   none scorable  none scorable
+native, 40 ms     0/86 (0-4 %)   0/86 (0-4 %)
+-- by kind, stated 'more':
+                                     20 ms                   40 ms               
+                                  one hump thinned native one hump thinned native
+group                                                                            
+plateau 0.8 s at 150 spikes per s     0/20    0/20   0/20     0/20    0/20   0/20
+plateau 0.8 s at 400 spikes per s     1/20    0/20   0/20     4/20    0/20   0/20
+plateau 1.5 s at 150 spikes per s     0/20    0/20   0/20     0/20    0/20   0/20
+plateau 1.5 s at 400 spikes per s     0/20    0/20   0/20     0/20    0/20   0/20
+plateau 3 s at 150 spikes per s       0/20    0/20   0/20     0/20    0/20   0/20
+plateau 3 s at 400 spikes per s       0/20    0/20   0/20     0/20    0/20   0/20
+
+== Q2: one native surrogate of a real recording taken as the data (104 recordings), tested against further surrogates
+   20 ms, stated 'more': 3/98 (1-9 %); per half: 20/181
+   20 ms, stated 'fewer': 0/98 (0-4 %); per half: 0/181
+   20 ms, O / E median 1.006
+   40 ms, stated 'more': 2/76 (0-9 %); per half: 15/138
+   40 ms, stated 'fewer': 0/76 (0-5 %); per half: 2/138
+   40 ms, O / E median 0.998
+
+== true inner waves of different size (12 wells each; the first peak of an event has 120 spikes): wells stated 'more'
+                                         20 ms                   40 ms               
+                                      one hump thinned native one hump thinned native
+group                                                                                
+four waves of 8 spikes                    0/12    0/12   0/12     0/12    0/12   0/12
+four waves of 15 spikes                  10/12    0/12  10/12     0/12    0/12   0/12
+four waves of 30 spikes                  12/12    0/12  12/12    10/12    0/12  10/12
+four waves of 60 spikes                  12/12    9/12   0/12    12/12    0/12   9/12
+four waves of 8 spikes, on a plateau      3/12    0/12   0/12     9/12    0/12   0/12
+four waves of 15 spikes, on a plateau     9/12    0/12   0/12    12/12    0/12   8/12
+four waves of 30 spikes, on a plateau    12/12    4/12   1/12    12/12    0/12  12/12
+four waves of 60 spikes, on a plateau     0/12   11/12   0/12    12/12    0/12  10/12

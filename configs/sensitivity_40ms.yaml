@@ -1,0 +1,9 @@
+# Sensitivity setting: Gaussian smoothing with a standard deviation of 40 ms; everything else as in primary_20ms.yaml.
+#     python -m netresp.calibrate spikes.csv --duration 900 --config configs/sensitivity_40ms.yaml --out out_dir
+inherits: primary_20ms.yaml     # informational: the `fixed` block of the primary setting applies unchanged
+calibrate:
+  sigmas_ms: [40]
+  per_half: 8
+  draws: 200
+  seed: 1
+  min_events: 10

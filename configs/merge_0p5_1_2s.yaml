@@ -1,0 +1,12 @@
+# Sensitivity of the event definition to the gap below which neighbouring bouts are joined into one event.
+# The three values are the ones the tool prints on its first line (netresp/calibrate.py, `starts`) and the ones of
+# Supplementary Table S6 (analysis/replay_merge_gap.py). tests/test_configs.py checks both against this file.
+inherits: primary_20ms.yaml
+merge_gaps_s: [0.5, 1.0, 2.0]
+primary_merge_gap_s: 1.0
+calibrate:
+  sigmas_ms: [20]
+  per_half: 8
+  draws: 200
+  seed: 1
+  min_events: 10

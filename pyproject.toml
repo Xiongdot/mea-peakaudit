@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mea-peakaudit"
+version = "1.0.0"
+description = "Interpreting population-rate peaks in multielectrode array recordings: start rates, single-rise expectations and held-out timing"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { file = "LICENSE" }
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.9",
+    "pyyaml>=6.0",
+    "pytest>=8.0",                          # so that `pip install -e .` is enough to run the tests
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+fetch = ["requests>=2.31", "h5py>=3.10"]    # only for downloading raw recordings and for the NWB / MAT loaders
+
+[project.urls]
+Repository = "https://github.com/Xiongdot/mea-peakaudit"
+
+[tool.setuptools.packages.find]
+include = ["netresp*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::RuntimeWarning", "ignore::scipy.stats.ConstantInputWarning"]

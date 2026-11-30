@@ -1,0 +1,89 @@
+== largest absolute difference from the round-9 table (same seeds): {'O late': 0.0, 'E late': 0.0, 'E native late': 0.0, 'O thin late': 0.0, 'E thin late': 0.0, 'readout contrast': 0.0}
+
+== 20 ms: recordings stated 'more' (both halves)
+                           one hump thinned, band of single draws thinned, band of the mean of 20 native native, self-check applied recordings in which the self-check fails (a half / both halves)  self-check, median
+group                                                                                                                                                                                                                  
+mouse 1, control               0/14                          0/14                            0/14   0/14                       0/14                                                           1 / 0                0.99
+mouse 1, bicuculline           3/10                          1/10                            1/10   6/10                       6/10                                                           0 / 0                1.02
+mouse 2, control               0/14                          0/14                            0/14   0/14                       0/14                                                           1 / 0                0.96
+mouse 2, bicuculline           6/10                          6/10                            6/10   4/10                       3/10                                                           2 / 0                1.04
+hPSC, baseline (all wells)     0/24                          0/24                            0/24   0/24                       0/24                                                           0 / 0                0.99
+hPSC, after gabazine            0/4                           0/4                             0/4    0/4                        0/4                                                           0 / 0                0.98
+rat, baseline (all wells)      3/32                          0/32                            0/32  15/32                       3/32                                                          14 / 4                1.14
+rat, after gabazine             0/5                           0/5                             0/5    0/5                        0/5                                                           0 / 0                0.92
+-- 20 ms: thinned reference, 'fewer' (both halves): single draws / mean of 20
+                           thinned, band of single draws thinned, band of the mean of 20
+group                                                                                   
+mouse 1, control                                    5/14                            5/14
+mouse 1, bicuculline                                1/10                            1/10
+mouse 2, control                                    0/14                            2/14
+mouse 2, bicuculline                                0/10                            0/10
+hPSC, baseline (all wells)                          6/24                           11/24
+hPSC, after gabazine                                 2/4                             2/4
+rat, baseline (all wells)                           0/32                            0/32
+rat, after gabazine                                  0/5                             0/5
+-- 20 ms: label of the read-out on the other half (both halves agree, else 'halves disagree')
+label                       event-specific  halves disagree  no shared rise  not scorable  stable template
+group                                                                                                     
+mouse 1, control                         4                1               7             1                1
+mouse 1, bicuculline                     4                4               2             0                0
+mouse 2, control                         0                2               3             9                0
+mouse 2, bicuculline                     6                3               0             1                0
+hPSC, baseline (all wells)               0                2              22             0                0
+hPSC, after gabazine                     0                0               4             0                0
+rat, baseline (all wells)                2               15               0            15                0
+rat, after gabazine                      0                1               0             4                0
+-- 20 ms: read-out, medians per group (scorable halves): same event, other event, one hump
+                            readout contrast  readout other event  readout hump  readout pairs
+group                                                                                         
+mouse 1, control                        0.16                 0.09          0.09          164.0
+mouse 1, bicuculline                    0.21                 0.02          0.02          106.0
+mouse 2, control                        0.06                 0.05          0.06           33.0
+mouse 2, bicuculline                    0.73                 0.03          0.02          515.5
+hPSC, baseline (all wells)              0.05                 0.01          0.05          353.0
+hPSC, after gabazine                    0.03                 0.02          0.04          498.5
+rat, baseline (all wells)               1.87                 0.04          0.55           50.0
+rat, after gabazine                     0.24                -0.08         -0.02           12.0
+
+== 40 ms: recordings stated 'more' (both halves)
+                           one hump thinned, band of single draws thinned, band of the mean of 20 native native, self-check applied recordings in which the self-check fails (a half / both halves)  self-check, median
+group                                                                                                                                                                                                                  
+mouse 1, control               0/14                          4/14                            4/14   0/14                       0/14                                                           0 / 0                0.99
+mouse 1, bicuculline           0/10                          1/10                            1/10   2/10                       1/10                                                           4 / 0                0.96
+mouse 2, control               0/14                          0/14                            0/14   0/14                       0/14                                                           0 / 0                0.95
+mouse 2, bicuculline           4/10                          6/10                            6/10   4/10                       4/10                                                           0 / 0                1.05
+hPSC, baseline (all wells)     0/24                          0/24                            0/24   0/24                       0/24                                                           1 / 0                0.98
+hPSC, after gabazine            0/4                           0/4                             0/4    0/4                        0/4                                                           1 / 0                0.95
+rat, baseline (all wells)      2/32                          0/32                            0/32   6/32                       1/32                                                          10 / 2                1.15
+rat, after gabazine             0/5                           0/5                             0/5    0/5                        0/5                                                           0 / 0                0.00
+-- 40 ms: thinned reference, 'fewer' (both halves): single draws / mean of 20
+                           thinned, band of single draws thinned, band of the mean of 20
+group                                                                                   
+mouse 1, control                                    3/14                            3/14
+mouse 1, bicuculline                                0/10                            1/10
+mouse 2, control                                    0/14                            0/14
+mouse 2, bicuculline                                0/10                            0/10
+hPSC, baseline (all wells)                          1/24                            2/24
+hPSC, after gabazine                                 2/4                             2/4
+rat, baseline (all wells)                           0/32                            0/32
+rat, after gabazine                                  0/5                             0/5
+-- 40 ms: label of the read-out on the other half (both halves agree, else 'halves disagree')
+label                       event-specific  halves disagree  no shared rise  not scorable
+group                                                                                    
+mouse 1, control                         4                3               0             7
+mouse 1, bicuculline                     3                0               0             7
+mouse 2, control                         0                0               0            14
+mouse 2, bicuculline                     6                0               0             4
+hPSC, baseline (all wells)               0                6              16             2
+hPSC, after gabazine                     0                0               4             0
+rat, baseline (all wells)                2                5               0            25
+rat, after gabazine                      0                0               0             5
+-- 40 ms: read-out, medians per group (scorable halves): same event, other event, one hump
+                            readout contrast  readout other event  readout hump  readout pairs
+group                                                                                         
+mouse 1, control                        1.45                 0.16          0.10           86.5
+mouse 1, bicuculline                    0.58                 0.06          0.11           70.5
+mouse 2, bicuculline                    0.73                 0.01          0.02          249.0
+hPSC, baseline (all wells)              0.27                 0.09          0.29           48.5
+hPSC, after gabazine                    0.37                 0.16          0.39           84.0
+rat, baseline (all wells)               2.85                 0.00          0.78           85.0

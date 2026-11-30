@@ -1,0 +1,76 @@
+   Trujillo: done
+   Figshare: done
+   Tampere: done
+   organoids: done
+== is there a chance of another wave, and is it taken? medians over units (mean of the two electrode halves per unit)
+
+-- human organoids (Trujillo)
+                          units  events  length (s)  still active  late rise  other event  rise if active  rise if silent  share rising, active  share rising, silent  units read
+group              stage                                                                                                                                                         
+control, 6 months  pre        4    4.50       2.657         1.000      0.296       -0.026           0.296             NaN                 0.861                   NaN           2
+                   post       4    7.50       2.360         0.769      0.366        0.129           0.325           0.494                 0.688                 0.700           3
+CNQX+AP5, 6 months pre        2    5.00       2.198         0.786      0.468        0.041           0.419           0.656                 1.000                 1.000           1
+                   post       2    0.00         NaN           NaN        NaN          NaN             NaN             NaN                   NaN                   NaN           0
+BIC, 6 months      pre        2    7.00       1.791         1.000      0.328        0.067           0.328             NaN                 0.812                   NaN           2
+                   post       2   15.75       1.191         0.532      0.084       -0.006           0.089           0.017                 0.286                 0.000           2
+control, 8 months  pre        2   17.50       2.536         0.966      0.189        0.005           0.175           0.583                 0.630                 1.000           2
+                   post       2   26.25       1.538         0.852      0.139       -0.056           0.105           0.230                 0.315                 0.366           2
+baclofen, 8 months pre        2   21.50       0.965         1.000      0.095       -0.025           0.095             NaN                 0.389                   NaN           2
+                   post       2    0.00         NaN           NaN        NaN          NaN             NaN             NaN                   NaN                   NaN           0
+CNQX+AP5, 8 months pre        2   11.75       1.473         0.939      0.340        0.061           0.340           0.270                 0.867                 0.500           2
+                   post       2    0.00         NaN           NaN        NaN          NaN             NaN             NaN                   NaN                   NaN           0
+BIC, 8 months      pre        2   28.25       0.871         1.000      0.208       -0.053           0.208             NaN                 0.665                   NaN           2
+                   post       2   49.50       0.596         0.988      0.073       -0.016           0.070           0.381                 0.294                 0.500           2
+   BIC, 6 months: events per min 2 up / 0 down of 2; still active 0 up / 2 down of 2; late rise 1 up / 1 down of 2; late rise among the active 1 up / 1 down of 2
+   BIC, 8 months: events per min 2 up / 0 down of 2; still active 0 up / 1 down of 2; late rise 0 up / 2 down of 2; late rise among the active 0 up / 2 down of 2
+   CNQX+AP5, 6 months: events per min 0 up / 2 down of 2; still active 0 up / 0 down of 0; late rise 0 up / 0 down of 0; late rise among the active 0 up / 0 down of 0
+   CNQX+AP5, 8 months: events per min 0 up / 2 down of 2; still active 0 up / 0 down of 0; late rise 0 up / 0 down of 0; late rise among the active 0 up / 0 down of 0
+   baclofen, 8 months: events per min 0 up / 2 down of 2; still active 0 up / 0 down of 0; late rise 0 up / 0 down of 0; late rise among the active 0 up / 0 down of 0
+   control, 6 months: events per min 4 up / 0 down of 4; still active 0 up / 2 down of 2; late rise 2 up / 0 down of 2; late rise among the active 2 up / 0 down of 2
+   control, 8 months: events per min 2 up / 0 down of 2; still active 0 up / 2 down of 2; late rise 0 up / 2 down of 2; late rise among the active 0 up / 2 down of 2
+
+-- mouse cultures (Figshare)
+                               units  events  length (s)  still active  late rise  other event  rise if active  rise if silent  share rising, active  share rising, silent  units read
+group                  stage                                                                                                                                                          
+culture 1, control     single     14  238.50       1.475         0.997     -0.041       -0.043          -0.041          -0.005                 0.004                  0.00          14
+culture 1, bicuculline single     10  166.50       0.982         0.994     -0.017       -0.035          -0.017           0.000                 0.029                  0.00          10
+culture 2, control     single     14   84.25       0.928         0.991     -0.054       -0.066          -0.060          -0.008                 0.019                  0.00          14
+culture 2, bicuculline single     10   85.50       1.572         1.000      0.061       -0.055           0.061           0.055                 0.336                  0.05          10
+
+-- hPSC cultures (Tampere)
+                units  events  length (s)  still active  late rise  other event  rise if active  rise if silent  share rising, active  share rising, silent  units read
+group    stage                                                                                                                                                         
+gabazine pre        4  148.00       1.001         0.880     -0.055       -0.055          -0.064           0.017                 0.340                 0.393           4
+         post       4   63.00       4.758         0.951     -0.093       -0.086          -0.097          -0.006                 0.114                 0.000           4
+vehicle  pre        4  119.75       1.614         0.888     -0.072       -0.071          -0.082           0.017                 0.248                 0.145           4
+         post       4  101.50       2.138         0.900     -0.079       -0.111          -0.087           0.000                 0.213                 0.118           4
+   gabazine: events per min 0 up / 4 down of 4; still active 3 up / 1 down of 4; late rise 1 up / 3 down of 4; late rise among the active 1 up / 3 down of 4
+   vehicle: events per min 0 up / 4 down of 4; still active 2 up / 2 down of 4; late rise 1 up / 3 down of 4; late rise among the active 1 up / 3 down of 4
+
+-- rat cultures (Tampere)
+                units  events  length (s)  still active  late rise  other event  rise if active  rise if silent  share rising, active  share rising, silent  units read
+group    stage                                                                                                                                                         
+vehicle  pre        6  391.50       1.027         0.879     -0.058       -0.114          -0.061          -0.002                 0.279                 0.342           6
+         post       6  411.25       0.969         0.887     -0.036       -0.121          -0.043           0.012                 0.321                 0.284           6
+gabazine pre        6  257.50       0.120         0.738     -0.041       -0.128          -0.069           0.017                 0.394                 0.363           6
+         post       6  777.75       0.212         0.677     -0.132       -0.151          -0.136          -0.106                 0.133                 0.123           6
+   gabazine: events per min 4 up / 2 down of 6; still active 2 up / 4 down of 6; late rise 1 up / 5 down of 6; late rise among the active 3 up / 3 down of 6
+   vehicle: events per min 4 up / 2 down of 6; still active 3 up / 3 down of 6; late rise 4 up / 2 down of 6; late rise among the active 4 up / 2 down of 6
+
+-- mouse organoids (DANDI 001603)
+                units  events  length (s)  still active  late rise  other event  rise if active  rise if silent  share rising, active  share rising, silent  units read
+group    stage                                                                                                                                                         
+gabazine pre        4   105.5       0.584         0.600      0.108       -0.055           0.120           0.099                 0.508                 0.298           4
+         post       4   161.5       0.788         0.268      0.007       -0.036          -0.009           0.009                 0.063                 0.023           4
+   gabazine: events per min 3 up / 1 down of 4; still active 0 up / 4 down of 4; late rise 0 up / 4 down of 4; late rise among the active 0 up / 4 down of 4
+
+-- Trujillo, the two bicuculline wells, unit by unit
+     unit         group stage  events  still active (10 %)  still active (20 %)  late rise / first peak  other event  late rise, active (10 %)  late rise, silent (10 %)
+ 161217|8 BIC, 6 months   pre     4.0                1.000                1.000                   0.123       -0.103                     0.123                       NaN
+ 161217|8 BIC, 6 months  post     8.0                0.875                0.562                   0.166       -0.004                     0.185                     0.030
+161217|12 BIC, 6 months   pre    10.0                1.000                0.800                   0.533        0.238                     0.533                       NaN
+161217|12 BIC, 6 months  post    23.5                0.188                0.123                   0.002       -0.007                    -0.007                     0.003
+ 170207|8 BIC, 8 months   pre    18.5                1.000                0.974                   0.177       -0.159                     0.177                       NaN
+ 170207|8 BIC, 8 months  post    42.0                0.976                0.750                   0.076       -0.028                     0.069                     0.381
+170207|12 BIC, 8 months   pre    38.0                1.000                1.000                   0.239        0.052                     0.239                       NaN
+170207|12 BIC, 8 months  post    57.0                1.000                0.991                   0.070       -0.004                     0.070                       NaN

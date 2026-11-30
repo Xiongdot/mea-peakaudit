@@ -1,0 +1,529 @@
+background,change,code,truth,true_ratio,method,statement,median_ratio,lo,hi,score,wells,confidence
+"Figshare culture 1, control wells",0 none (second half / first half),00,same,1.0,pooled rule (100 ms),no change,0.9747638326585695,0.9301027639971651,1.0270467836257309,correct,14,0.15068335129650107
+"Figshare culture 1, control wells",0 none (second half / first half),00,same,1.0,local-first rule,no change,0.9935441370223979,0.9264705882352942,1.0409850391498883,correct,14,0.1467705725296358
+"Figshare culture 1, control wells",0 none (second half / first half),00,same,1.0,outer events (1 s),no change,0.9564058728881738,0.9111519607843137,1.0040813060179257,correct,14,0.1300979622503125
+"Figshare culture 1, control wells",0 none (second half / first half),00,same,1.0,logISI on the pooled train,no change,0.9989335580664627,0.9066666666666666,1.1153800178218252,correct,8,0.11394838131055945
+"Figshare culture 1, control wells",0 none (second half / first half),00,same,1.0,"logISI per electrode, summed",no change,0.9769297860588882,0.9266713252319402,1.011655263045124,correct,14,0.14698721756472172
+"Figshare culture 1, control wells",0 none (second half / first half),00,same,1.0,autoMEA default: network bursts,no change,0.9958982772764562,0.9634146341463414,1.0289855072463767,correct,14,0.1858721565169781
+"Figshare culture 1, control wells",0 none (second half / first half),00,same,1.0,autoMEA default: network reverberations,no change,1.0039130434782608,0.9826086956521739,1.0458001063264222,correct,14,0.17836130687238277
+"Figshare culture 1, control wells",0 none (second half / first half),00,same,1.0,autoMEA default: electrode bursts,no change,0.9812562357271135,0.9417086143429729,1.0237323008340429,correct,14,0.16308417245727863
+"Figshare culture 1, control wells",0 none (second half / first half),00,same,1.0,autoMEA model: network bursts,no change,0.9969553038606747,0.9362527716186253,1.0276078831124704,correct,14,0.1572737674994409
+"Figshare culture 1, control wells",0 none (second half / first half),00,same,1.0,autoMEA model: network reverberations,no change,0.9650000000000001,0.9357798165137615,1.045045045045045,correct,14,0.15676848236933721
+"Figshare culture 1, control wells",0 none (second half / first half),00,same,1.0,autoMEA model: electrode bursts,no change,0.9806962048814536,0.9386681228171248,1.0221311475409836,correct,14,0.15985025223734556
+"Figshare culture 1, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,pooled rule (100 ms),down,0.00431042491128328,0.003937007874015748,0.006357493893295621,false change,14,5.05812102121968
+"Figshare culture 1, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,local-first rule,no change,1.0,0.9670382165605096,1.0,correct,14,0.18962628774954077
+"Figshare culture 1, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,outer events (1 s),no change,1.0,0.9819819819819819,1.0,correct,14,0.20496123223101928
+"Figshare culture 1, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,logISI on the pooled train,not enough evidence,,,,no statement,8,-inf
+"Figshare culture 1, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,"logISI per electrode, summed",no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 1, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA default: network bursts,no change,0.9979423868312758,0.9642857142857143,1.0,correct,14,0.18677590714333492
+"Figshare culture 1, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA default: network reverberations,no change,0.9839829826376911,0.939799331103679,1.0,correct,14,0.16105464725726915
+"Figshare culture 1, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA default: electrode bursts,no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 1, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA model: network bursts,no change,0.9968944099378882,0.9819819819819819,1.0,correct,14,0.20496123223101928
+"Figshare culture 1, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA model: network reverberations,no change,0.9648505409556603,0.9479166666666666,0.9874946574752262,correct,14,0.16965486636322352
+"Figshare culture 1, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA model: electrode bursts,no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 1, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,pooled rule (100 ms),no change,1.0,0.8881570878406555,1.0068332596196372,correct,14,0.1045369004006141
+"Figshare culture 1, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,local-first rule,no change,1.0,0.9773805732484077,1.0,correct,14,0.20026438102258035
+"Figshare culture 1, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,outer events (1 s),no change,1.0,0.9864864864864865,1.0021739130434781,correct,14,0.20953789925843117
+"Figshare culture 1, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,logISI on the pooled train,not enough evidence,2.7456759964008293,0.7159962446240827,5.6960764364201415,no statement,8,-inf
+"Figshare culture 1, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,"logISI per electrode, summed",up,1.5577053012032613,1.485963817841547,1.7823529411764707,false change,14,0.39606359730569246
+"Figshare culture 1, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA default: network bursts,no change,0.9979423868312758,0.9642857142857143,1.0,correct,14,0.18677590714333492
+"Figshare culture 1, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA default: network reverberations,no change,0.9839829826376911,0.939799331103679,1.0,correct,14,0.16105464725726915
+"Figshare culture 1, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA default: electrode bursts,no change,1.0,1.0,1.000358839912298,correct,14,0.22278477576955508
+"Figshare culture 1, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA model: network bursts,no change,0.9968944099378882,0.9819819819819819,1.0,correct,14,0.20496123223101928
+"Figshare culture 1, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA model: network reverberations,no change,0.9648505409556603,0.9479166666666666,0.9874946574752262,correct,14,0.16965486636322352
+"Figshare culture 1, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA model: electrode bursts,no change,1.0,1.0,1.0003613550983421,correct,14,0.22278226148889718
+"Figshare culture 1, control wells",3 plateau after every event,03,same,1.0,pooled rule (100 ms),no change,0.9744635166499113,0.8818897637795275,0.9965753424657534,correct,14,0.09745533615071303
+"Figshare culture 1, control wells",3 plateau after every event,03,same,1.0,local-first rule,no change,0.9947659362549801,0.9435117967332123,1.030612244897959,correct,14,0.16499714022437095
+"Figshare culture 1, control wells",3 plateau after every event,03,same,1.0,outer events (1 s),down,0.6206163401815576,0.5112817362817363,0.9253907086277029,false change,14,0.0775392429446624
+"Figshare culture 1, control wells",3 plateau after every event,03,same,1.0,logISI on the pooled train,down,0.7615894039735099,0.4596622889305816,0.8179419525065963,false change,8,0.20096390760323443
+"Figshare culture 1, control wells",3 plateau after every event,03,same,1.0,"logISI per electrode, summed",not enough evidence,1.18642953073376,1.0184971098265896,1.3330078125,no statement,14,-inf
+"Figshare culture 1, control wells",3 plateau after every event,03,same,1.0,autoMEA default: network bursts,no change,1.0,0.9932163868371625,1.0,correct,14,0.21633682486054714
+"Figshare culture 1, control wells",3 plateau after every event,03,same,1.0,autoMEA default: network reverberations,no change,1.0034708019537546,1.0,1.0687830687830688,correct,14,0.15662286897264732
+"Figshare culture 1, control wells",3 plateau after every event,03,same,1.0,autoMEA default: electrode bursts,up,1.6642369287255683,1.4103419516263553,1.930263157894737,false change,14,0.34383219387106606
+"Figshare culture 1, control wells",3 plateau after every event,03,same,1.0,autoMEA model: network bursts,no change,0.9810175794455713,0.9216589861751152,1.0045045045045045,correct,14,0.1415635643217869
+"Figshare culture 1, control wells",3 plateau after every event,03,same,1.0,autoMEA model: network reverberations,not enough evidence,1.232531007751938,1.0545454545454545,1.575339107697336,no statement,14,-inf
+"Figshare culture 1, control wells",3 plateau after every event,03,same,1.0,autoMEA model: electrode bursts,up,1.4633536559712588,1.342150910667823,1.5124176381145464,false change,14,0.2942734842896922
+"Figshare culture 1, control wells",4 every second event removed,04,down,0.5,pooled rule (100 ms),down,0.502934000432379,0.4989270386266095,0.5085714285714286,correct,14,0.6761496041913743
+"Figshare culture 1, control wells",4 every second event removed,04,down,0.5,local-first rule,down,0.5,0.4956896551724138,0.5028901734104047,correct,14,0.6873834758431951
+"Figshare culture 1, control wells",4 every second event removed,04,down,0.5,outer events (1 s),down,0.5,0.5,0.5026516450753278,correct,14,0.6878579033312734
+"Figshare culture 1, control wells",4 every second event removed,04,down,0.5,logISI on the pooled train,down,0.7758266806939373,0.16548749928231304,0.8758018646516893,correct,8,0.1326153955331945
+"Figshare culture 1, control wells",4 every second event removed,04,down,0.5,"logISI per electrode, summed",down,0.5353102709504094,0.5162556053811659,0.5840320816624134,correct,14,0.5377993633092988
+"Figshare culture 1, control wells",4 every second event removed,04,down,0.5,autoMEA default: network bursts,down,0.4958881024603977,0.48905109489051096,0.505087505087505,correct,14,0.6830235873165721
+"Figshare culture 1, control wells",4 every second event removed,04,down,0.5,autoMEA default: network reverberations,down,0.4958690330477356,0.48905109489051096,0.4983277591973244,correct,14,0.6964972674452273
+"Figshare culture 1, control wells",4 every second event removed,04,down,0.5,autoMEA default: electrode bursts,down,0.5001599488163788,0.4972536348949919,0.5023319615912208,correct,14,0.6884940997682478
+"Figshare culture 1, control wells",4 every second event removed,04,down,0.5,autoMEA model: network bursts,down,0.4957684375222246,0.48092722108542285,0.507744606190202,correct,14,0.6777767015417263
+"Figshare culture 1, control wells",4 every second event removed,04,down,0.5,autoMEA model: network reverberations,down,0.4881790744466801,0.4765625,0.5062591417473112,correct,14,0.6807066029519612
+"Figshare culture 1, control wells",4 every second event removed,04,down,0.5,autoMEA model: electrode bursts,down,0.4991272611869248,0.4912729012059369,0.506144612746499,correct,14,0.6809328545848544
+"Figshare culture 1, control wells","5 every second removed, plateau after the others",05,down,0.5,pooled rule (100 ms),down,0.5040388248322585,0.5,0.512280701754386,correct,14,0.668882558560314
+"Figshare culture 1, control wells","5 every second removed, plateau after the others",05,down,0.5,local-first rule,down,0.5158407977761108,0.500996015936255,0.5403508771929825,correct,14,0.6155365778550214
+"Figshare culture 1, control wells","5 every second removed, plateau after the others",05,down,0.5,outer events (1 s),down,0.5,0.5,0.5026516450753278,correct,14,0.6878579033312734
+"Figshare culture 1, control wells","5 every second removed, plateau after the others",05,down,0.5,logISI on the pooled train,down,0.6493631444255601,0.2570356472795497,0.8078095089268273,correct,8,0.21342900453460079
+"Figshare culture 1, control wells","5 every second removed, plateau after the others",05,down,0.5,"logISI per electrode, summed",down,0.7504545949803747,0.608052581052523,0.78466796875,correct,14,0.24249462042188583
+"Figshare culture 1, control wells","5 every second removed, plateau after the others",05,down,0.5,autoMEA default: network bursts,down,0.5008669631121179,0.4956521739130435,0.5123764166867615,correct,14,0.6686957352202303
+"Figshare culture 1, control wells","5 every second removed, plateau after the others",05,down,0.5,autoMEA default: network reverberations,down,0.5122242098986285,0.49808429118773945,0.5404834716761322,correct,14,0.6152912220630748
+"Figshare culture 1, control wells","5 every second removed, plateau after the others",05,down,0.5,autoMEA default: electrode bursts,not enough evidence,0.8391396203613373,0.7231025854879066,0.9654646408707752,no statement,14,-inf
+"Figshare culture 1, control wells","5 every second removed, plateau after the others",05,down,0.5,autoMEA model: network bursts,down,0.5030961996479237,0.4954128440366973,0.5129533678756477,correct,14,0.6675703387702956
+"Figshare culture 1, control wells","5 every second removed, plateau after the others",05,down,0.5,autoMEA model: network reverberations,down,0.5348484848484849,0.502906976744186,0.7067535545023697,correct,14,0.3470732530579863
+"Figshare culture 1, control wells","5 every second removed, plateau after the others",05,down,0.5,autoMEA model: electrode bursts,down,0.7805324888566758,0.6965825614819546,0.8348781838681194,correct,14,0.18046945235700065
+"Figshare culture 1, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.5,pooled rule (100 ms),not enough evidence,1.2154283484755588,1.0469435595359742,1.4345254745254745,no statement,14,-inf
+"Figshare culture 1, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.5,local-first rule,no change,1.0060647307924984,1.0,1.0210526315789474,missed,14,0.2023094644113677
+"Figshare culture 1, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.5,outer events (1 s),no change,1.019684663162924,1.005184583691421,1.07,missed,14,0.1554849028403949
+"Figshare culture 1, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.5,logISI on the pooled train,no change,1.0094105649804215,1.0,1.2384105960264902,missed,8,0.009314771274547384
+"Figshare culture 1, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.5,"logISI per electrode, summed",not enough evidence,1.1941523356737402,1.0271676300578034,1.4020574747945438,no statement,14,-inf
+"Figshare culture 1, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA default: network bursts,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 1, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA default: network reverberations,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 1, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA default: electrode bursts,no change,1.108809917786938,1.0336889387984278,1.225392943324855,missed,14,0.01988198869213037
+"Figshare culture 1, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA model: network bursts,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 1, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA model: network reverberations,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 1, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA model: electrode bursts,no change,1.1069821213886946,1.032312447316662,1.222352960322885,missed,14,0.02236589403577166
+"Figshare culture 1, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.5,pooled rule (100 ms),no change,1.0,1.0,1.0046728971962615,missed,14,0.2184815382083986
+"Figshare culture 1, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.5,local-first rule,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 1, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.5,outer events (1 s),no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 1, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.5,logISI on the pooled train,not enough evidence,1.019174041297935,1.0,1.2751235584843492,no statement,8,-inf
+"Figshare culture 1, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.5,"logISI per electrode, summed",no change,1.053791508479264,1.015606936416185,1.2158203125,missed,14,0.027724548014854883
+"Figshare culture 1, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA default: network bursts,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 1, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA default: network reverberations,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 1, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA default: electrode bursts,no change,1.028106571509717,1.006255700342423,1.1182415361293583,missed,14,0.11138615686572581
+"Figshare culture 1, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA model: network bursts,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 1, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA model: network reverberations,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 1, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA model: electrode bursts,no change,1.0280894941089116,1.0059198064136012,1.1135326913329955,missed,14,0.11560598495221486
+"Figshare culture 1, control wells",8 half of the spikes deleted at random,08,same,1.0,pooled rule (100 ms),no change,1.0,0.9886906106467886,1.0984251968503937,correct,14,0.1292660365113807
+"Figshare culture 1, control wells",8 half of the spikes deleted at random,08,same,1.0,local-first rule,no change,0.9958527957136969,0.9861111111111112,1.0,correct,14,0.20915730933946994
+"Figshare culture 1, control wells",8 half of the spikes deleted at random,08,same,1.0,outer events (1 s),no change,1.0054545454545454,0.9960159362549801,1.0185185185185186,correct,14,0.20479441264601314
+"Figshare culture 1, control wells",8 half of the spikes deleted at random,08,same,1.0,logISI on the pooled train,not enough evidence,0.7688718707767552,0.5098993154884361,3.602682715514574,no statement,8,-inf
+"Figshare culture 1, control wells",8 half of the spikes deleted at random,08,same,1.0,"logISI per electrode, summed",no change,0.9868928302946103,0.9647829647829648,0.9980903882877148,correct,14,0.1872914414150371
+"Figshare culture 1, control wells",8 half of the spikes deleted at random,08,same,1.0,autoMEA default: network bursts,not enough evidence,0.9433792072573579,0.5876923076923077,0.9724770642201835,no statement,14,-inf
+"Figshare culture 1, control wells",8 half of the spikes deleted at random,08,same,1.0,autoMEA default: network reverberations,not enough evidence,0.8363378262906915,0.45141065830721006,0.9620471439094622,no statement,14,-inf
+"Figshare culture 1, control wells",8 half of the spikes deleted at random,08,same,1.0,autoMEA default: electrode bursts,no change,0.9537569863956219,0.8123436196830692,0.9913888761403562,correct,14,0.015311699929230621
+"Figshare culture 1, control wells",8 half of the spikes deleted at random,08,same,1.0,autoMEA model: network bursts,not enough evidence,0.9430454439679532,0.7582592937063591,0.9708029197080292,no statement,14,-inf
+"Figshare culture 1, control wells",8 half of the spikes deleted at random,08,same,1.0,autoMEA model: network reverberations,not enough evidence,0.8065077519379845,0.5198237885462555,0.8992229237493929,no statement,14,-inf
+"Figshare culture 1, control wells",8 half of the spikes deleted at random,08,same,1.0,autoMEA model: electrode bursts,not enough evidence,0.9435265244025512,0.7745013009540329,0.9938184883394212,no statement,14,-inf
+"Figshare culture 1, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,pooled rule (100 ms),no change,1.0,0.9800796812749004,1.1496062992125984,correct,14,0.08372401606446464
+"Figshare culture 1, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,local-first rule,no change,0.9878846682236571,0.9630238015420718,1.0,correct,14,0.185466399860143
+"Figshare culture 1, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,outer events (1 s),no change,1.0036363636363637,0.9827586206896552,1.0524725274725275,correct,14,0.1720013672443471
+"Figshare culture 1, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,logISI on the pooled train,down,0.6344012831238521,0.38470750450631463,0.8245033112582781,false change,8,0.19297412091016203
+"Figshare culture 1, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,"logISI per electrode, summed",no change,0.9723840472341954,0.9313340807174888,1.0809987819732034,correct,14,0.1452581394170671
+"Figshare culture 1, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,14,-inf
+"Figshare culture 1, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,14,-inf
+"Figshare culture 1, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA default: electrode bursts,down,0.498837629052054,0.2413003663003663,0.6372052703201311,false change,14,0.45066342991935154
+"Figshare culture 1, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,14,-inf
+"Figshare culture 1, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,14,-inf
+"Figshare culture 1, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA model: electrode bursts,down,0.3859516686921567,0.22904782799473453,0.5316051136363636,false change,14,0.6318543328583046
+"Figshare culture 1, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,pooled rule (100 ms),no change,1.0019083969465647,0.8927441312826551,1.0077104526020935,correct,14,0.10968828503274673
+"Figshare culture 1, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,local-first rule,no change,1.0,0.9703947368421053,1.0,correct,14,0.19309120624780796
+"Figshare culture 1, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,outer events (1 s),no change,0.9752406239628277,0.9318181818181818,0.9960159362549801,correct,14,0.15252598410025636
+"Figshare culture 1, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,logISI on the pooled train,not enough evidence,2.7534046502327723,0.7462705113248056,5.660993747456436,no statement,8,-inf
+"Figshare culture 1, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,"logISI per electrode, summed",no change,1.0895321685900936,1.0398706896551724,1.1446078431372548,correct,14,0.08808146804947423
+"Figshare culture 1, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA default: network bursts,no change,1.0,1.0,1.0021739130434781,correct,14,0.22097199780070206
+"Figshare culture 1, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA default: network reverberations,no change,1.0,1.0,1.0017985611510791,correct,14,0.22134660563750813
+"Figshare culture 1, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA default: electrode bursts,no change,1.0013205901930233,1.0005885815185402,1.0040032025620496,correct,14,0.2191483402469215
+"Figshare culture 1, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA model: network bursts,no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 1, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA model: network reverberations,no change,1.0,1.0,1.0065359477124183,correct,14,0.21662887029301608
+"Figshare culture 1, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA model: electrode bursts,no change,1.0010395128265677,1.0004385964912281,1.0065733738251497,correct,14,0.21659168789826455
+"Figshare culture 1, control wells",11 shallow common pause inside every event,11,same,1.0,pooled rule (100 ms),no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 1, control wells",11 shallow common pause inside every event,11,same,1.0,local-first rule,no change,1.0,0.9956896551724138,1.0,correct,14,0.21882389016969336
+"Figshare culture 1, control wells",11 shallow common pause inside every event,11,same,1.0,outer events (1 s),no change,1.0,0.9977272727272728,1.0,correct,14,0.22086823747707435
+"Figshare culture 1, control wells",11 shallow common pause inside every event,11,same,1.0,logISI on the pooled train,no change,1.0,1.0,1.0044247787610618,correct,8,0.21872853310509308
+"Figshare culture 1, control wells",11 shallow common pause inside every event,11,same,1.0,"logISI per electrode, summed",no change,1.002962605274744,0.9989224137931034,1.0104361871920058,correct,14,0.21276144518246828
+"Figshare culture 1, control wells",11 shallow common pause inside every event,11,same,1.0,autoMEA default: network bursts,no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 1, control wells",11 shallow common pause inside every event,11,same,1.0,autoMEA default: network reverberations,no change,1.0489563506145756,1.0153508771929824,1.091743119266055,correct,14,0.13536794043182418
+"Figshare culture 1, control wells",11 shallow common pause inside every event,11,same,1.0,autoMEA default: electrode bursts,no change,0.9986415610507609,0.99702374873556,1.00127959053103,correct,14,0.2201628622063631
+"Figshare culture 1, control wells",11 shallow common pause inside every event,11,same,1.0,autoMEA model: network bursts,no change,1.0,0.9937888198757764,1.0,correct,14,0.21691300156357368
+"Figshare culture 1, control wells",11 shallow common pause inside every event,11,same,1.0,autoMEA model: network reverberations,no change,1.0,0.9956993464052288,1.017583470169677,correct,14,0.20571288177945446
+"Figshare culture 1, control wells",11 shallow common pause inside every event,11,same,1.0,autoMEA model: electrode bursts,no change,0.9992397364419665,0.9972671345453894,1.0008429334082607,correct,14,0.22040694476530992
+"Figshare culture 2, control wells",0 none (second half / first half),00,same,1.0,pooled rule (100 ms),no change,1.0052083333333335,0.9682539682539683,1.0833333333333333,correct,14,0.1431008436406734
+"Figshare culture 2, control wells",0 none (second half / first half),00,same,1.0,local-first rule,no change,1.0052083333333335,0.9682539682539683,1.1337719298245612,correct,14,0.09759348632016687
+"Figshare culture 2, control wells",0 none (second half / first half),00,same,1.0,outer events (1 s),no change,1.0052083333333335,0.9682539682539683,1.1130434782608696,correct,14,0.11604541575784265
+"Figshare culture 2, control wells",0 none (second half / first half),00,same,1.0,logISI on the pooled train,no change,0.967741935483871,0.9119496855345912,1.0,correct,11,0.13097309151455266
+"Figshare culture 2, control wells",0 none (second half / first half),00,same,1.0,"logISI per electrode, summed",no change,1.0390034374031543,0.9969410478178745,1.0857843137254901,correct,14,0.1408409556732359
+"Figshare culture 2, control wells",0 none (second half / first half),00,same,1.0,autoMEA default: network bursts,up,1.3928571428571428,1.0869565217391304,2.6666666666666665,false change,13,0.083381608939051
+"Figshare culture 2, control wells",0 none (second half / first half),00,same,1.0,autoMEA default: network reverberations,up,1.3928571428571428,1.0869565217391304,2.909090909090909,false change,13,0.083381608939051
+"Figshare culture 2, control wells",0 none (second half / first half),00,same,1.0,autoMEA default: electrode bursts,no change,1.144756810076637,1.0411710831603371,1.1904761904761905,correct,14,0.04879016416943202
+"Figshare culture 2, control wells",0 none (second half / first half),00,same,1.0,autoMEA model: network bursts,up,1.2828947368421053,1.0555555555555556,3.5,false change,10,0.05406722127027579
+"Figshare culture 2, control wells",0 none (second half / first half),00,same,1.0,autoMEA model: network reverberations,up,1.3094098883572567,1.1487688098495212,3.519230769230769,false change,10,0.13869076874262365
+"Figshare culture 2, control wells",0 none (second half / first half),00,same,1.0,autoMEA model: electrode bursts,not enough evidence,1.1507657647141225,1.0409157485830733,1.252408477842004,no statement,14,-inf
+"Figshare culture 2, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,pooled rule (100 ms),down,0.012196935891715008,0.008064516129032258,0.013888888888888888,false change,14,4.276666119016055
+"Figshare culture 2, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,local-first rule,no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,outer events (1 s),no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,logISI on the pooled train,down,0.007407407407407408,0.005076142131979695,0.010416666666666666,false change,11,4.564348191467836
+"Figshare culture 2, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,"logISI per electrode, summed",no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA default: network bursts,not enough evidence,0.978407960199005,0.6136363636363636,1.0,no statement,14,-inf
+"Figshare culture 2, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA default: network reverberations,not enough evidence,0.978407960199005,0.5912408759124088,1.0,no statement,14,-inf
+"Figshare culture 2, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA default: electrode bursts,no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA model: network bursts,not enough evidence,0.9846153846153847,0.5227272727272727,1.0,no statement,12,-inf
+"Figshare culture 2, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA model: network reverberations,not enough evidence,0.933952198036705,0.5227272727272727,0.989010989010989,no statement,12,-inf
+"Figshare culture 2, control wells","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA model: electrode bursts,no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,pooled rule (100 ms),no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,local-first rule,no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,outer events (1 s),no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,logISI on the pooled train,up,11.118518518518519,5.217105263157895,16.367346938775512,false change,11,1.6519427007885716
+"Figshare culture 2, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,"logISI per electrode, summed",up,2.6291713405847332,1.9474084585488516,2.798550837553565,false change,14,0.6664994930617905
+"Figshare culture 2, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA default: network bursts,not enough evidence,0.978407960199005,0.6136363636363636,1.0,no statement,14,-inf
+"Figshare culture 2, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA default: network reverberations,not enough evidence,0.978407960199005,0.5912408759124088,1.0,no statement,14,-inf
+"Figshare culture 2, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA default: electrode bursts,no change,1.0012626987315616,1.0,1.0019704043382835,correct,14,0.2211750856762897
+"Figshare culture 2, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA model: network bursts,not enough evidence,0.9846153846153847,0.5227272727272727,1.0,no statement,12,-inf
+"Figshare culture 2, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA model: network reverberations,not enough evidence,0.933952198036705,0.5227272727272727,0.989010989010989,no statement,12,-inf
+"Figshare culture 2, control wells","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA model: electrode bursts,no change,1.0012369274050517,1.0,1.0018181818181817,correct,14,0.221327020387812
+"Figshare culture 2, control wells",3 plateau after every event,03,same,1.0,pooled rule (100 ms),no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells",3 plateau after every event,03,same,1.0,local-first rule,no change,1.0549242424242424,1.0254808482656583,1.1078783870450537,correct,14,0.12069672799768441
+"Figshare culture 2, control wells",3 plateau after every event,03,same,1.0,outer events (1 s),no change,0.9959677419354839,0.98,1.0,correct,14,0.2029408439966903
+"Figshare culture 2, control wells",3 plateau after every event,03,same,1.0,logISI on the pooled train,no change,1.0,0.9722222222222222,1.0178571428571428,correct,11,0.19497267434751342
+"Figshare culture 2, control wells",3 plateau after every event,03,same,1.0,"logISI per electrode, summed",not enough evidence,1.2249038273834632,1.0884520884520885,1.3375262054507338,no statement,14,-inf
+"Figshare culture 2, control wells",3 plateau after every event,03,same,1.0,autoMEA default: network bursts,no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells",3 plateau after every event,03,same,1.0,autoMEA default: network reverberations,no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells",3 plateau after every event,03,same,1.0,autoMEA default: electrode bursts,up,1.495562457974204,1.3022208417456127,1.705511811023622,false change,14,0.26407114671912574
+"Figshare culture 2, control wells",3 plateau after every event,03,same,1.0,autoMEA model: network bursts,not enough evidence,1.0732358550540368,1.0129295962629297,1.3461538461538463,no statement,12,-inf
+"Figshare culture 2, control wells",3 plateau after every event,03,same,1.0,autoMEA model: network reverberations,not enough evidence,1.1033492822966506,1.0540937935304133,1.291208791208791,no statement,12,-inf
+"Figshare culture 2, control wells",3 plateau after every event,03,same,1.0,autoMEA model: electrode bursts,up,1.4780701754385963,1.4166666666666667,1.7059748427672956,false change,14,0.3483066942682158
+"Figshare culture 2, control wells",4 every second event removed,04,down,0.502324143371927,pooled rule (100 ms),down,0.5036762891685171,0.5,0.5062588014395243,correct,14,0.6807072751529611
+"Figshare culture 2, control wells",4 every second event removed,04,down,0.502324143371927,local-first rule,down,0.5012953367875648,0.5,0.5061728395061729,correct,14,0.680877087968131
+"Figshare culture 2, control wells",4 every second event removed,04,down,0.502324143371927,outer events (1 s),down,0.502324143371927,0.5,0.5060240963855421,correct,14,0.6811709895132297
+"Figshare culture 2, control wells",4 every second event removed,04,down,0.502324143371927,logISI on the pooled train,no change,0.9343005425807973,0.8345959595959596,1.010204081632653,missed,11,0.042335999351470144
+"Figshare culture 2, control wells",4 every second event removed,04,down,0.502324143371927,"logISI per electrode, summed",down,0.5446057134798856,0.5045607297167547,0.5828437132784959,correct,14,0.5398362018484466
+"Figshare culture 2, control wells",4 every second event removed,04,down,0.502324143371927,autoMEA default: network bursts,down,0.49230769230769234,0.4791666666666667,0.5061728395061729,correct,14,0.680877087968131
+"Figshare culture 2, control wells",4 every second event removed,04,down,0.502324143371927,autoMEA default: network reverberations,down,0.48905109489051096,0.47368421052631576,0.5061728395061729,correct,14,0.680877087968131
+"Figshare culture 2, control wells",4 every second event removed,04,down,0.502324143371927,autoMEA default: electrode bursts,down,0.4983509234828496,0.494488188976378,0.5059273358712348,correct,14,0.681362225004416
+"Figshare culture 2, control wells",4 every second event removed,04,down,0.502324143371927,autoMEA model: network bursts,down,0.47435064935064936,0.4423076923076923,0.5,correct,12,0.6931471805599453
+"Figshare culture 2, control wells",4 every second event removed,04,down,0.502324143371927,autoMEA model: network reverberations,down,0.4716905901116427,0.4307692307692308,0.5105633802816901,correct,12,0.6722404957406317
+"Figshare culture 2, control wells",4 every second event removed,04,down,0.502324143371927,autoMEA model: electrode bursts,down,0.4960250926717993,0.4888888888888889,0.5015723270440252,correct,14,0.6900074605552775
+"Figshare culture 2, control wells","5 every second removed, plateau after the others",05,down,0.502324143371927,pooled rule (100 ms),down,0.5036762891685171,0.5,0.5062588014395243,correct,14,0.6807072751529611
+"Figshare culture 2, control wells","5 every second removed, plateau after the others",05,down,0.502324143371927,local-first rule,down,0.5384740259740259,0.5171006607073455,0.5605659772326439,correct,14,0.5788083320099532
+"Figshare culture 2, control wells","5 every second removed, plateau after the others",05,down,0.502324143371927,outer events (1 s),down,0.502324143371927,0.5,0.5060240963855421,correct,14,0.6811709895132297
+"Figshare culture 2, control wells","5 every second removed, plateau after the others",05,down,0.502324143371927,logISI on the pooled train,not enough evidence,0.8834175084175084,0.7848080021482278,0.9745222929936306,no statement,11,-inf
+"Figshare culture 2, control wells","5 every second removed, plateau after the others",05,down,0.502324143371927,"logISI per electrode, summed",down,0.6780014427355108,0.6015452538631346,0.7308319738988581,correct,14,0.31357170352122615
+"Figshare culture 2, control wells","5 every second removed, plateau after the others",05,down,0.502324143371927,autoMEA default: network bursts,down,0.49230769230769234,0.4791666666666667,0.5061728395061729,correct,14,0.680877087968131
+"Figshare culture 2, control wells","5 every second removed, plateau after the others",05,down,0.502324143371927,autoMEA default: network reverberations,down,0.48905109489051096,0.47368421052631576,0.5061728395061729,correct,14,0.680877087968131
+"Figshare culture 2, control wells","5 every second removed, plateau after the others",05,down,0.502324143371927,autoMEA default: electrode bursts,down,0.7289094650205761,0.6650597469928119,0.8327683615819209,correct,14,0.1829997528185929
+"Figshare culture 2, control wells","5 every second removed, plateau after the others",05,down,0.502324143371927,autoMEA model: network bursts,down,0.5,0.47709790209790215,0.5254291163382072,correct,12,0.6435399857971991
+"Figshare culture 2, control wells","5 every second removed, plateau after the others",05,down,0.502324143371927,autoMEA model: network reverberations,down,0.5149572649572649,0.4817582417582418,0.575187969924812,correct,12,0.5530583873892636
+"Figshare culture 2, control wells","5 every second removed, plateau after the others",05,down,0.502324143371927,autoMEA model: electrode bursts,down,0.7264150446208981,0.6682894736842105,0.8296892980437284,correct,14,0.18670398798044302
+"Figshare culture 2, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.497675856628073,pooled rule (100 ms),up,1.4946069994262765,1.4935886897912214,1.5,correct,14,0.4011817407684062
+"Figshare culture 2, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.497675856628073,local-first rule,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 2, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.497675856628073,outer events (1 s),no change,1.0112554112554113,1.0,1.0161290322580645,missed,14,0.20714320996776864
+"Figshare culture 2, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.497675856628073,logISI on the pooled train,up,1.3224043715846994,1.2598684210526316,1.4814814814814814,correct,11,0.23100728777442434
+"Figshare culture 2, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.497675856628073,"logISI per electrode, summed",up,1.4923001138545435,1.462984723854289,1.507426928605654,correct,14,0.3804786803254338
+"Figshare culture 2, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.497675856628073,autoMEA default: network bursts,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 2, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.497675856628073,autoMEA default: network reverberations,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 2, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.497675856628073,autoMEA default: electrode bursts,up,1.3453439345874334,1.3107769423558897,1.4400510204081634,correct,14,0.27062004717505944
+"Figshare culture 2, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.497675856628073,autoMEA model: network bursts,no change,1.0,1.0,1.0144490644490645,missed,12,0.20879787983250078
+"Figshare culture 2, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.497675856628073,autoMEA model: network reverberations,no change,1.0,1.0,1.0075757575757576,missed,12,0.21559634567882685
+"Figshare culture 2, control wells","6 travelling waves added, 30 ms per electrode",06,up,1.497675856628073,autoMEA model: electrode bursts,up,1.3456259968102073,1.2804568527918783,1.4687767322497862,correct,14,0.2472169304957299
+"Figshare culture 2, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.497675856628073,pooled rule (100 ms),no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 2, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.497675856628073,local-first rule,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 2, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.497675856628073,outer events (1 s),no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 2, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.497675856628073,logISI on the pooled train,up,4.616964285714285,2.1666666666666665,6.031847133757962,correct,11,0.7731898882334817
+"Figshare culture 2, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.497675856628073,"logISI per electrode, summed",up,1.4860820108000758,1.403659849300323,1.5,correct,14,0.3390830036727598
+"Figshare culture 2, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.497675856628073,autoMEA default: network bursts,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 2, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.497675856628073,autoMEA default: network reverberations,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Figshare culture 2, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.497675856628073,autoMEA default: electrode bursts,up,1.3237273581543048,1.2753482822753273,1.4285714285714286,correct,14,0.24321930387717194
+"Figshare culture 2, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.497675856628073,autoMEA model: network bursts,no change,1.0,1.0,1.0,missed,12,0.22314355131420976
+"Figshare culture 2, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.497675856628073,autoMEA model: network reverberations,no change,1.0,1.0,1.0,missed,12,0.22314355131420976
+"Figshare culture 2, control wells","7 travelling waves added, 150 ms per electrode",07,up,1.497675856628073,autoMEA model: electrode bursts,up,1.2978525322740815,1.2620558375634516,1.4058744993324432,correct,14,0.23274200843614765
+"Figshare culture 2, control wells",8 half of the spikes deleted at random,08,same,1.0,pooled rule (100 ms),no change,1.0,0.8987341772151899,1.0,correct,14,0.11637557588850371
+"Figshare culture 2, control wells",8 half of the spikes deleted at random,08,same,1.0,local-first rule,no change,0.9941625731781172,0.8987341772151899,1.0,correct,14,0.11637557588850371
+"Figshare culture 2, control wells",8 half of the spikes deleted at random,08,same,1.0,outer events (1 s),no change,1.0,0.9102564102564102,1.0,correct,14,0.12911460166593342
+"Figshare culture 2, control wells",8 half of the spikes deleted at random,08,same,1.0,logISI on the pooled train,no change,0.8645833333333334,0.8125,0.9722222222222222,correct,11,0.015504186535965275
+"Figshare culture 2, control wells",8 half of the spikes deleted at random,08,same,1.0,"logISI per electrode, summed",no change,0.8755245545169581,0.8511396011396012,0.9158316633266533,correct,14,0.06196443109406444
+"Figshare culture 2, control wells",8 half of the spikes deleted at random,08,same,1.0,autoMEA default: network bursts,not enough evidence,0.9382716049382716,0.2537313432835821,0.9733333333333334,no statement,14,-inf
+"Figshare culture 2, control wells",8 half of the spikes deleted at random,08,same,1.0,autoMEA default: network reverberations,not enough evidence,0.8765432098765432,0.13432835820895522,0.9,no statement,14,-inf
+"Figshare culture 2, control wells",8 half of the spikes deleted at random,08,same,1.0,autoMEA default: electrode bursts,down,0.6377672576502986,0.543748839438785,0.8418079096045198,false change,14,0.17220342662837
+"Figshare culture 2, control wells",8 half of the spikes deleted at random,08,same,1.0,autoMEA model: network bursts,not enough evidence,0.859700176366843,0.16923076923076924,0.9594594594594594,no statement,12,-inf
+"Figshare culture 2, control wells",8 half of the spikes deleted at random,08,same,1.0,autoMEA model: network reverberations,down,0.46537015615962984,0.11267605633802817,0.6526315789473685,false change,12,0.4267425065554492
+"Figshare culture 2, control wells",8 half of the spikes deleted at random,08,same,1.0,autoMEA model: electrode bursts,down,0.5777559542568997,0.5159420289855072,0.7917146144994246,false change,14,0.23355428733204842
+"Figshare culture 2, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,pooled rule (100 ms),no change,0.9941625731781172,0.8987341772151899,1.0,correct,14,0.11637557588850371
+"Figshare culture 2, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,local-first rule,no change,0.9887445887445887,0.8295454545454546,1.0,correct,14,0.036266177984394465
+"Figshare culture 2, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,outer events (1 s),no change,0.9907863947852248,0.8295454545454546,1.0,correct,14,0.036266177984394465
+"Figshare culture 2, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,logISI on the pooled train,not enough evidence,0.8229166666666666,0.6785714285714286,0.9722222222222222,no statement,11,-inf
+"Figshare culture 2, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,"logISI per electrode, summed",down,0.7242962503466931,0.6702279202279202,0.8595213319458896,false change,14,0.1513796354493145
+"Figshare culture 2, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,14,-inf
+"Figshare culture 2, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,14,-inf
+"Figshare culture 2, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA default: electrode bursts,down,0.1310392770246785,0.09031433395661768,0.25984251968503935,false change,14,1.3476795249921112
+"Figshare culture 2, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,12,-inf
+"Figshare culture 2, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,12,-inf
+"Figshare culture 2, control wells",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA model: electrode bursts,down,0.06236249345206915,0.04342105263157895,0.16666666666666666,false change,14,1.791759469228055
+"Figshare culture 2, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,pooled rule (100 ms),no change,1.0,1.0,1.0113636363636365,correct,14,0.2118439960602763
+"Figshare culture 2, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,local-first rule,no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,outer events (1 s),no change,1.0,1.0,1.0185185185185186,correct,14,0.20479441264601314
+"Figshare culture 2, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,logISI on the pooled train,up,11.283333333333333,5.789808917197452,15.585858585858587,false change,11,1.7560992888291707
+"Figshare culture 2, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,"logISI per electrode, summed",no change,1.1146495269741763,1.080193756727664,1.195388569633749,correct,14,0.0446722559112957
+"Figshare culture 2, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA default: network bursts,no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA default: network reverberations,no change,1.0,1.0,1.0232558139534884,correct,14,0.200154033089511
+"Figshare culture 2, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA default: electrode bursts,no change,1.0042174127715602,1.0025062656641603,1.0061728395061729,correct,14,0.2169896857398315
+"Figshare culture 2, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA model: network bursts,no change,1.0361570247933884,1.0067567567567568,1.1483516483516483,correct,12,0.08481598642619417
+"Figshare culture 2, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA model: network reverberations,no change,1.0412781662781663,1.0,1.1314285714285715,correct,12,0.09966249454318857
+"Figshare culture 2, control wells","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA model: electrode bursts,no change,1.0091666666666668,1.0040053404539386,1.0188195038494439,correct,14,0.2044989434309782
+"Figshare culture 2, control wells",11 shallow common pause inside every event,11,same,1.0,pooled rule (100 ms),no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells",11 shallow common pause inside every event,11,same,1.0,local-first rule,no change,1.0,0.9886363636363636,1.0,correct,14,0.21171485549058702
+"Figshare culture 2, control wells",11 shallow common pause inside every event,11,same,1.0,outer events (1 s),no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells",11 shallow common pause inside every event,11,same,1.0,logISI on the pooled train,no change,1.0,1.0,1.0,correct,11,0.22314355131420976
+"Figshare culture 2, control wells",11 shallow common pause inside every event,11,same,1.0,"logISI per electrode, summed",no change,0.9930324345920554,0.9894117647058823,0.99836867862969,correct,14,0.21249886180279565
+"Figshare culture 2, control wells",11 shallow common pause inside every event,11,same,1.0,autoMEA default: network bursts,no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Figshare culture 2, control wells",11 shallow common pause inside every event,11,same,1.0,autoMEA default: network reverberations,no change,1.0,1.0,1.074274461028193,correct,14,0.15149803756937424
+"Figshare culture 2, control wells",11 shallow common pause inside every event,11,same,1.0,autoMEA default: electrode bursts,no change,0.9945871495245113,0.9656074492801345,1.001481576302365,correct,14,0.18814565675023326
+"Figshare culture 2, control wells",11 shallow common pause inside every event,11,same,1.0,autoMEA model: network bursts,no change,1.0,0.9732517482517482,1.0,correct,12,0.1960310551238739
+"Figshare culture 2, control wells",11 shallow common pause inside every event,11,same,1.0,autoMEA model: network reverberations,no change,1.0,0.9843628593628594,1.067145135566188,correct,12,0.15815656615835932
+"Figshare culture 2, control wells",11 shallow common pause inside every event,11,same,1.0,autoMEA model: electrode bursts,no change,0.9955408515535098,0.9739130434782609,0.9995722840034218,correct,14,0.1967102942460543
+"Tampere rat, baseline",0 none (second half / first half),00,same,1.0,pooled rule (100 ms),no change,0.9230769230769231,0.8269230769230769,1.0568181818181819,correct,9,0.03309994842634478
+"Tampere rat, baseline",0 none (second half / first half),00,same,1.0,local-first rule,no change,0.9870967741935484,0.9375,1.0,correct,7,0.15860503017663857
+"Tampere rat, baseline",0 none (second half / first half),00,same,1.0,outer events (1 s),not enough evidence,1.1666666666666667,0.9090909090909091,1.9090909090909092,no statement,9,-inf
+"Tampere rat, baseline",0 none (second half / first half),00,same,1.0,logISI on the pooled train,no change,1.0954106280193237,1.0183206106870228,1.2424242424242424,correct,9,0.006079046076382183
+"Tampere rat, baseline",0 none (second half / first half),00,same,1.0,"logISI per electrode, summed",no change,0.9196428571428571,0.8590138674884438,0.9570296203587818,correct,9,0.07117333794439362
+"Tampere rat, baseline",0 none (second half / first half),00,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",0 none (second half / first half),00,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",0 none (second half / first half),00,same,1.0,autoMEA default: electrode bursts,not enough evidence,0.9436619718309859,0.7,1.0,no statement,7,-inf
+"Tampere rat, baseline",0 none (second half / first half),00,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",0 none (second half / first half),00,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",0 none (second half / first half),00,same,1.0,autoMEA model: electrode bursts,not enough evidence,0.859375,0.5714285714285714,0.9371069182389937,no statement,7,-inf
+"Tampere rat, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,pooled rule (100 ms),down,0.0045662100456621,0.003246753246753247,0.010526315789473684,false change,9,4.553876891600541
+"Tampere rat, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,local-first rule,no change,1.1666666666666667,1.1046153846153846,1.2045454545454546,correct,7,0.03704127168034907
+"Tampere rat, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,outer events (1 s),not enough evidence,0.1568627450980392,0.03389830508474576,1.6595744680851063,no statement,9,-inf
+"Tampere rat, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,logISI on the pooled train,down,0.0011494252873563218,0.0006934812760055479,0.002898550724637681,false change,9,5.84354441703136
+"Tampere rat, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,"logISI per electrode, summed",no change,1.0,1.0,1.0,correct,9,0.22314355131420976
+"Tampere rat, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA default: electrode bursts,no change,1.0,1.0,1.0,correct,7,0.22314355131420976
+"Tampere rat, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA model: electrode bursts,no change,1.0,1.0,1.0,correct,7,0.22314355131420976
+"Tampere rat, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,pooled rule (100 ms),not enough evidence,0.8211382113821138,0.5707762557077626,2.6526315789473682,no statement,9,-inf
+"Tampere rat, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,local-first rule,no change,1.1091811414392059,1.08,1.1518987341772151,correct,7,0.08173189726438129
+"Tampere rat, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,outer events (1 s),not enough evidence,0.3333333333333333,0.125,1.8617021276595744,no statement,9,-inf
+"Tampere rat, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,logISI on the pooled train,down,0.5081081081081081,0.3935969868173258,0.6081830790568654,false change,9,0.4972793254727114
+"Tampere rat, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,"logISI per electrode, summed",up,1.4272584033613445,1.2329706364584887,1.906232132647227,false change,9,0.2094264091853224
+"Tampere rat, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA default: electrode bursts,no change,1.0024449877750612,1.0,1.0178571428571428,correct,7,0.20544397421480892
+"Tampere rat, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA model: electrode bursts,no change,1.0032467532467533,1.0,1.0689655172413792,correct,7,0.15645217681553764
+"Tampere rat, baseline",3 plateau after every event,03,same,1.0,pooled rule (100 ms),no change,0.968,0.9315068493150684,1.1868131868131868,correct,9,0.05187183070684012
+"Tampere rat, baseline",3 plateau after every event,03,same,1.0,local-first rule,no change,1.0487012987012987,1.0141509433962264,1.2458333333333333,correct,7,0.0033389012655146433
+"Tampere rat, baseline",3 plateau after every event,03,same,1.0,outer events (1 s),down,0.1016949152542373,0.0625,0.851063829787234,false change,9,0.16126814759612226
+"Tampere rat, baseline",3 plateau after every event,03,same,1.0,logISI on the pooled train,not enough evidence,0.8891891891891892,0.754160363086233,0.9659942363112392,no statement,9,-inf
+"Tampere rat, baseline",3 plateau after every event,03,same,1.0,"logISI per electrode, summed",not enough evidence,1.1192226890756303,1.0089263575502108,1.8901782014090345,no statement,9,-inf
+"Tampere rat, baseline",3 plateau after every event,03,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",3 plateau after every event,03,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",3 plateau after every event,03,same,1.0,autoMEA default: electrode bursts,no change,1.0,1.0,1.0097799511002445,correct,7,0.2134111143959787
+"Tampere rat, baseline",3 plateau after every event,03,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",3 plateau after every event,03,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",3 plateau after every event,03,same,1.0,autoMEA model: electrode bursts,no change,1.0344827586206897,1.0,1.1173708920187793,correct,7,0.11216504335216025
+"Tampere rat, baseline",4 every second event removed,04,down,0.5,pooled rule (100 ms),down,0.5608108108108109,0.45528455284552843,0.6716417910447762,correct,9,0.3980301296206462
+"Tampere rat, baseline",4 every second event removed,04,down,0.5,local-first rule,down,0.5168539325842697,0.46153846153846156,0.577922077922078,correct,7,0.5483162326814893
+"Tampere rat, baseline",4 every second event removed,04,down,0.5,outer events (1 s),down,0.5,0.5,0.5084745762711864,correct,9,0.6763400622435641
+"Tampere rat, baseline",4 every second event removed,04,down,0.5,logISI on the pooled train,down,0.043243243243243246,0.020289855072463767,0.06732223903177005,correct,9,2.6982646506794916
+"Tampere rat, baseline",4 every second event removed,04,down,0.5,"logISI per electrode, summed",down,0.5378130424001983,0.38589953793411835,0.6894761680037753,correct,9,0.3718231465175997
+"Tampere rat, baseline",4 every second event removed,04,down,0.5,autoMEA default: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",4 every second event removed,04,down,0.5,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",4 every second event removed,04,down,0.5,autoMEA default: electrode bursts,down,0.532608695652174,0.4707692307692308,0.6071428571428571,correct,7,0.4989911661189879
+"Tampere rat, baseline",4 every second event removed,04,down,0.5,autoMEA model: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",4 every second event removed,04,down,0.5,autoMEA model: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",4 every second event removed,04,down,0.5,autoMEA model: electrode bursts,down,0.5134443021766966,0.46113445378151263,0.5795755968169761,correct,7,0.5454591729123659
+"Tampere rat, baseline","5 every second removed, plateau after the others",05,down,0.5,pooled rule (100 ms),down,0.5777027027027027,0.4959349593495935,0.9789473684210527,correct,9,0.02127739844728485
+"Tampere rat, baseline","5 every second removed, plateau after the others",05,down,0.5,local-first rule,down,0.5876623376623377,0.49846153846153846,0.6582278481012658,correct,7,0.4182041338855942
+"Tampere rat, baseline","5 every second removed, plateau after the others",05,down,0.5,outer events (1 s),down,0.5,0.5,0.5084745762711864,correct,9,0.6763400622435641
+"Tampere rat, baseline","5 every second removed, plateau after the others",05,down,0.5,logISI on the pooled train,down,0.043243243243243246,0.020289855072463767,0.06580937972768533,correct,9,2.720992901757048
+"Tampere rat, baseline","5 every second removed, plateau after the others",05,down,0.5,"logISI per electrode, summed",down,0.5665757500619886,0.5149501661129569,0.8669183577159038,correct,9,0.1428104730531734
+"Tampere rat, baseline","5 every second removed, plateau after the others",05,down,0.5,autoMEA default: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","5 every second removed, plateau after the others",05,down,0.5,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","5 every second removed, plateau after the others",05,down,0.5,autoMEA default: electrode bursts,down,0.5507246376811594,0.4707692307692308,0.6071428571428571,correct,7,0.4989911661189879
+"Tampere rat, baseline","5 every second removed, plateau after the others",05,down,0.5,autoMEA model: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","5 every second removed, plateau after the others",05,down,0.5,autoMEA model: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","5 every second removed, plateau after the others",05,down,0.5,autoMEA model: electrode bursts,down,0.5268065268065267,0.4972307104660046,0.6069289299012466,correct,7,0.4993435789599871
+"Tampere rat, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,pooled rule (100 ms),not enough evidence,1.0,1.0,1.4285714285714286,no statement,9,-inf
+"Tampere rat, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,local-first rule,no change,1.0,1.0,1.0875,missed,7,0.13926206733350774
+"Tampere rat, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,outer events (1 s),not enough evidence,1.0098039215686274,1.0,1.4893617021276595,no statement,9,-inf
+"Tampere rat, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,logISI on the pooled train,no change,1.0,0.978502080443828,1.0,missed,9,0.2014111853221294
+"Tampere rat, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,"logISI per electrode, summed",not enough evidence,1.0016395886123117,1.0,1.3365079365079364,no statement,9,-inf
+"Tampere rat, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA default: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA default: electrode bursts,not enough evidence,1.0,1.0,1.449877750611247,no statement,7,-inf
+"Tampere rat, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA model: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA model: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA model: electrode bursts,not enough evidence,1.0,1.0,1.5649350649350648,no statement,7,-inf
+"Tampere rat, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,pooled rule (100 ms),no change,1.0,1.0,1.1813186813186813,missed,9,0.0565122102633423
+"Tampere rat, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,local-first rule,no change,1.0,1.0,1.0,missed,7,0.22314355131420976
+"Tampere rat, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,outer events (1 s),not enough evidence,1.0,1.0,1.3076923076923077,no statement,9,-inf
+"Tampere rat, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,logISI on the pooled train,no change,1.0,0.9878971255673222,1.0,missed,9,0.21096684073895453
+"Tampere rat, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,"logISI per electrode, summed",no change,1.0,1.0,1.1613968853232657,missed,9,0.07352005919145299
+"Tampere rat, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA default: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA default: electrode bursts,no change,1.0,1.0,1.0,missed,7,0.22314355131420976
+"Tampere rat, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA model: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA model: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA model: electrode bursts,no change,1.0,1.0,1.0,missed,7,0.22314355131420976
+"Tampere rat, baseline",8 half of the spikes deleted at random,08,same,1.0,pooled rule (100 ms),not enough evidence,0.8626373626373627,0.5934959349593496,1.0662983425414365,no statement,9,-inf
+"Tampere rat, baseline",8 half of the spikes deleted at random,08,same,1.0,local-first rule,down,0.4392059553349876,0.25738396624472576,0.6235955056179775,false change,7,0.4722533489797511
+"Tampere rat, baseline",8 half of the spikes deleted at random,08,same,1.0,outer events (1 s),not enough evidence,2.9322033898305087,0.9148936170212766,9.88888888888889,no statement,9,-inf
+"Tampere rat, baseline",8 half of the spikes deleted at random,08,same,1.0,logISI on the pooled train,not enough evidence,1.5551724137931036,0.8726224783861671,3.464864864864865,no statement,9,-inf
+"Tampere rat, baseline",8 half of the spikes deleted at random,08,same,1.0,"logISI per electrode, summed",down,0.3111111111111111,0.28266798909000745,0.42033089879266655,false change,9,0.8667130236307288
+"Tampere rat, baseline",8 half of the spikes deleted at random,08,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",8 half of the spikes deleted at random,08,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",8 half of the spikes deleted at random,08,same,1.0,autoMEA default: electrode bursts,down,0.1466992665036675,0.029411764705882353,0.29347826086956524,false change,7,1.2259517110447111
+"Tampere rat, baseline",8 half of the spikes deleted at random,08,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",8 half of the spikes deleted at random,08,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",8 half of the spikes deleted at random,08,same,1.0,autoMEA model: electrode bursts,down,0.06818181818181818,0.034482758620689655,0.3333333333333333,false change,7,1.0986122886681098
+"Tampere rat, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,pooled rule (100 ms),down,0.144,0.0777027027027027,0.19241192411924118,false change,9,1.6481167669992118
+"Tampere rat, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,local-first rule,not enough evidence,,,,no statement,7,-inf
+"Tampere rat, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,outer events (1 s),down,0.3776595744680851,0.2777777777777778,0.696078431372549,false change,9,0.3622929362429557
+"Tampere rat, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,logISI on the pooled train,not enough evidence,1.961257224495097,0.5257186081694403,4.034782608695652,no statement,9,-inf
+"Tampere rat, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,"logISI per electrode, summed",down,0.04934292090255393,0.022058823529411766,0.26757904672015104,false change,9,1.318340254540547
+"Tampere rat, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA default: electrode bursts,not enough evidence,,,,no statement,7,-inf
+"Tampere rat, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA model: electrode bursts,not enough evidence,,,,no statement,7,-inf
+"Tampere rat, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,pooled rule (100 ms),not enough evidence,0.6910569105691057,0.4383561643835616,2.463157894736842,no statement,9,-inf
+"Tampere rat, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,local-first rule,not enough evidence,1.1833333333333333,1.1507692307692308,1.2971698113207548,no statement,7,-inf
+"Tampere rat, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,outer events (1 s),down,0.1276595744680851,0.05555555555555555,0.9148936170212766,false change,9,0.08894748601649617
+"Tampere rat, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,logISI on the pooled train,down,0.37657657657657656,0.3027027027027027,0.5854765506807866,false change,9,0.5353291468219046
+"Tampere rat, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,"logISI per electrode, summed",not enough evidence,1.1358789982643194,0.9661053080366659,1.4059462550028587,no statement,9,-inf
+"Tampere rat, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA default: electrode bursts,no change,1.1176470588235294,1.0289855072463767,1.1785714285714286,correct,7,0.05884050002293342
+"Tampere rat, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA model: electrode bursts,not enough evidence,1.1724137931034482,1.0844155844155845,1.4242424242424243,no statement,7,-inf
+"Tampere rat, baseline",11 shallow common pause inside every event,11,same,1.0,pooled rule (100 ms),no change,1.0,0.9789473684210527,1.0067567567567568,correct,9,0.20186615286692491
+"Tampere rat, baseline",11 shallow common pause inside every event,11,same,1.0,local-first rule,no change,1.0,0.9938461538461538,1.0042194092827004,correct,7,0.2169706922071288
+"Tampere rat, baseline",11 shallow common pause inside every event,11,same,1.0,outer events (1 s),no change,1.0,0.9468085106382979,1.0,correct,9,0.1684851387763457
+"Tampere rat, baseline",11 shallow common pause inside every event,11,same,1.0,logISI on the pooled train,no change,1.007628294036061,1.0015128593040847,1.0099099099099098,correct,9,0.21328242254842977
+"Tampere rat, baseline",11 shallow common pause inside every event,11,same,1.0,"logISI per electrode, summed",no change,1.0,0.9937106918238994,1.1011029411764706,correct,9,0.12683120005470305
+"Tampere rat, baseline",11 shallow common pause inside every event,11,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",11 shallow common pause inside every event,11,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",11 shallow common pause inside every event,11,same,1.0,autoMEA default: electrode bursts,no change,0.9907692307692307,0.9782608695652174,1.0,correct,7,0.20116464459543454
+"Tampere rat, baseline",11 shallow common pause inside every event,11,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",11 shallow common pause inside every event,11,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere rat, baseline",11 shallow common pause inside every event,11,same,1.0,autoMEA model: electrode bursts,no change,1.0,0.9805194805194806,1.0,correct,7,0.20347078571550498
+"Tampere hPSC, baseline",0 none (second half / first half),00,same,1.0,pooled rule (100 ms),down,0.6425353925353925,0.48717948717948717,0.8264285714285715,false change,14,0.1906417884096733
+"Tampere hPSC, baseline",0 none (second half / first half),00,same,1.0,local-first rule,down,0.777504105090312,0.6333333333333333,0.896516393442623,false change,14,0.10923870005547799
+"Tampere hPSC, baseline",0 none (second half / first half),00,same,1.0,outer events (1 s),down,0.7447552447552448,0.553639846743295,0.9655172413793104,false change,14,0.03509131981127006
+"Tampere hPSC, baseline",0 none (second half / first half),00,same,1.0,logISI on the pooled train,no change,1.1531874553890078,1.061662198391421,1.2244897959183674,correct,14,0.020619287202735676
+"Tampere hPSC, baseline",0 none (second half / first half),00,same,1.0,"logISI per electrode, summed",down,0.6749317126374493,0.6418143174956301,0.8466921119592875,false change,14,0.16641815459404025
+"Tampere hPSC, baseline",0 none (second half / first half),00,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",0 none (second half / first half),00,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere hPSC, baseline",0 none (second half / first half),00,same,1.0,autoMEA default: electrode bursts,down,0.6702198991176604,0.6223175965665236,0.7464677820638652,false change,14,0.29240282158949105
+"Tampere hPSC, baseline",0 none (second half / first half),00,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",0 none (second half / first half),00,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",0 none (second half / first half),00,same,1.0,autoMEA model: electrode bursts,down,0.6485963748894783,0.5981735159817352,0.720164609053498,false change,14,0.32827546941703434
+"Tampere hPSC, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,pooled rule (100 ms),down,0.016539092400218697,0.013513513513513514,0.017241379310344827,false change,14,4.060443010546419
+"Tampere hPSC, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,local-first rule,no change,1.0087316176470589,0.925,1.1388888888888888,correct,14,0.093090423066012
+"Tampere hPSC, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,outer events (1 s),not enough evidence,1.1437621832358675,1.0,1.3373737373737373,no statement,14,-inf
+"Tampere hPSC, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,logISI on the pooled train,down,0.0010245729722473907,0.0009699321047526673,0.001299762329174094,false change,14,6.645573854941174
+"Tampere hPSC, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,"logISI per electrode, summed",no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Tampere hPSC, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere hPSC, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA default: electrode bursts,no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Tampere hPSC, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","1 extra electrode, regular 12 Hz",01,same,1.0,autoMEA model: electrode bursts,no change,1.0,1.0,1.0,correct,14,0.22314355131420976
+"Tampere hPSC, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,pooled rule (100 ms),up,1.667175239755885,1.202444016214755,1.793103448275862,false change,14,0.1843561657516415
+"Tampere hPSC, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,local-first rule,no change,1.091554054054054,1.012326388888889,1.1777777777777778,correct,14,0.059514127532407646
+"Tampere hPSC, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,outer events (1 s),not enough evidence,1.1306042884990253,1.0161290322580645,1.3333333333333333,no statement,14,-inf
+"Tampere hPSC, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,logISI on the pooled train,not enough evidence,0.8220429350832644,0.6818181818181818,0.9059165858389913,no statement,14,-inf
+"Tampere hPSC, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,"logISI per electrode, summed",up,1.455655821415961,1.4025806451612903,1.5303073437893295,false change,14,0.33831385776786244
+"Tampere hPSC, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere hPSC, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA default: electrode bursts,no change,1.0,1.0,1.0040037164702045,correct,14,0.21914782838797317
+"Tampere hPSC, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","2 extra electrode, Poisson 12 Hz",02,same,1.0,autoMEA model: electrode bursts,no change,1.0011709601873537,1.0,1.0034246575342465,correct,14,0.2197247445654243
+"Tampere hPSC, baseline",3 plateau after every event,03,same,1.0,pooled rule (100 ms),no change,1.1576534679776773,1.0826908211177277,1.1858831044394762,correct,14,0.0526558184635354
+"Tampere hPSC, baseline",3 plateau after every event,03,same,1.0,local-first rule,up,1.7029411764705882,1.625,1.7745694022289766,false change,14,0.4855078157817008
+"Tampere hPSC, baseline",3 plateau after every event,03,same,1.0,outer events (1 s),no change,0.9455420466058764,0.8148148148148148,0.9791666666666666,correct,14,0.018349138668196485
+"Tampere hPSC, baseline",3 plateau after every event,03,same,1.0,logISI on the pooled train,no change,0.9238806251887647,0.8919208020470657,0.9308466044842745,correct,14,0.1087656140275367
+"Tampere hPSC, baseline",3 plateau after every event,03,same,1.0,"logISI per electrode, summed",no change,1.110063579415725,1.0715611674573848,1.1293823038397328,correct,14,0.10147270181881644
+"Tampere hPSC, baseline",3 plateau after every event,03,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",3 plateau after every event,03,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere hPSC, baseline",3 plateau after every event,03,same,1.0,autoMEA default: electrode bursts,no change,1.0083775873249556,1.0019120458891013,1.0473155346926801,correct,14,0.17691329453962093
+"Tampere hPSC, baseline",3 plateau after every event,03,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",3 plateau after every event,03,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",3 plateau after every event,03,same,1.0,autoMEA model: electrode bursts,no change,1.026453969344114,1.0117096018735363,1.0773569646626642,correct,14,0.14863276454300228
+"Tampere hPSC, baseline",4 every second event removed,04,down,0.5,pooled rule (100 ms),down,0.5638683586668526,0.5423728813559322,0.6260484622553588,correct,14,0.46832749513509786
+"Tampere hPSC, baseline",4 every second event removed,04,down,0.5,local-first rule,down,0.5254340914649058,0.475,0.6153846153846154,correct,14,0.48550781578170077
+"Tampere hPSC, baseline",4 every second event removed,04,down,0.5,outer events (1 s),down,0.5,0.5,0.5099415204678363,correct,14,0.6734592255877259
+"Tampere hPSC, baseline",4 every second event removed,04,down,0.5,logISI on the pooled train,not enough evidence,0.9510484173945712,0.04252199413489736,0.9831113081300629,no statement,14,-inf
+"Tampere hPSC, baseline",4 every second event removed,04,down,0.5,"logISI per electrode, summed",down,0.5873648173122273,0.5282365803190531,0.636764324604615,correct,14,0.4513556689411947
+"Tampere hPSC, baseline",4 every second event removed,04,down,0.5,autoMEA default: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",4 every second event removed,04,down,0.5,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere hPSC, baseline",4 every second event removed,04,down,0.5,autoMEA default: electrode bursts,down,0.5378025839150511,0.47368421052631576,0.6060606060606061,correct,14,0.5007752879124893
+"Tampere hPSC, baseline",4 every second event removed,04,down,0.5,autoMEA model: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",4 every second event removed,04,down,0.5,autoMEA model: network reverberations,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",4 every second event removed,04,down,0.5,autoMEA model: electrode bursts,down,0.5420740586644477,0.48429319371727747,0.6088082901554405,correct,14,0.4962518553206718
+"Tampere hPSC, baseline","5 every second removed, plateau after the others",05,down,0.5,pooled rule (100 ms),down,0.6731721249047982,0.6184887100380059,0.7045454545454546,correct,14,0.35020242943311486
+"Tampere hPSC, baseline","5 every second removed, plateau after the others",05,down,0.5,local-first rule,not enough evidence,0.9180555555555556,0.7413323278029161,1.0222222222222221,no statement,14,-inf
+"Tampere hPSC, baseline","5 every second removed, plateau after the others",05,down,0.5,outer events (1 s),down,0.5,0.5,0.5099415204678363,correct,14,0.6734592255877259
+"Tampere hPSC, baseline","5 every second removed, plateau after the others",05,down,0.5,logISI on the pooled train,not enough evidence,0.91502748652978,0.04411764705882353,0.9480543200429885,no statement,14,-inf
+"Tampere hPSC, baseline","5 every second removed, plateau after the others",05,down,0.5,"logISI per electrode, summed",down,0.6564103468559597,0.6076751518804997,0.7320534223706177,correct,14,0.3119017863032117
+"Tampere hPSC, baseline","5 every second removed, plateau after the others",05,down,0.5,autoMEA default: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","5 every second removed, plateau after the others",05,down,0.5,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere hPSC, baseline","5 every second removed, plateau after the others",05,down,0.5,autoMEA default: electrode bursts,down,0.5597066307439006,0.49411764705882355,0.6223440168394296,correct,14,0.4742622574008708
+"Tampere hPSC, baseline","5 every second removed, plateau after the others",05,down,0.5,autoMEA model: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","5 every second removed, plateau after the others",05,down,0.5,autoMEA model: network reverberations,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","5 every second removed, plateau after the others",05,down,0.5,autoMEA model: electrode bursts,down,0.5936805775944145,0.518324607329843,0.6172248803827751,correct,14,0.4825218476031389
+"Tampere hPSC, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,pooled rule (100 ms),up,1.378748370273794,1.3015873015873016,1.396551724137931,correct,14,0.26358452087272044
+"Tampere hPSC, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,local-first rule,up,1.3083333333333333,1.2324058919803602,1.3823529411764706,correct,14,0.20896826862829837
+"Tampere hPSC, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,outer events (1 s),up,1.4150717703349283,1.388486312399356,1.452747252747253,correct,14,0.32821416988347163
+"Tampere hPSC, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,logISI on the pooled train,no change,0.9900355515952756,0.9816254197239149,0.9929640940807194,missed,14,0.20459806160773047
+"Tampere hPSC, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,"logISI per electrode, summed",no change,1.1230188667039398,1.0821934691287707,1.1563494870887867,missed,14,0.07787550228358947
+"Tampere hPSC, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA default: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere hPSC, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA default: electrode bursts,up,1.5461870782971698,1.4230507853588776,1.7312409812409812,correct,14,0.35280300740895315
+"Tampere hPSC, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA model: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA model: network reverberations,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","6 travelling waves added, 30 ms per electrode",06,up,1.5,autoMEA model: electrode bursts,up,1.479178316790158,1.4066985645933014,1.5837696335078535,correct,14,0.3412455153738706
+"Tampere hPSC, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,pooled rule (100 ms),up,1.3111710092842168,1.1724137931034482,1.3728813559322033,correct,14,0.15906469462968728
+"Tampere hPSC, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,local-first rule,no change,1.0,1.0,1.0,missed,14,0.22314355131420976
+"Tampere hPSC, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,outer events (1 s),no change,1.1225296442687749,1.0526315789473684,1.2222222222222223,missed,14,0.02247285585205852
+"Tampere hPSC, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,logISI on the pooled train,no change,1.014285653552814,0.9960356788899901,1.066468253968254,missed,14,0.15879105938376054
+"Tampere hPSC, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,"logISI per electrode, summed",no change,1.0748300816357101,1.0269332452081956,1.141798475285622,missed,14,0.09053892212736855
+"Tampere hPSC, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA default: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere hPSC, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA default: electrode bursts,up,1.5721445560895102,1.4203906020750605,1.7323529411764707,correct,14,0.3509319056716805
+"Tampere hPSC, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA model: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA model: network reverberations,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","7 travelling waves added, 150 ms per electrode",07,up,1.5,autoMEA model: electrode bursts,up,1.4781212677997244,1.400327242977911,1.5963904918408682,correct,14,0.33670595429133254
+"Tampere hPSC, baseline",8 half of the spikes deleted at random,08,same,1.0,pooled rule (100 ms),down,0.599273607748184,0.5645161290322581,0.8636363636363636,false change,14,0.1466034741918754
+"Tampere hPSC, baseline",8 half of the spikes deleted at random,08,same,1.0,local-first rule,not enough evidence,1.1972222222222222,0.8774038014685382,1.2720744680851064,no statement,14,-inf
+"Tampere hPSC, baseline",8 half of the spikes deleted at random,08,same,1.0,outer events (1 s),down,0.7604166666666667,0.6869300911854104,0.7777777777777778,false change,14,0.25131442828090605
+"Tampere hPSC, baseline",8 half of the spikes deleted at random,08,same,1.0,logISI on the pooled train,no change,0.8625941477393791,0.803763440860215,1.095137420718816,correct,14,0.00469327043174958
+"Tampere hPSC, baseline",8 half of the spikes deleted at random,08,same,1.0,"logISI per electrode, summed",down,0.6653240531210302,0.5671797055503045,0.7663020016359119,false change,14,0.26617892893048456
+"Tampere hPSC, baseline",8 half of the spikes deleted at random,08,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",8 half of the spikes deleted at random,08,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere hPSC, baseline",8 half of the spikes deleted at random,08,same,1.0,autoMEA default: electrode bursts,down,0.21896869886146025,0.1701720841300191,0.3337061757371278,false change,14,1.0974943865422142
+"Tampere hPSC, baseline",8 half of the spikes deleted at random,08,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",8 half of the spikes deleted at random,08,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",8 half of the spikes deleted at random,08,same,1.0,autoMEA model: electrode bursts,down,0.25438717350002177,0.19424790530655672,0.3565363643762038,false change,14,1.0313190404695072
+"Tampere hPSC, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,pooled rule (100 ms),down,0.5954073264078732,0.5238095238095238,0.6896551724137931,false change,14,0.37156355643248296
+"Tampere hPSC, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,local-first rule,not enough evidence,0.8260047281323877,0.730188679245283,0.9638888888888888,no statement,14,-inf
+"Tampere hPSC, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,outer events (1 s),down,0.7097222222222223,0.6304347826086957,0.7297297297297297,false change,14,0.3150810466398954
+"Tampere hPSC, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,logISI on the pooled train,down,0.5549135629198199,0.5146788990825688,0.7832980972515856,false change,14,0.2442419437557914
+"Tampere hPSC, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,"logISI per electrode, summed",down,0.3320467446815729,0.23984375,0.41173182989781504,false change,14,0.887383039865154
+"Tampere hPSC, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere hPSC, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA default: electrode bursts,down,0.020202533575594324,0.012468827930174564,0.037037037037037035,false change,14,3.295836866004329
+"Tampere hPSC, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",9 three quarters of the spikes deleted at random,09,same,1.0,autoMEA model: electrode bursts,down,0.01713970222421764,0.008885237130737189,0.038193578769495,false change,14,3.26508787253856
+"Tampere hPSC, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,pooled rule (100 ms),up,1.898866608544028,1.3113207547169812,2.169491525423729,false change,14,0.27103483901862463
+"Tampere hPSC, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,local-first rule,not enough evidence,1.198611111111111,1.0519301470588234,1.435897435897436,no statement,14,-inf
+"Tampere hPSC, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,outer events (1 s),up,1.2890316205533596,1.0555555555555556,1.4222222222222223,false change,14,0.05406722127027579
+"Tampere hPSC, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,logISI on the pooled train,down,0.6755133245958934,0.5690454124189064,0.7565470417070805,false change,14,0.2789905643333225
+"Tampere hPSC, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,"logISI per electrode, summed",up,1.2627230763957114,1.1250826173165895,1.3289224952741021,false change,14,0.1178564705747201
+"Tampere hPSC, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere hPSC, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA default: electrode bursts,no change,1.04875632977999,1.0448877805486285,1.0609191880505553,correct,14,0.16400786041672347
+"Tampere hPSC, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline","10 sparse background spikes, 1 Hz per electrode",10,same,1.0,autoMEA model: electrode bursts,no change,1.0566124908230172,1.048044693565407,1.0794718759635291,correct,14,0.146671633516874
+"Tampere hPSC, baseline",11 shallow common pause inside every event,11,same,1.0,pooled rule (100 ms),no change,1.0,1.0,1.0169491525423728,correct,14,0.20633643299782858
+"Tampere hPSC, baseline",11 shallow common pause inside every event,11,same,1.0,local-first rule,no change,1.0,1.0,1.0225430597771021,correct,14,0.20085083101464135
+"Tampere hPSC, baseline",11 shallow common pause inside every event,11,same,1.0,outer events (1 s),no change,1.0,0.9801169590643275,1.0,correct,14,0.2030601828595326
+"Tampere hPSC, baseline",11 shallow common pause inside every event,11,same,1.0,logISI on the pooled train,no change,1.0033141523261495,1.0026007802340702,1.004902841294768,correct,14,0.2182526898051205
+"Tampere hPSC, baseline",11 shallow common pause inside every event,11,same,1.0,"logISI per electrode, summed",no change,1.0029749680095679,0.99921875,1.0372843628269337,correct,14,0.1865374428522324
+"Tampere hPSC, baseline",11 shallow common pause inside every event,11,same,1.0,autoMEA default: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",11 shallow common pause inside every event,11,same,1.0,autoMEA default: network reverberations,not enough evidence,,,,no statement,0,-inf
+"Tampere hPSC, baseline",11 shallow common pause inside every event,11,same,1.0,autoMEA default: electrode bursts,no change,0.9960636626129229,0.9910491239864253,0.997412634633256,correct,14,0.21415237555098568
+"Tampere hPSC, baseline",11 shallow common pause inside every event,11,same,1.0,autoMEA model: network bursts,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",11 shallow common pause inside every event,11,same,1.0,autoMEA model: network reverberations,not enough evidence,,,,no statement,2,-inf
+"Tampere hPSC, baseline",11 shallow common pause inside every event,11,same,1.0,autoMEA model: electrode bursts,no change,0.9940144828139057,0.9895287958115183,0.9990291262135922,correct,14,0.21261713832722226

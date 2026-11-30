@@ -1,0 +1,29 @@
+== logISI, our port against the authors' R program (reviewer's run): 440 of 440 electrode segments matched by chip, segment and electrode; same number of spikes in 440; same number of bursts in 440; R status other than ok: 0
+       port       electrode_bursts      
+phase   pre  post              pre  post
+chip                                    
+19498   863   360              863   360
+20692   109   261              109   261
+24370   249   377              249   377
+24659  1150  1587             1150  1587
+25165  1394  1036             1394  1036
+-- chip 19498 by electrode (bursts in five minutes before -> after):  62: 698 -> 44; 74: 10 -> 93; 75: 111 -> 34; 83: 42 -> 163; 84: 2 -> 26
+
+== autoMEA 0.0.19, released code with a numpy forward pass, against the reviewer's run with TensorFlow: 100 of 100 (segment, method) rows matched
+-- default: same input spikes 50/50; electrode_reverbs: identical in 50/50 (totals 1142 here, 1142 reviewer); electrode_bursts: identical in 50/50 (totals 672 here, 672 reviewer); network_reverbs: identical in 50/50 (totals 0 here, 0 reviewer); network_bursts: identical in 50/50 (totals 0 here, 0 reviewer)
+-- model: same input spikes 50/50; electrode_reverbs: identical in 50/50 (totals 1047 here, 1047 reviewer); electrode_bursts: identical in 50/50 (totals 606 here, 606 reviewer); network_reverbs: identical in 50/50 (totals 0 here, 0 reviewer); network_bursts: identical in 50/50 (totals 0 here, 0 reviewer)
+              electrode_bursts      electrode_bursts_rev     
+phase                     post  pre                 post  pre
+chip  method                                                 
+19498 default              124   26                  124   26
+      model                114   37                  114   37
+20692 default               19    0                   19    0
+      model                 12    0                   12    0
+24370 default               41    1                   41    1
+      model                 20    1                   20    1
+24659 default              238  101                  238  101
+      model                231   81                  231   81
+25165 default               42   80                   42   80
+      model                 29   81                   29   81
+
+== chip 19498, electrode 62: pre: 6487 spikes, median interval inside a minute 20.2 ms, share of intervals below 20 ms 0.499; post: 4444 spikes, median interval inside a minute 4.0 ms, share of intervals below 20 ms 0.856

@@ -1,0 +1,12 @@
+Culture 10.txt {'file': 'Culture 10.txt', 'npz': 'culture_10.npz', 'spikes': 236796, 't_min_ms': 1069350.4, 't_max_ms': 2012932.5, 'channels': 59}
+Culture 11.txt {'file': 'Culture 11.txt', 'npz': 'culture_11.npz', 'spikes': 523375, 't_min_ms': 8610.8, 't_max_ms': 1704895.4, 'channels': 58}
+Culture 6.txt {'file': 'Culture 6.txt', 'npz': 'culture_6.npz', 'spikes': 1842677, 't_min_ms': 3564.6, 't_max_ms': 3598195.7, 'channels': 45}
+Culture 7.txt {'file': 'Culture 7.txt', 'npz': 'culture_7.npz', 'spikes': 289267, 't_min_ms': 10803009.5, 't_max_ms': 14385976.0, 'channels': 51}
+Culture 8.txt {'file': 'Culture 8.txt', 'npz': 'culture_8.npz', 'spikes': 613346, 't_min_ms': 24096.8, 't_max_ms': 3750031.0, 'channels': 59}
+Culture 9.txt {'file': 'Culture 9.txt', 'npz': 'culture_9.npz', 'spikes': 411379, 't_min_ms': 9175.7, 't_max_ms': 1199965.1, 'channels': 57}
+gladkov: licence None ; rar sha256 a00ffaae88592aa5 ; files 6
+LFP_Sp_161217.mat: ['#refs#', 'LFP', 'fs_ds', 'spike_avg', 'spike_cnt', 'spike_shape', 'spikes', 't_ds', 't_s']; cells (64, 12); duration 243.7 s; fetched 10.0 MB of 1.28 GB
+LFP_Sp_161217_Drugs.mat: ['#refs#', 'LFP', 'fs_ds', 'spike_avg', 'spike_cnt', 'spike_shape', 'spikes', 't_ds', 't_s']; cells (64, 12); duration 241.0 s; fetched 9.7 MB of 1.36 GB
+LFP_Sp_170207.mat: ['#refs#', 'LFP', 'fs_ds', 'spike_avg', 'spike_cnt', 'spike_shape', 'spikes', 't_ds', 't_s']; cells (64, 12); duration 241.0 s; fetched 10.0 MB of 1.46 GB
+LFP_Sp_170207_Drugs.mat: ['#refs#', 'LFP', 'fs_ds', 'spike_avg', 'spike_cnt', 'spike_shape', 'spikes', 't_ds', 't_s']; cells (64, 12); duration 241.5 s; fetched 9.7 MB of 1.41 GB
+trujillo: [('LFP_Sp_161217.mat', 243.7, 767199), ('LFP_Sp_161217_Drugs.mat', 241.0, 918532), ('LFP_Sp_170207.mat', 241.0, 1438580), ('LFP_Sp_170207_Drugs.mat', 241.5, 1338639)]

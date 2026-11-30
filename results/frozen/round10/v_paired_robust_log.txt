@@ -1,0 +1,33 @@
+active electrodes at baseline per well: {'A5': 16, 'A6': 16, 'A7': 13, 'A8': 16, 'C5': 16, 'C6': 16, 'C7': 16, 'C8': 13}
+
+== after / before, filter 20 ms: the two fixed choices, and median [min, max] over 24 random choices of twelve electrodes
+   group well  starts, round 9  peaks, round 9  expected, round 9  starts, all  peaks, all  expected, all    starts, random     peaks, random  expected, random starts down and peaks up starts < 0.8 and peaks > 1.25 expected within 1.25-fold of peaks
+gabazine   A5             0.59            1.22               1.22         0.40        1.08           1.11 0.56 [0.43, 0.66] 1.24 [1.17, 1.48] 1.26 [1.18, 1.46]                    24/24                         10/24                              24/24
+gabazine   A6             0.49            1.11               1.20         0.45        1.00           1.06 0.46 [0.41, 0.54] 1.13 [1.07, 1.28] 1.20 [1.10, 1.35]                    24/24                          3/24                              24/24
+gabazine   A7             0.84            1.72               1.68         0.95        1.58           1.66 0.76 [0.59, 0.98] 1.57 [1.32, 2.35] 1.66 [1.41, 2.03]                    24/24                         16/24                              24/24
+gabazine   A8             0.69            1.73               1.99         0.52        1.47           1.74 0.55 [0.39, 0.69] 1.72 [1.37, 2.06] 1.87 [1.43, 2.29]                    24/24                         24/24                              24/24
+ vehicle   C5             1.06            1.03               0.95         0.98        1.00           0.96 0.99 [0.82, 1.11] 1.02 [0.93, 1.20] 0.99 [0.94, 1.18]                     8/24                          0/24                              24/24
+ vehicle   C6             0.90            1.07               1.10         0.62        1.03           1.04 0.87 [0.72, 0.97] 1.10 [1.04, 1.20] 1.13 [1.06, 1.19]                    24/24                          0/24                              24/24
+ vehicle   C7             1.03            0.84               0.86         0.97        0.79           0.79 0.99 [0.89, 1.07] 0.86 [0.81, 0.96] 0.84 [0.80, 0.88]                     0/24                          0/24                              24/24
+ vehicle   C8             0.66            1.35               1.29         0.69        1.32           1.28 0.70 [0.63, 0.74] 1.35 [1.30, 1.40] 1.28 [1.24, 1.33]                    24/24                         24/24                              24/24
+-- group medians (over the four wells) for each random choice: median [min, max] over the 24 choices
+                   starts x             O x 20             E x 20      s per start x
+group                                                                               
+gabazine  0.55 [0.49, 0.61]  1.42 [1.29, 1.54]  1.48 [1.32, 1.62]  1.22 [1.08, 1.31]
+vehicle   0.90 [0.81, 1.00]  1.07 [0.99, 1.18]  1.06 [1.00, 1.17]  0.93 [0.83, 1.10]
+
+== after / before, filter 40 ms: the two fixed choices, and median [min, max] over 24 random choices of twelve electrodes
+   group well  starts, round 9  peaks, round 9  expected, round 9  starts, all  peaks, all  expected, all    starts, random     peaks, random  expected, random starts down and peaks up starts < 0.8 and peaks > 1.25 expected within 1.25-fold of peaks
+gabazine   A5             0.59            1.29               1.45         0.40        1.18           1.32 0.56 [0.43, 0.66] 1.38 [1.17, 1.47] 1.47 [1.35, 1.67]                    24/24                         22/24                              23/24
+gabazine   A6             0.49            1.19               1.41         0.45        1.04           1.33 0.46 [0.41, 0.54] 1.22 [1.09, 1.47] 1.54 [1.38, 1.75]                    24/24                          9/24                              11/24
+gabazine   A7             0.84            1.71               2.21         0.95        1.52           1.94 0.76 [0.59, 0.98] 1.57 [1.51, 2.28] 1.96 [1.74, 2.45]                    24/24                         16/24                              16/24
+gabazine   A8             0.69            1.59               2.65         0.52        1.54           2.66 0.55 [0.39, 0.69] 1.69 [1.45, 2.24] 2.54 [1.65, 3.05]                    24/24                         24/24                               2/24
+ vehicle   C5             1.06            1.04               0.95         0.98        1.10           0.96 0.99 [0.82, 1.11] 1.06 [0.96, 1.24] 0.99 [0.94, 1.15]                    11/24                          0/24                              24/24
+ vehicle   C6             0.90            1.10               1.24         0.62        1.10           1.17 0.87 [0.72, 0.97] 1.16 [1.06, 1.30] 1.21 [1.11, 1.37]                    24/24                          1/24                              24/24
+ vehicle   C7             1.03            0.96               0.93         0.97        0.90           0.84 0.99 [0.89, 1.07] 0.96 [0.79, 1.09] 0.88 [0.82, 0.92]                     2/24                          0/24                              24/24
+ vehicle   C8             0.66            1.45               1.31         0.69        1.51           1.30 0.70 [0.63, 0.74] 1.48 [1.32, 1.58] 1.29 [1.20, 1.35]                    24/24                         24/24                              24/24
+-- group medians (over the four wells) for each random choice: median [min, max] over the 24 choices
+                   starts x             O x 40             E x 40      s per start x
+group                                                                               
+gabazine  0.55 [0.49, 0.61]  1.48 [1.42, 1.78]  1.77 [1.53, 2.04]  1.22 [1.08, 1.31]
+vehicle   0.90 [0.81, 1.00]  1.12 [1.05, 1.25]  1.11 [1.04, 1.19]  0.93 [0.83, 1.10]

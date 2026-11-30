@@ -1,0 +1,15 @@
+== extension: roughness of one half of the time against the effect of deleting half of the spikes in the other half; Tampere wells at baseline (late peaks, 20 ms)
+                                          wells  rank correlation  the same, rate removed  median fold
+hPSC, baseline rough predict from half 1   24.0            -0.785                  -0.275         0.40
+                     predict from half 2   24.0            -0.796                  -0.388         0.36
+               phi0  predict from half 1   24.0            -0.750                  -0.078         0.40
+                     predict from half 2   24.0            -0.750                  -0.115         0.36
+               rate  predict from half 1   24.0             0.823                     NaN         0.40
+                     predict from half 2   24.0             0.814                     NaN         0.36
+rat, baseline  rough predict from half 1   21.0            -0.145                  -0.190         0.03
+                     predict from half 2   23.0            -0.018                  -0.172         0.04
+               phi0  predict from half 1   21.0             0.056                  -0.075         0.03
+                     predict from half 2   23.0             0.115                  -0.091         0.04
+               rate  predict from half 1   21.0             0.817                     NaN         0.03
+                     predict from half 2   23.0             0.775                     NaN         0.04
+   wells with fewer than 5 late peaks in the outcome half are left out; 'median fold' = late peaks after deleting half of the spikes / before

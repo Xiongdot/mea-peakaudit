@@ -1,0 +1,17 @@
+waves,method,written,found,found once,recall,as one event
+30 ms per electrode,pooled rule (100 ms),1842,1831,1831,0.99,0.99
+30 ms per electrode,local-first rule,1842,411,404,0.22,0.22
+30 ms per electrode,outer events (1 s),1842,581,581,0.32,0.32
+30 ms per electrode,logISI on the pooled train,1842,1424,1424,0.77,0.77
+30 ms per electrode,autoMEA default: network bursts,1842,0,0,0.0,0.0
+30 ms per electrode,autoMEA default: network reverberations,1842,0,0,0.0,0.0
+30 ms per electrode,autoMEA model: network bursts,1842,0,0,0.0,0.0
+30 ms per electrode,autoMEA model: network reverberations,1842,0,0,0.0,0.0
+150 ms per electrode,pooled rule (100 ms),1288,330,207,0.26,0.16
+150 ms per electrode,local-first rule,1288,19,19,0.01,0.01
+150 ms per electrode,outer events (1 s),1288,186,183,0.14,0.14
+150 ms per electrode,logISI on the pooled train,1288,919,21,0.71,0.02
+150 ms per electrode,autoMEA default: network bursts,1288,0,0,0.0,0.0
+150 ms per electrode,autoMEA default: network reverberations,1288,0,0,0.0,0.0
+150 ms per electrode,autoMEA model: network bursts,1288,0,0,0.0,0.0
+150 ms per electrode,autoMEA model: network reverberations,1288,0,0,0.0,0.0

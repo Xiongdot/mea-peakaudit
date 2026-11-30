@@ -1,0 +1,961 @@
+well,waves,version,depth,pairing,sigma_ms,statement,label,pairs
+0,1,A,0.0,consecutive late peaks (default),20,no,no shared rise,65.0
+0,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,3.0
+0,1,A,0.0,late peak with the peak before it,20,no,no shared rise,194.0
+0,1,A,0.0,late peak with the peak before it,40,no,no shared rise,54.0
+0,1,B,0.2,consecutive late peaks (default),20,abstain,mixed,35.0
+0,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+0,1,B,0.2,late peak with the peak before it,20,yes,stable template,173.0
+0,1,B,0.2,late peak with the peak before it,40,yes,stable template,138.0
+0,1,C,0.2,consecutive late peaks (default),20,yes,event-specific,56.0
+0,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,1.0
+0,1,C,0.2,late peak with the peak before it,20,yes,event-specific,193.0
+0,1,C,0.2,late peak with the peak before it,40,yes,event-specific,137.0
+0,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,3.0
+0,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+0,1,B,0.4,late peak with the peak before it,20,yes,stable template,141.0
+0,1,B,0.4,late peak with the peak before it,40,yes,stable template,138.0
+0,1,C,0.4,consecutive late peaks (default),20,yes,event-specific,36.0
+0,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+0,1,C,0.4,late peak with the peak before it,20,yes,event-specific,173.0
+0,1,C,0.4,late peak with the peak before it,40,yes,event-specific,137.0
+0,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,457.0
+0,3,A,0.0,consecutive late peaks (default),40,no,no shared rise,69.0
+0,3,A,0.0,late peak with the peak before it,20,no,no shared rise,595.0
+0,3,A,0.0,late peak with the peak before it,40,no,no shared rise,187.0
+0,3,B,0.2,consecutive late peaks (default),20,yes,stable template,368.0
+0,3,B,0.2,consecutive late peaks (default),40,yes,stable template,250.0
+0,3,B,0.2,late peak with the peak before it,20,yes,stable template,506.0
+0,3,B,0.2,late peak with the peak before it,40,yes,stable template,388.0
+0,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,410.0
+0,3,C,0.2,consecutive late peaks (default),40,yes,event-specific,233.0
+0,3,C,0.2,late peak with the peak before it,20,yes,event-specific,548.0
+0,3,C,0.2,late peak with the peak before it,40,yes,event-specific,371.0
+0,3,B,0.4,consecutive late peaks (default),20,yes,stable template,320.0
+0,3,B,0.4,consecutive late peaks (default),40,yes,stable template,276.0
+0,3,B,0.4,late peak with the peak before it,20,yes,stable template,458.0
+0,3,B,0.4,late peak with the peak before it,40,yes,stable template,414.0
+0,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,351.0
+0,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,274.0
+0,3,C,0.4,late peak with the peak before it,20,yes,event-specific,489.0
+0,3,C,0.4,late peak with the peak before it,40,yes,event-specific,412.0
+1,1,A,0.0,consecutive late peaks (default),20,abstain,not scorable,1.0
+1,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+1,1,A,0.0,late peak with the peak before it,20,no,no shared rise,26.0
+1,1,A,0.0,late peak with the peak before it,40,abstain,not scorable,2.0
+1,1,B,0.2,consecutive late peaks (default),20,abstain,not scorable,1.0
+1,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+1,1,B,0.2,late peak with the peak before it,20,yes,stable template,87.0
+1,1,B,0.2,late peak with the peak before it,40,yes,stable template,29.0
+1,1,C,0.2,consecutive late peaks (default),20,abstain,not scorable,2.0
+1,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+1,1,C,0.2,late peak with the peak before it,20,yes,event-specific,86.0
+1,1,C,0.2,late peak with the peak before it,40,abstain,not scorable,14.0
+1,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,1.0
+1,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+1,1,B,0.4,late peak with the peak before it,20,yes,stable template,142.0
+1,1,B,0.4,late peak with the peak before it,40,yes,stable template,104.0
+1,1,C,0.4,consecutive late peaks (default),20,abstain,not scorable,0.0
+1,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+1,1,C,0.4,late peak with the peak before it,20,yes,event-specific,132.0
+1,1,C,0.4,late peak with the peak before it,40,yes,mixed,84.0
+1,3,A,0.0,consecutive late peaks (default),20,abstain,mixed,16.0
+1,3,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+1,3,A,0.0,late peak with the peak before it,20,no,no shared rise,89.0
+1,3,A,0.0,late peak with the peak before it,40,abstain,not scorable,2.0
+1,3,B,0.2,consecutive late peaks (default),20,yes,stable template,88.0
+1,3,B,0.2,consecutive late peaks (default),40,abstain,not scorable,7.0
+1,3,B,0.2,late peak with the peak before it,20,yes,stable template,219.0
+1,3,B,0.2,late peak with the peak before it,40,yes,stable template,43.0
+1,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,73.0
+1,3,C,0.2,consecutive late peaks (default),40,abstain,not scorable,4.0
+1,3,C,0.2,late peak with the peak before it,20,yes,event-specific,195.0
+1,3,C,0.2,late peak with the peak before it,40,yes,event-specific,28.0
+1,3,B,0.4,consecutive late peaks (default),20,yes,stable template,191.0
+1,3,B,0.4,consecutive late peaks (default),40,yes,stable template,66.0
+1,3,B,0.4,late peak with the peak before it,20,yes,stable template,338.0
+1,3,B,0.4,late peak with the peak before it,40,yes,stable template,187.0
+1,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,184.0
+1,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,49.0
+1,3,C,0.4,late peak with the peak before it,20,yes,event-specific,332.0
+1,3,C,0.4,late peak with the peak before it,40,yes,event-specific,168.0
+2,1,A,0.0,consecutive late peaks (default),20,no,no shared rise,43.0
+2,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,1.0
+2,1,A,0.0,late peak with the peak before it,20,no,mixed,166.0
+2,1,A,0.0,late peak with the peak before it,40,abstain,mixed,35.0
+2,1,B,0.2,consecutive late peaks (default),20,abstain,not scorable,12.0
+2,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+2,1,B,0.2,late peak with the peak before it,20,yes,stable template,154.0
+2,1,B,0.2,late peak with the peak before it,40,yes,stable template,130.0
+2,1,C,0.2,consecutive late peaks (default),20,abstain,mixed,27.0
+2,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+2,1,C,0.2,late peak with the peak before it,20,yes,event-specific,164.0
+2,1,C,0.2,late peak with the peak before it,40,yes,event-specific,121.0
+2,1,B,0.4,consecutive late peaks (default),20,abstain,mixed,13.0
+2,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+2,1,B,0.4,late peak with the peak before it,20,yes,stable template,155.0
+2,1,B,0.4,late peak with the peak before it,40,yes,stable template,142.0
+2,1,C,0.4,consecutive late peaks (default),20,abstain,not scorable,10.0
+2,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+2,1,C,0.4,late peak with the peak before it,20,yes,event-specific,152.0
+2,1,C,0.4,late peak with the peak before it,40,yes,event-specific,142.0
+2,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,375.0
+2,3,A,0.0,consecutive late peaks (default),40,abstain,mixed,43.0
+2,3,A,0.0,late peak with the peak before it,20,no,no shared rise,517.0
+2,3,A,0.0,late peak with the peak before it,40,no,no shared rise,148.0
+2,3,B,0.2,consecutive late peaks (default),20,yes,stable template,344.0
+2,3,B,0.2,consecutive late peaks (default),40,yes,stable template,204.0
+2,3,B,0.2,late peak with the peak before it,20,yes,stable template,486.0
+2,3,B,0.2,late peak with the peak before it,40,yes,stable template,346.0
+2,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,366.0
+2,3,C,0.2,consecutive late peaks (default),40,yes,event-specific,181.0
+2,3,C,0.2,late peak with the peak before it,20,yes,event-specific,508.0
+2,3,C,0.2,late peak with the peak before it,40,yes,event-specific,322.0
+2,3,B,0.4,consecutive late peaks (default),20,yes,stable template,317.0
+2,3,B,0.4,consecutive late peaks (default),40,yes,stable template,279.0
+2,3,B,0.4,late peak with the peak before it,20,yes,stable template,459.0
+2,3,B,0.4,late peak with the peak before it,40,yes,stable template,421.0
+2,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,337.0
+2,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,266.0
+2,3,C,0.4,late peak with the peak before it,20,yes,event-specific,479.0
+2,3,C,0.4,late peak with the peak before it,40,yes,event-specific,408.0
+3,1,A,0.0,consecutive late peaks (default),20,abstain,not scorable,2.0
+3,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+3,1,A,0.0,late peak with the peak before it,20,abstain,mixed,22.0
+3,1,A,0.0,late peak with the peak before it,40,abstain,not scorable,1.0
+3,1,B,0.2,consecutive late peaks (default),20,abstain,not scorable,1.0
+3,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+3,1,B,0.2,late peak with the peak before it,20,yes,stable template,62.0
+3,1,B,0.2,late peak with the peak before it,40,abstain,mixed,18.0
+3,1,C,0.2,consecutive late peaks (default),20,abstain,not scorable,1.0
+3,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+3,1,C,0.2,late peak with the peak before it,20,yes,event-specific,63.0
+3,1,C,0.2,late peak with the peak before it,40,abstain,mixed,14.0
+3,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,0.0
+3,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+3,1,B,0.4,late peak with the peak before it,20,yes,stable template,125.0
+3,1,B,0.4,late peak with the peak before it,40,yes,stable template,65.0
+3,1,C,0.4,consecutive late peaks (default),20,abstain,not scorable,0.0
+3,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+3,1,C,0.4,late peak with the peak before it,20,yes,event-specific,127.0
+3,1,C,0.4,late peak with the peak before it,40,yes,event-specific,71.0
+3,3,A,0.0,consecutive late peaks (default),20,abstain,not scorable,11.0
+3,3,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+3,3,A,0.0,late peak with the peak before it,20,no,mixed,59.0
+3,3,A,0.0,late peak with the peak before it,40,abstain,not scorable,4.0
+3,3,B,0.2,consecutive late peaks (default),20,abstain,mixed,51.0
+3,3,B,0.2,consecutive late peaks (default),40,abstain,not scorable,1.0
+3,3,B,0.2,late peak with the peak before it,20,yes,stable template,147.0
+3,3,B,0.2,late peak with the peak before it,40,abstain,mixed,31.0
+3,3,C,0.2,consecutive late peaks (default),20,abstain,mixed,34.0
+3,3,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+3,3,C,0.2,late peak with the peak before it,20,yes,event-specific,129.0
+3,3,C,0.2,late peak with the peak before it,40,abstain,mixed,13.0
+3,3,B,0.4,consecutive late peaks (default),20,yes,stable template,137.0
+3,3,B,0.4,consecutive late peaks (default),40,abstain,mixed,39.0
+3,3,B,0.4,late peak with the peak before it,20,yes,stable template,280.0
+3,3,B,0.4,late peak with the peak before it,40,yes,stable template,122.0
+3,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,146.0
+3,3,C,0.4,consecutive late peaks (default),40,abstain,mixed,32.0
+3,3,C,0.4,late peak with the peak before it,20,yes,event-specific,293.0
+3,3,C,0.4,late peak with the peak before it,40,yes,event-specific,120.0
+4,1,A,0.0,consecutive late peaks (default),20,abstain,not scorable,0.0
+4,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+4,1,A,0.0,late peak with the peak before it,20,no,no shared rise,39.0
+4,1,A,0.0,late peak with the peak before it,40,abstain,not scorable,1.0
+4,1,B,0.2,consecutive late peaks (default),20,abstain,not scorable,2.0
+4,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+4,1,B,0.2,late peak with the peak before it,20,yes,stable template,112.0
+4,1,B,0.2,late peak with the peak before it,40,yes,stable template,38.0
+4,1,C,0.2,consecutive late peaks (default),20,abstain,not scorable,3.0
+4,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+4,1,C,0.2,late peak with the peak before it,20,yes,event-specific,107.0
+4,1,C,0.2,late peak with the peak before it,40,yes,event-specific,34.0
+4,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,0.0
+4,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+4,1,B,0.4,late peak with the peak before it,20,yes,stable template,133.0
+4,1,B,0.4,late peak with the peak before it,40,yes,stable template,113.0
+4,1,C,0.4,consecutive late peaks (default),20,abstain,not scorable,1.0
+4,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+4,1,C,0.4,late peak with the peak before it,20,yes,event-specific,137.0
+4,1,C,0.4,late peak with the peak before it,40,yes,event-specific,104.0
+4,3,A,0.0,consecutive late peaks (default),20,no,mixed,46.0
+4,3,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+4,3,A,0.0,late peak with the peak before it,20,yes,event-specific,147.0
+4,3,A,0.0,late peak with the peak before it,40,abstain,mixed,20.0
+4,3,B,0.2,consecutive late peaks (default),20,yes,stable template,144.0
+4,3,B,0.2,consecutive late peaks (default),40,abstain,not scorable,10.0
+4,3,B,0.2,late peak with the peak before it,20,yes,stable template,273.0
+4,3,B,0.2,late peak with the peak before it,40,yes,stable template,83.0
+4,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,126.0
+4,3,C,0.2,consecutive late peaks (default),40,abstain,not scorable,7.0
+4,3,C,0.2,late peak with the peak before it,20,yes,event-specific,254.0
+4,3,C,0.2,late peak with the peak before it,40,yes,event-specific,80.0
+4,3,B,0.4,consecutive late peaks (default),20,yes,stable template,232.0
+4,3,B,0.4,consecutive late peaks (default),40,yes,stable template,130.0
+4,3,B,0.4,late peak with the peak before it,20,yes,stable template,368.0
+4,3,B,0.4,late peak with the peak before it,40,yes,stable template,258.0
+4,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,226.0
+4,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,102.0
+4,3,C,0.4,late peak with the peak before it,20,yes,event-specific,362.0
+4,3,C,0.4,late peak with the peak before it,40,yes,event-specific,232.0
+5,1,A,0.0,consecutive late peaks (default),20,abstain,mixed,20.0
+5,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+5,1,A,0.0,late peak with the peak before it,20,yes,mixed,133.0
+5,1,A,0.0,late peak with the peak before it,40,abstain,mixed,18.0
+5,1,B,0.2,consecutive late peaks (default),20,abstain,not scorable,7.0
+5,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+5,1,B,0.2,late peak with the peak before it,20,yes,stable template,153.0
+5,1,B,0.2,late peak with the peak before it,40,yes,stable template,114.0
+5,1,C,0.2,consecutive late peaks (default),20,yes,event-specific,28.0
+5,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+5,1,C,0.2,late peak with the peak before it,20,yes,event-specific,171.0
+5,1,C,0.2,late peak with the peak before it,40,yes,event-specific,106.0
+5,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,3.0
+5,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+5,1,B,0.4,late peak with the peak before it,20,yes,stable template,151.0
+5,1,B,0.4,late peak with the peak before it,40,yes,stable template,148.0
+5,1,C,0.4,consecutive late peaks (default),20,abstain,not scorable,8.0
+5,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+5,1,C,0.4,late peak with the peak before it,20,yes,event-specific,156.0
+5,1,C,0.4,late peak with the peak before it,40,yes,event-specific,148.0
+5,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,286.0
+5,3,A,0.0,consecutive late peaks (default),40,abstain,not scorable,8.0
+5,3,A,0.0,late peak with the peak before it,20,no,no shared rise,434.0
+5,3,A,0.0,late peak with the peak before it,40,no,no shared rise,82.0
+5,3,B,0.2,consecutive late peaks (default),20,yes,stable template,321.0
+5,3,B,0.2,consecutive late peaks (default),40,yes,stable template,138.0
+5,3,B,0.2,late peak with the peak before it,20,yes,stable template,469.0
+5,3,B,0.2,late peak with the peak before it,40,yes,stable template,284.0
+5,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,334.0
+5,3,C,0.2,consecutive late peaks (default),40,yes,event-specific,129.0
+5,3,C,0.2,late peak with the peak before it,20,yes,event-specific,482.0
+5,3,C,0.2,late peak with the peak before it,40,yes,event-specific,273.0
+5,3,B,0.4,consecutive late peaks (default),20,yes,stable template,324.0
+5,3,B,0.4,consecutive late peaks (default),40,yes,stable template,288.0
+5,3,B,0.4,late peak with the peak before it,20,yes,stable template,472.0
+5,3,B,0.4,late peak with the peak before it,40,yes,stable template,436.0
+5,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,331.0
+5,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,267.0
+5,3,C,0.4,late peak with the peak before it,20,yes,event-specific,479.0
+5,3,C,0.4,late peak with the peak before it,40,yes,event-specific,415.0
+6,1,A,0.0,consecutive late peaks (default),20,no,no shared rise,68.0
+6,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+6,1,A,0.0,late peak with the peak before it,20,no,no shared rise,200.0
+6,1,A,0.0,late peak with the peak before it,40,no,no shared rise,50.0
+6,1,B,0.2,consecutive late peaks (default),20,abstain,mixed,18.0
+6,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+6,1,B,0.2,late peak with the peak before it,20,yes,stable template,164.0
+6,1,B,0.2,late peak with the peak before it,40,yes,stable template,146.0
+6,1,C,0.2,consecutive late peaks (default),20,yes,event-specific,48.0
+6,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,1.0
+6,1,C,0.2,late peak with the peak before it,20,yes,event-specific,194.0
+6,1,C,0.2,late peak with the peak before it,40,yes,event-specific,145.0
+6,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,7.0
+6,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+6,1,B,0.4,late peak with the peak before it,20,yes,stable template,153.0
+6,1,B,0.4,late peak with the peak before it,40,yes,stable template,146.0
+6,1,C,0.4,consecutive late peaks (default),20,no,mixed,29.0
+6,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,1.0
+6,1,C,0.4,late peak with the peak before it,20,yes,event-specific,175.0
+6,1,C,0.4,late peak with the peak before it,40,yes,event-specific,147.0
+6,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,481.0
+6,3,A,0.0,consecutive late peaks (default),40,no,no shared rise,67.0
+6,3,A,0.0,late peak with the peak before it,20,no,no shared rise,627.0
+6,3,A,0.0,late peak with the peak before it,40,no,no shared rise,202.0
+6,3,B,0.2,consecutive late peaks (default),20,yes,stable template,411.0
+6,3,B,0.2,consecutive late peaks (default),40,yes,stable template,275.0
+6,3,B,0.2,late peak with the peak before it,20,yes,stable template,557.0
+6,3,B,0.2,late peak with the peak before it,40,yes,stable template,421.0
+6,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,440.0
+6,3,C,0.2,consecutive late peaks (default),40,yes,event-specific,254.0
+6,3,C,0.2,late peak with the peak before it,20,yes,event-specific,586.0
+6,3,C,0.2,late peak with the peak before it,40,yes,event-specific,400.0
+6,3,B,0.4,consecutive late peaks (default),20,yes,stable template,330.0
+6,3,B,0.4,consecutive late peaks (default),40,yes,stable template,292.0
+6,3,B,0.4,late peak with the peak before it,20,yes,stable template,476.0
+6,3,B,0.4,late peak with the peak before it,40,yes,stable template,438.0
+6,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,368.0
+6,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,293.0
+6,3,C,0.4,late peak with the peak before it,20,yes,event-specific,514.0
+6,3,C,0.4,late peak with the peak before it,40,yes,event-specific,439.0
+7,1,A,0.0,consecutive late peaks (default),20,abstain,not scorable,6.0
+7,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+7,1,A,0.0,late peak with the peak before it,20,no,no shared rise,98.0
+7,1,A,0.0,late peak with the peak before it,40,abstain,not scorable,10.0
+7,1,B,0.2,consecutive late peaks (default),20,abstain,not scorable,5.0
+7,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+7,1,B,0.2,late peak with the peak before it,20,yes,stable template,149.0
+7,1,B,0.2,late peak with the peak before it,40,yes,stable template,91.0
+7,1,C,0.2,consecutive late peaks (default),20,abstain,not scorable,10.0
+7,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+7,1,C,0.2,late peak with the peak before it,20,yes,event-specific,149.0
+7,1,C,0.2,late peak with the peak before it,40,yes,event-specific,86.0
+7,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,0.0
+7,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+7,1,B,0.4,late peak with the peak before it,20,yes,stable template,150.0
+7,1,B,0.4,late peak with the peak before it,40,yes,stable template,144.0
+7,1,C,0.4,consecutive late peaks (default),20,abstain,not scorable,12.0
+7,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+7,1,C,0.4,late peak with the peak before it,20,yes,event-specific,162.0
+7,1,C,0.4,late peak with the peak before it,40,yes,event-specific,147.0
+7,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,187.0
+7,3,A,0.0,consecutive late peaks (default),40,abstain,not scorable,3.0
+7,3,A,0.0,late peak with the peak before it,20,no,no shared rise,333.0
+7,3,A,0.0,late peak with the peak before it,40,no,no shared rise,58.0
+7,3,B,0.2,consecutive late peaks (default),20,yes,stable template,280.0
+7,3,B,0.2,consecutive late peaks (default),40,yes,stable template,82.0
+7,3,B,0.2,late peak with the peak before it,20,yes,stable template,430.0
+7,3,B,0.2,late peak with the peak before it,40,yes,stable template,215.0
+7,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,273.0
+7,3,C,0.2,consecutive late peaks (default),40,yes,event-specific,62.0
+7,3,C,0.2,late peak with the peak before it,20,yes,event-specific,423.0
+7,3,C,0.2,late peak with the peak before it,40,yes,event-specific,199.0
+7,3,B,0.4,consecutive late peaks (default),20,yes,stable template,308.0
+7,3,B,0.4,consecutive late peaks (default),40,yes,stable template,263.0
+7,3,B,0.4,late peak with the peak before it,20,yes,stable template,458.0
+7,3,B,0.4,late peak with the peak before it,40,yes,stable template,413.0
+7,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,303.0
+7,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,249.0
+7,3,C,0.4,late peak with the peak before it,20,yes,event-specific,453.0
+7,3,C,0.4,late peak with the peak before it,40,yes,event-specific,399.0
+8,1,A,0.0,consecutive late peaks (default),20,abstain,mixed,15.0
+8,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+8,1,A,0.0,late peak with the peak before it,20,no,no shared rise,112.0
+8,1,A,0.0,late peak with the peak before it,40,abstain,not scorable,8.0
+8,1,B,0.2,consecutive late peaks (default),20,abstain,mixed,15.0
+8,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+8,1,B,0.2,late peak with the peak before it,20,yes,stable template,155.0
+8,1,B,0.2,late peak with the peak before it,40,yes,stable template,92.0
+8,1,C,0.2,consecutive late peaks (default),20,abstain,mixed,23.0
+8,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+8,1,C,0.2,late peak with the peak before it,20,yes,event-specific,161.0
+8,1,C,0.2,late peak with the peak before it,40,yes,event-specific,84.0
+8,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,4.0
+8,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+8,1,B,0.4,late peak with the peak before it,20,yes,stable template,150.0
+8,1,B,0.4,late peak with the peak before it,40,yes,stable template,145.0
+8,1,C,0.4,consecutive late peaks (default),20,abstain,not scorable,3.0
+8,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+8,1,C,0.4,late peak with the peak before it,20,yes,event-specific,148.0
+8,1,C,0.4,late peak with the peak before it,40,yes,event-specific,145.0
+8,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,208.0
+8,3,A,0.0,consecutive late peaks (default),40,abstain,not scorable,6.0
+8,3,A,0.0,late peak with the peak before it,20,no,no shared rise,350.0
+8,3,A,0.0,late peak with the peak before it,40,no,no shared rise,65.0
+8,3,B,0.2,consecutive late peaks (default),20,yes,stable template,290.0
+8,3,B,0.2,consecutive late peaks (default),40,yes,stable template,95.0
+8,3,B,0.2,late peak with the peak before it,20,yes,stable template,434.0
+8,3,B,0.2,late peak with the peak before it,40,yes,stable template,225.0
+8,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,276.0
+8,3,C,0.2,consecutive late peaks (default),40,yes,event-specific,87.0
+8,3,C,0.2,late peak with the peak before it,20,yes,event-specific,420.0
+8,3,C,0.2,late peak with the peak before it,40,yes,event-specific,218.0
+8,3,B,0.4,consecutive late peaks (default),20,yes,stable template,293.0
+8,3,B,0.4,consecutive late peaks (default),40,yes,stable template,257.0
+8,3,B,0.4,late peak with the peak before it,20,yes,stable template,437.0
+8,3,B,0.4,late peak with the peak before it,40,yes,stable template,401.0
+8,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,308.0
+8,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,228.0
+8,3,C,0.4,late peak with the peak before it,20,yes,event-specific,452.0
+8,3,C,0.4,late peak with the peak before it,40,yes,event-specific,372.0
+9,1,A,0.0,consecutive late peaks (default),20,abstain,not scorable,0.0
+9,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+9,1,A,0.0,late peak with the peak before it,20,abstain,not scorable,13.0
+9,1,A,0.0,late peak with the peak before it,40,abstain,not scorable,0.0
+9,1,B,0.2,consecutive late peaks (default),20,abstain,not scorable,1.0
+9,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+9,1,B,0.2,late peak with the peak before it,20,yes,stable template,64.0
+9,1,B,0.2,late peak with the peak before it,40,abstain,mixed,13.0
+9,1,C,0.2,consecutive late peaks (default),20,abstain,not scorable,0.0
+9,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+9,1,C,0.2,late peak with the peak before it,20,yes,event-specific,56.0
+9,1,C,0.2,late peak with the peak before it,40,abstain,not scorable,9.0
+9,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,0.0
+9,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+9,1,B,0.4,late peak with the peak before it,20,yes,stable template,119.0
+9,1,B,0.4,late peak with the peak before it,40,yes,stable template,60.0
+9,1,C,0.4,consecutive late peaks (default),20,abstain,not scorable,0.0
+9,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+9,1,C,0.4,late peak with the peak before it,20,yes,event-specific,111.0
+9,1,C,0.4,late peak with the peak before it,40,yes,event-specific,65.0
+9,3,A,0.0,consecutive late peaks (default),20,abstain,not scorable,8.0
+9,3,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+9,3,A,0.0,late peak with the peak before it,20,no,mixed,50.0
+9,3,A,0.0,late peak with the peak before it,40,abstain,not scorable,1.0
+9,3,B,0.2,consecutive late peaks (default),20,abstain,mixed,22.0
+9,3,B,0.2,consecutive late peaks (default),40,abstain,not scorable,1.0
+9,3,B,0.2,late peak with the peak before it,20,yes,stable template,107.0
+9,3,B,0.2,late peak with the peak before it,40,abstain,not scorable,11.0
+9,3,C,0.2,consecutive late peaks (default),20,abstain,mixed,41.0
+9,3,C,0.2,consecutive late peaks (default),40,abstain,not scorable,1.0
+9,3,C,0.2,late peak with the peak before it,20,yes,event-specific,138.0
+9,3,C,0.2,late peak with the peak before it,40,abstain,mixed,15.0
+9,3,B,0.4,consecutive late peaks (default),20,yes,stable template,125.0
+9,3,B,0.4,consecutive late peaks (default),40,abstain,mixed,28.0
+9,3,B,0.4,late peak with the peak before it,20,yes,stable template,259.0
+9,3,B,0.4,late peak with the peak before it,40,yes,stable template,102.0
+9,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,124.0
+9,3,C,0.4,consecutive late peaks (default),40,abstain,mixed,15.0
+9,3,C,0.4,late peak with the peak before it,20,yes,event-specific,256.0
+9,3,C,0.4,late peak with the peak before it,40,yes,event-specific,85.0
+10,1,A,0.0,consecutive late peaks (default),20,no,no shared rise,59.0
+10,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+10,1,A,0.0,late peak with the peak before it,20,no,no shared rise,191.0
+10,1,A,0.0,late peak with the peak before it,40,no,mixed,39.0
+10,1,B,0.2,consecutive late peaks (default),20,abstain,mixed,19.0
+10,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+10,1,B,0.2,late peak with the peak before it,20,yes,stable template,159.0
+10,1,B,0.2,late peak with the peak before it,40,yes,stable template,138.0
+10,1,C,0.2,consecutive late peaks (default),20,yes,event-specific,38.0
+10,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+10,1,C,0.2,late peak with the peak before it,20,yes,event-specific,177.0
+10,1,C,0.2,late peak with the peak before it,40,yes,event-specific,131.0
+10,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,3.0
+10,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+10,1,B,0.4,late peak with the peak before it,20,yes,stable template,143.0
+10,1,B,0.4,late peak with the peak before it,40,yes,stable template,140.0
+10,1,C,0.4,consecutive late peaks (default),20,yes,event-specific,23.0
+10,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+10,1,C,0.4,late peak with the peak before it,20,yes,event-specific,163.0
+10,1,C,0.4,late peak with the peak before it,40,yes,event-specific,139.0
+10,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,415.0
+10,3,A,0.0,consecutive late peaks (default),40,no,no shared rise,52.0
+10,3,A,0.0,late peak with the peak before it,20,no,no shared rise,555.0
+10,3,A,0.0,late peak with the peak before it,40,no,no shared rise,177.0
+10,3,B,0.2,consecutive late peaks (default),20,yes,stable template,369.0
+10,3,B,0.2,consecutive late peaks (default),40,yes,stable template,246.0
+10,3,B,0.2,late peak with the peak before it,20,yes,stable template,509.0
+10,3,B,0.2,late peak with the peak before it,40,yes,stable template,386.0
+10,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,409.0
+10,3,C,0.2,consecutive late peaks (default),40,yes,event-specific,216.0
+10,3,C,0.2,late peak with the peak before it,20,yes,event-specific,549.0
+10,3,C,0.2,late peak with the peak before it,40,yes,event-specific,356.0
+10,3,B,0.4,consecutive late peaks (default),20,yes,stable template,317.0
+10,3,B,0.4,consecutive late peaks (default),40,yes,stable template,280.0
+10,3,B,0.4,late peak with the peak before it,20,yes,stable template,457.0
+10,3,B,0.4,late peak with the peak before it,40,yes,stable template,420.0
+10,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,350.0
+10,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,272.0
+10,3,C,0.4,late peak with the peak before it,20,yes,event-specific,490.0
+10,3,C,0.4,late peak with the peak before it,40,yes,event-specific,412.0
+11,1,A,0.0,consecutive late peaks (default),20,abstain,not scorable,4.0
+11,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+11,1,A,0.0,late peak with the peak before it,20,no,no shared rise,51.0
+11,1,A,0.0,late peak with the peak before it,40,abstain,not scorable,3.0
+11,1,B,0.2,consecutive late peaks (default),20,abstain,not scorable,2.0
+11,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+11,1,B,0.2,late peak with the peak before it,20,yes,stable template,102.0
+11,1,B,0.2,late peak with the peak before it,40,yes,stable template,44.0
+11,1,C,0.2,consecutive late peaks (default),20,abstain,not scorable,5.0
+11,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+11,1,C,0.2,late peak with the peak before it,20,yes,event-specific,102.0
+11,1,C,0.2,late peak with the peak before it,40,yes,event-specific,47.0
+11,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,0.0
+11,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+11,1,B,0.4,late peak with the peak before it,20,yes,stable template,118.0
+11,1,B,0.4,late peak with the peak before it,40,yes,stable template,106.0
+11,1,C,0.4,consecutive late peaks (default),20,abstain,not scorable,1.0
+11,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+11,1,C,0.4,late peak with the peak before it,20,yes,event-specific,121.0
+11,1,C,0.4,late peak with the peak before it,40,yes,event-specific,92.0
+11,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,62.0
+11,3,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+11,3,A,0.0,late peak with the peak before it,20,no,no shared rise,156.0
+11,3,A,0.0,late peak with the peak before it,40,abstain,not scorable,9.0
+11,3,B,0.2,consecutive late peaks (default),20,yes,stable template,152.0
+11,3,B,0.2,consecutive late peaks (default),40,abstain,mixed,25.0
+11,3,B,0.2,late peak with the peak before it,20,yes,stable template,274.0
+11,3,B,0.2,late peak with the peak before it,40,yes,stable template,104.0
+11,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,152.0
+11,3,C,0.2,consecutive late peaks (default),40,abstain,mixed,19.0
+11,3,C,0.2,late peak with the peak before it,20,yes,event-specific,274.0
+11,3,C,0.2,late peak with the peak before it,40,yes,event-specific,98.0
+11,3,B,0.4,consecutive late peaks (default),20,yes,stable template,217.0
+11,3,B,0.4,consecutive late peaks (default),40,yes,stable template,129.0
+11,3,B,0.4,late peak with the peak before it,20,yes,stable template,343.0
+11,3,B,0.4,late peak with the peak before it,40,yes,stable template,250.0
+11,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,212.0
+11,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,103.0
+11,3,C,0.4,late peak with the peak before it,20,yes,event-specific,338.0
+11,3,C,0.4,late peak with the peak before it,40,yes,event-specific,221.0
+12,1,A,0.0,consecutive late peaks (default),20,no,no shared rise,110.0
+12,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,5.0
+12,1,A,0.0,late peak with the peak before it,20,no,no shared rise,232.0
+12,1,A,0.0,late peak with the peak before it,40,no,no shared rise,82.0
+12,1,B,0.2,consecutive late peaks (default),20,no,no shared rise,33.0
+12,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+12,1,B,0.2,late peak with the peak before it,20,yes,stable template,157.0
+12,1,B,0.2,late peak with the peak before it,40,yes,stable template,124.0
+12,1,C,0.2,consecutive late peaks (default),20,no,no shared rise,73.0
+12,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,5.0
+12,1,C,0.2,late peak with the peak before it,20,yes,event-specific,197.0
+12,1,C,0.2,late peak with the peak before it,40,yes,event-specific,129.0
+12,1,B,0.4,consecutive late peaks (default),20,abstain,mixed,19.0
+12,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+12,1,B,0.4,late peak with the peak before it,20,yes,stable template,143.0
+12,1,B,0.4,late peak with the peak before it,40,yes,stable template,124.0
+12,1,C,0.4,consecutive late peaks (default),20,no,no shared rise,48.0
+12,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,1.0
+12,1,C,0.4,late peak with the peak before it,20,yes,mixed,172.0
+12,1,C,0.4,late peak with the peak before it,40,yes,mixed,125.0
+12,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,608.0
+12,3,A,0.0,consecutive late peaks (default),40,no,no shared rise,161.0
+12,3,A,0.0,late peak with the peak before it,20,no,no shared rise,734.0
+12,3,A,0.0,late peak with the peak before it,40,no,no shared rise,287.0
+12,3,B,0.2,consecutive late peaks (default),20,yes,stable template,415.0
+12,3,B,0.2,consecutive late peaks (default),40,yes,stable template,254.0
+12,3,B,0.2,late peak with the peak before it,20,yes,stable template,541.0
+12,3,B,0.2,late peak with the peak before it,40,yes,stable template,380.0
+12,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,446.0
+12,3,C,0.2,consecutive late peaks (default),40,yes,event-specific,254.0
+12,3,C,0.2,late peak with the peak before it,20,yes,event-specific,572.0
+12,3,C,0.2,late peak with the peak before it,40,yes,event-specific,380.0
+12,3,B,0.4,consecutive late peaks (default),20,yes,stable template,329.0
+12,3,B,0.4,consecutive late peaks (default),40,yes,stable template,252.0
+12,3,B,0.4,late peak with the peak before it,20,yes,stable template,455.0
+12,3,B,0.4,late peak with the peak before it,40,yes,stable template,378.0
+12,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,377.0
+12,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,252.0
+12,3,C,0.4,late peak with the peak before it,20,yes,event-specific,503.0
+12,3,C,0.4,late peak with the peak before it,40,yes,event-specific,378.0
+13,1,A,0.0,consecutive late peaks (default),20,abstain,not scorable,11.0
+13,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+13,1,A,0.0,late peak with the peak before it,20,no,no shared rise,101.0
+13,1,A,0.0,late peak with the peak before it,40,abstain,not scorable,5.0
+13,1,B,0.2,consecutive late peaks (default),20,abstain,not scorable,10.0
+13,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+13,1,B,0.2,late peak with the peak before it,20,yes,stable template,140.0
+13,1,B,0.2,late peak with the peak before it,40,yes,stable template,79.0
+13,1,C,0.2,consecutive late peaks (default),20,abstain,mixed,13.0
+13,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+13,1,C,0.2,late peak with the peak before it,20,yes,event-specific,141.0
+13,1,C,0.2,late peak with the peak before it,40,yes,event-specific,72.0
+13,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,2.0
+13,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+13,1,B,0.4,late peak with the peak before it,20,yes,stable template,147.0
+13,1,B,0.4,late peak with the peak before it,40,yes,stable template,140.0
+13,1,C,0.4,consecutive late peaks (default),20,abstain,not scorable,4.0
+13,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+13,1,C,0.4,late peak with the peak before it,20,yes,event-specific,150.0
+13,1,C,0.4,late peak with the peak before it,40,yes,event-specific,139.0
+13,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,177.0
+13,3,A,0.0,consecutive late peaks (default),40,abstain,not scorable,1.0
+13,3,A,0.0,late peak with the peak before it,20,no,no shared rise,318.0
+13,3,A,0.0,late peak with the peak before it,40,no,mixed,52.0
+13,3,B,0.2,consecutive late peaks (default),20,yes,stable template,250.0
+13,3,B,0.2,consecutive late peaks (default),40,yes,stable template,65.0
+13,3,B,0.2,late peak with the peak before it,20,yes,stable template,396.0
+13,3,B,0.2,late peak with the peak before it,40,yes,stable template,186.0
+13,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,247.0
+13,3,C,0.2,consecutive late peaks (default),40,abstain,mixed,61.0
+13,3,C,0.2,late peak with the peak before it,20,yes,event-specific,393.0
+13,3,C,0.2,late peak with the peak before it,40,yes,event-specific,181.0
+13,3,B,0.4,consecutive late peaks (default),20,yes,stable template,293.0
+13,3,B,0.4,consecutive late peaks (default),40,yes,stable template,231.0
+13,3,B,0.4,late peak with the peak before it,20,yes,stable template,439.0
+13,3,B,0.4,late peak with the peak before it,40,yes,stable template,376.0
+13,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,285.0
+13,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,208.0
+13,3,C,0.4,late peak with the peak before it,20,yes,event-specific,431.0
+13,3,C,0.4,late peak with the peak before it,40,yes,event-specific,354.0
+14,1,A,0.0,consecutive late peaks (default),20,no,no shared rise,79.0
+14,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,2.0
+14,1,A,0.0,late peak with the peak before it,20,no,no shared rise,233.0
+14,1,A,0.0,late peak with the peak before it,40,no,no shared rise,67.0
+14,1,B,0.2,consecutive late peaks (default),20,yes,stable template,31.0
+14,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+14,1,B,0.2,late peak with the peak before it,20,yes,stable template,189.0
+14,1,B,0.2,late peak with the peak before it,40,yes,stable template,158.0
+14,1,C,0.2,consecutive late peaks (default),20,yes,event-specific,56.0
+14,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,2.0
+14,1,C,0.2,late peak with the peak before it,20,yes,event-specific,214.0
+14,1,C,0.2,late peak with the peak before it,40,yes,event-specific,159.0
+14,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,9.0
+14,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+14,1,B,0.4,late peak with the peak before it,20,yes,stable template,167.0
+14,1,B,0.4,late peak with the peak before it,40,yes,stable template,158.0
+14,1,C,0.4,consecutive late peaks (default),20,no,mixed,26.0
+14,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+14,1,C,0.4,late peak with the peak before it,20,yes,event-specific,184.0
+14,1,C,0.4,late peak with the peak before it,40,yes,event-specific,158.0
+14,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,535.0
+14,3,A,0.0,consecutive late peaks (default),40,no,no shared rise,85.0
+14,3,A,0.0,late peak with the peak before it,20,no,no shared rise,691.0
+14,3,A,0.0,late peak with the peak before it,40,no,no shared rise,230.0
+14,3,B,0.2,consecutive late peaks (default),20,yes,stable template,426.0
+14,3,B,0.2,consecutive late peaks (default),40,yes,stable template,304.0
+14,3,B,0.2,late peak with the peak before it,20,yes,stable template,582.0
+14,3,B,0.2,late peak with the peak before it,40,yes,stable template,460.0
+14,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,485.0
+14,3,C,0.2,consecutive late peaks (default),40,yes,event-specific,278.0
+14,3,C,0.2,late peak with the peak before it,20,yes,event-specific,641.0
+14,3,C,0.2,late peak with the peak before it,40,yes,event-specific,434.0
+14,3,B,0.4,consecutive late peaks (default),20,yes,stable template,367.0
+14,3,B,0.4,consecutive late peaks (default),40,yes,stable template,312.0
+14,3,B,0.4,late peak with the peak before it,20,yes,stable template,523.0
+14,3,B,0.4,late peak with the peak before it,40,yes,stable template,468.0
+14,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,399.0
+14,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,303.0
+14,3,C,0.4,late peak with the peak before it,20,yes,event-specific,555.0
+14,3,C,0.4,late peak with the peak before it,40,yes,event-specific,459.0
+15,1,A,0.0,consecutive late peaks (default),20,no,no shared rise,46.0
+15,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+15,1,A,0.0,late peak with the peak before it,20,no,no shared rise,186.0
+15,1,A,0.0,late peak with the peak before it,40,no,no shared rise,31.0
+15,1,B,0.2,consecutive late peaks (default),20,abstain,not scorable,16.0
+15,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+15,1,B,0.2,late peak with the peak before it,20,yes,stable template,170.0
+15,1,B,0.2,late peak with the peak before it,40,yes,stable template,144.0
+15,1,C,0.2,consecutive late peaks (default),20,yes,event-specific,42.0
+15,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+15,1,C,0.2,late peak with the peak before it,20,yes,event-specific,195.0
+15,1,C,0.2,late peak with the peak before it,40,yes,event-specific,144.0
+15,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,11.0
+15,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+15,1,B,0.4,late peak with the peak before it,20,yes,stable template,165.0
+15,1,B,0.4,late peak with the peak before it,40,yes,stable template,154.0
+15,1,C,0.4,consecutive late peaks (default),20,yes,event-specific,22.0
+15,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+15,1,C,0.4,late peak with the peak before it,20,yes,event-specific,176.0
+15,1,C,0.4,late peak with the peak before it,40,yes,event-specific,154.0
+15,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,407.0
+15,3,A,0.0,consecutive late peaks (default),40,no,no shared rise,39.0
+15,3,A,0.0,late peak with the peak before it,20,no,no shared rise,559.0
+15,3,A,0.0,late peak with the peak before it,40,no,no shared rise,158.0
+15,3,B,0.2,consecutive late peaks (default),20,yes,stable template,372.0
+15,3,B,0.2,consecutive late peaks (default),40,yes,stable template,243.0
+15,3,B,0.2,late peak with the peak before it,20,yes,stable template,524.0
+15,3,B,0.2,late peak with the peak before it,40,yes,stable template,395.0
+15,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,410.0
+15,3,C,0.2,consecutive late peaks (default),40,yes,event-specific,211.0
+15,3,C,0.2,late peak with the peak before it,20,yes,event-specific,562.0
+15,3,C,0.2,late peak with the peak before it,40,yes,event-specific,361.0
+15,3,B,0.4,consecutive late peaks (default),20,yes,stable template,330.0
+15,3,B,0.4,consecutive late peaks (default),40,yes,stable template,304.0
+15,3,B,0.4,late peak with the peak before it,20,yes,stable template,482.0
+15,3,B,0.4,late peak with the peak before it,40,yes,stable template,456.0
+15,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,357.0
+15,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,297.0
+15,3,C,0.4,late peak with the peak before it,20,yes,event-specific,509.0
+15,3,C,0.4,late peak with the peak before it,40,yes,event-specific,449.0
+16,1,A,0.0,consecutive late peaks (default),20,abstain,not scorable,0.0
+16,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+16,1,A,0.0,late peak with the peak before it,20,abstain,not scorable,11.0
+16,1,A,0.0,late peak with the peak before it,40,abstain,not scorable,1.0
+16,1,B,0.2,consecutive late peaks (default),20,abstain,not scorable,0.0
+16,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+16,1,B,0.2,late peak with the peak before it,20,yes,stable template,61.0
+16,1,B,0.2,late peak with the peak before it,40,abstain,not scorable,10.0
+16,1,C,0.2,consecutive late peaks (default),20,abstain,not scorable,0.0
+16,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+16,1,C,0.2,late peak with the peak before it,20,yes,mixed,46.0
+16,1,C,0.2,late peak with the peak before it,40,abstain,not scorable,6.0
+16,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,0.0
+16,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+16,1,B,0.4,late peak with the peak before it,20,yes,stable template,115.0
+16,1,B,0.4,late peak with the peak before it,40,yes,stable template,55.0
+16,1,C,0.4,consecutive late peaks (default),20,abstain,not scorable,1.0
+16,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+16,1,C,0.4,late peak with the peak before it,20,yes,event-specific,108.0
+16,1,C,0.4,late peak with the peak before it,40,yes,mixed,49.0
+16,3,A,0.0,consecutive late peaks (default),20,abstain,not scorable,4.0
+16,3,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+16,3,A,0.0,late peak with the peak before it,20,no,no shared rise,47.0
+16,3,A,0.0,late peak with the peak before it,40,abstain,not scorable,0.0
+16,3,B,0.2,consecutive late peaks (default),20,abstain,mixed,17.0
+16,3,B,0.2,consecutive late peaks (default),40,abstain,not scorable,1.0
+16,3,B,0.2,late peak with the peak before it,20,yes,stable template,90.0
+16,3,B,0.2,late peak with the peak before it,40,abstain,mixed,13.0
+16,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,21.0
+16,3,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+16,3,C,0.2,late peak with the peak before it,20,yes,event-specific,99.0
+16,3,C,0.2,late peak with the peak before it,40,abstain,not scorable,9.0
+16,3,B,0.4,consecutive late peaks (default),20,yes,stable template,110.0
+16,3,B,0.4,consecutive late peaks (default),40,abstain,mixed,16.0
+16,3,B,0.4,late peak with the peak before it,20,yes,stable template,238.0
+16,3,B,0.4,late peak with the peak before it,40,yes,stable template,80.0
+16,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,123.0
+16,3,C,0.4,consecutive late peaks (default),40,abstain,mixed,16.0
+16,3,C,0.4,late peak with the peak before it,20,yes,event-specific,256.0
+16,3,C,0.4,late peak with the peak before it,40,yes,event-specific,73.0
+17,1,A,0.0,consecutive late peaks (default),20,abstain,not scorable,0.0
+17,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+17,1,A,0.0,late peak with the peak before it,20,abstain,not scorable,8.0
+17,1,A,0.0,late peak with the peak before it,40,abstain,not scorable,0.0
+17,1,B,0.2,consecutive late peaks (default),20,abstain,not scorable,0.0
+17,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+17,1,B,0.2,late peak with the peak before it,20,yes,stable template,49.0
+17,1,B,0.2,late peak with the peak before it,40,abstain,not scorable,6.0
+17,1,C,0.2,consecutive late peaks (default),20,abstain,not scorable,0.0
+17,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+17,1,C,0.2,late peak with the peak before it,20,yes,event-specific,50.0
+17,1,C,0.2,late peak with the peak before it,40,abstain,not scorable,8.0
+17,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,0.0
+17,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+17,1,B,0.4,late peak with the peak before it,20,yes,stable template,109.0
+17,1,B,0.4,late peak with the peak before it,40,yes,stable template,60.0
+17,1,C,0.4,consecutive late peaks (default),20,abstain,not scorable,1.0
+17,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+17,1,C,0.4,late peak with the peak before it,20,yes,event-specific,107.0
+17,1,C,0.4,late peak with the peak before it,40,yes,event-specific,56.0
+17,3,A,0.0,consecutive late peaks (default),20,abstain,not scorable,6.0
+17,3,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+17,3,A,0.0,late peak with the peak before it,20,no,no shared rise,43.0
+17,3,A,0.0,late peak with the peak before it,40,abstain,not scorable,0.0
+17,3,B,0.2,consecutive late peaks (default),20,abstain,mixed,28.0
+17,3,B,0.2,consecutive late peaks (default),40,abstain,not scorable,1.0
+17,3,B,0.2,late peak with the peak before it,20,yes,stable template,112.0
+17,3,B,0.2,late peak with the peak before it,40,abstain,mixed,12.0
+17,3,C,0.2,consecutive late peaks (default),20,abstain,mixed,31.0
+17,3,C,0.2,consecutive late peaks (default),40,abstain,not scorable,2.0
+17,3,C,0.2,late peak with the peak before it,20,yes,event-specific,111.0
+17,3,C,0.2,late peak with the peak before it,40,abstain,mixed,14.0
+17,3,B,0.4,consecutive late peaks (default),20,yes,stable template,122.0
+17,3,B,0.4,consecutive late peaks (default),40,abstain,mixed,22.0
+17,3,B,0.4,late peak with the peak before it,20,yes,stable template,247.0
+17,3,B,0.4,late peak with the peak before it,40,yes,stable template,81.0
+17,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,104.0
+17,3,C,0.4,consecutive late peaks (default),40,abstain,mixed,18.0
+17,3,C,0.4,late peak with the peak before it,20,yes,event-specific,228.0
+17,3,C,0.4,late peak with the peak before it,40,yes,event-specific,79.0
+18,1,A,0.0,consecutive late peaks (default),20,no,no shared rise,82.0
+18,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,2.0
+18,1,A,0.0,late peak with the peak before it,20,no,no shared rise,212.0
+18,1,A,0.0,late peak with the peak before it,40,no,no shared rise,53.0
+18,1,B,0.2,consecutive late peaks (default),20,yes,stable template,35.0
+18,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+18,1,B,0.2,late peak with the peak before it,20,yes,stable template,171.0
+18,1,B,0.2,late peak with the peak before it,40,yes,stable template,136.0
+18,1,C,0.2,consecutive late peaks (default),20,yes,event-specific,50.0
+18,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+18,1,C,0.2,late peak with the peak before it,20,yes,event-specific,186.0
+18,1,C,0.2,late peak with the peak before it,40,yes,event-specific,134.0
+18,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,15.0
+18,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+18,1,B,0.4,late peak with the peak before it,20,yes,stable template,151.0
+18,1,B,0.4,late peak with the peak before it,40,yes,stable template,136.0
+18,1,C,0.4,consecutive late peaks (default),20,no,no shared rise,42.0
+18,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,1.0
+18,1,C,0.4,late peak with the peak before it,20,yes,event-specific,177.0
+18,1,C,0.4,late peak with the peak before it,40,yes,event-specific,137.0
+18,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,514.0
+18,3,A,0.0,consecutive late peaks (default),40,no,no shared rise,97.0
+18,3,A,0.0,late peak with the peak before it,20,no,no shared rise,650.0
+18,3,A,0.0,late peak with the peak before it,40,no,no shared rise,227.0
+18,3,B,0.2,consecutive late peaks (default),20,yes,stable template,395.0
+18,3,B,0.2,consecutive late peaks (default),40,yes,stable template,267.0
+18,3,B,0.2,late peak with the peak before it,20,yes,stable template,531.0
+18,3,B,0.2,late peak with the peak before it,40,yes,stable template,403.0
+18,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,427.0
+18,3,C,0.2,consecutive late peaks (default),40,yes,event-specific,255.0
+18,3,C,0.2,late peak with the peak before it,20,yes,event-specific,563.0
+18,3,C,0.2,late peak with the peak before it,40,yes,event-specific,391.0
+18,3,B,0.4,consecutive late peaks (default),20,yes,stable template,331.0
+18,3,B,0.4,consecutive late peaks (default),40,yes,stable template,272.0
+18,3,B,0.4,late peak with the peak before it,20,yes,stable template,467.0
+18,3,B,0.4,late peak with the peak before it,40,yes,stable template,408.0
+18,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,367.0
+18,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,267.0
+18,3,C,0.4,late peak with the peak before it,20,yes,event-specific,503.0
+18,3,C,0.4,late peak with the peak before it,40,yes,event-specific,403.0
+19,1,A,0.0,consecutive late peaks (default),20,abstain,not scorable,4.0
+19,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+19,1,A,0.0,late peak with the peak before it,20,no,no shared rise,48.0
+19,1,A,0.0,late peak with the peak before it,40,abstain,not scorable,0.0
+19,1,B,0.2,consecutive late peaks (default),20,abstain,not scorable,1.0
+19,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+19,1,B,0.2,late peak with the peak before it,20,yes,stable template,116.0
+19,1,B,0.2,late peak with the peak before it,40,yes,stable template,40.0
+19,1,C,0.2,consecutive late peaks (default),20,abstain,not scorable,2.0
+19,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+19,1,C,0.2,late peak with the peak before it,20,yes,event-specific,102.0
+19,1,C,0.2,late peak with the peak before it,40,yes,event-specific,32.0
+19,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,0.0
+19,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+19,1,B,0.4,late peak with the peak before it,20,yes,stable template,153.0
+19,1,B,0.4,late peak with the peak before it,40,yes,stable template,126.0
+19,1,C,0.4,consecutive late peaks (default),20,abstain,not scorable,1.0
+19,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+19,1,C,0.4,late peak with the peak before it,20,yes,event-specific,149.0
+19,1,C,0.4,late peak with the peak before it,40,yes,mixed,107.0
+19,3,A,0.0,consecutive late peaks (default),20,abstain,mixed,46.0
+19,3,A,0.0,consecutive late peaks (default),40,abstain,not scorable,1.0
+19,3,A,0.0,late peak with the peak before it,20,no,no shared rise,146.0
+19,3,A,0.0,late peak with the peak before it,40,abstain,mixed,13.0
+19,3,B,0.2,consecutive late peaks (default),20,yes,stable template,117.0
+19,3,B,0.2,consecutive late peaks (default),40,abstain,not scorable,12.0
+19,3,B,0.2,late peak with the peak before it,20,yes,stable template,257.0
+19,3,B,0.2,late peak with the peak before it,40,yes,stable template,65.0
+19,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,97.0
+19,3,C,0.2,consecutive late peaks (default),40,abstain,not scorable,11.0
+19,3,C,0.2,late peak with the peak before it,20,yes,event-specific,233.0
+19,3,C,0.2,late peak with the peak before it,40,yes,mixed,61.0
+19,3,B,0.4,consecutive late peaks (default),20,yes,stable template,245.0
+19,3,B,0.4,consecutive late peaks (default),40,yes,stable template,109.0
+19,3,B,0.4,late peak with the peak before it,20,yes,stable template,405.0
+19,3,B,0.4,late peak with the peak before it,40,yes,stable template,247.0
+19,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,212.0
+19,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,87.0
+19,3,C,0.4,late peak with the peak before it,20,yes,event-specific,373.0
+19,3,C,0.4,late peak with the peak before it,40,yes,event-specific,217.0
+20,1,A,0.0,consecutive late peaks (default),20,abstain,not scorable,2.0
+20,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+20,1,A,0.0,late peak with the peak before it,20,no,no shared rise,33.0
+20,1,A,0.0,late peak with the peak before it,40,abstain,not scorable,0.0
+20,1,B,0.2,consecutive late peaks (default),20,abstain,not scorable,1.0
+20,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+20,1,B,0.2,late peak with the peak before it,20,yes,stable template,93.0
+20,1,B,0.2,late peak with the peak before it,40,yes,stable template,35.0
+20,1,C,0.2,consecutive late peaks (default),20,abstain,not scorable,2.0
+20,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+20,1,C,0.2,late peak with the peak before it,20,yes,event-specific,93.0
+20,1,C,0.2,late peak with the peak before it,40,abstain,mixed,26.0
+20,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,0.0
+20,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+20,1,B,0.4,late peak with the peak before it,20,yes,stable template,135.0
+20,1,B,0.4,late peak with the peak before it,40,yes,stable template,106.0
+20,1,C,0.4,consecutive late peaks (default),20,abstain,not scorable,0.0
+20,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+20,1,C,0.4,late peak with the peak before it,20,yes,event-specific,136.0
+20,1,C,0.4,late peak with the peak before it,40,yes,mixed,93.0
+20,3,A,0.0,consecutive late peaks (default),20,abstain,mixed,31.0
+20,3,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+20,3,A,0.0,late peak with the peak before it,20,no,no shared rise,112.0
+20,3,A,0.0,late peak with the peak before it,40,abstain,not scorable,6.0
+20,3,B,0.2,consecutive late peaks (default),20,yes,stable template,92.0
+20,3,B,0.2,consecutive late peaks (default),40,abstain,mixed,12.0
+20,3,B,0.2,late peak with the peak before it,20,yes,stable template,213.0
+20,3,B,0.2,late peak with the peak before it,40,yes,stable template,65.0
+20,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,82.0
+20,3,C,0.2,consecutive late peaks (default),40,abstain,not scorable,4.0
+20,3,C,0.2,late peak with the peak before it,20,yes,event-specific,200.0
+20,3,C,0.2,late peak with the peak before it,40,yes,event-specific,48.0
+20,3,B,0.4,consecutive late peaks (default),20,yes,stable template,221.0
+20,3,B,0.4,consecutive late peaks (default),40,yes,stable template,87.0
+20,3,B,0.4,late peak with the peak before it,20,yes,stable template,368.0
+20,3,B,0.4,late peak with the peak before it,40,yes,stable template,207.0
+20,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,196.0
+20,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,66.0
+20,3,C,0.4,late peak with the peak before it,20,yes,event-specific,345.0
+20,3,C,0.4,late peak with the peak before it,40,yes,event-specific,185.0
+21,1,A,0.0,consecutive late peaks (default),20,no,no shared rise,75.0
+21,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+21,1,A,0.0,late peak with the peak before it,20,no,no shared rise,217.0
+21,1,A,0.0,late peak with the peak before it,40,no,no shared rise,52.0
+21,1,B,0.2,consecutive late peaks (default),20,abstain,mixed,22.0
+21,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+21,1,B,0.2,late peak with the peak before it,20,yes,stable template,170.0
+21,1,B,0.2,late peak with the peak before it,40,yes,stable template,146.0
+21,1,C,0.2,consecutive late peaks (default),20,yes,event-specific,50.0
+21,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+21,1,C,0.2,late peak with the peak before it,20,yes,event-specific,198.0
+21,1,C,0.2,late peak with the peak before it,40,yes,event-specific,146.0
+21,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,5.0
+21,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+21,1,B,0.4,late peak with the peak before it,20,yes,stable template,153.0
+21,1,B,0.4,late peak with the peak before it,40,yes,stable template,148.0
+21,1,C,0.4,consecutive late peaks (default),20,no,mixed,30.0
+21,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,1.0
+21,1,C,0.4,late peak with the peak before it,20,yes,event-specific,178.0
+21,1,C,0.4,late peak with the peak before it,40,yes,event-specific,149.0
+21,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,498.0
+21,3,A,0.0,consecutive late peaks (default),40,no,no shared rise,78.0
+21,3,A,0.0,late peak with the peak before it,20,no,no shared rise,646.0
+21,3,A,0.0,late peak with the peak before it,40,no,no shared rise,215.0
+21,3,B,0.2,consecutive late peaks (default),20,yes,stable template,411.0
+21,3,B,0.2,consecutive late peaks (default),40,yes,stable template,281.0
+21,3,B,0.2,late peak with the peak before it,20,yes,stable template,559.0
+21,3,B,0.2,late peak with the peak before it,40,yes,stable template,429.0
+21,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,450.0
+21,3,C,0.2,consecutive late peaks (default),40,yes,event-specific,262.0
+21,3,C,0.2,late peak with the peak before it,20,yes,event-specific,598.0
+21,3,C,0.2,late peak with the peak before it,40,yes,event-specific,410.0
+21,3,B,0.4,consecutive late peaks (default),20,yes,stable template,344.0
+21,3,B,0.4,consecutive late peaks (default),40,yes,stable template,296.0
+21,3,B,0.4,late peak with the peak before it,20,yes,stable template,492.0
+21,3,B,0.4,late peak with the peak before it,40,yes,stable template,444.0
+21,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,383.0
+21,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,292.0
+21,3,C,0.4,late peak with the peak before it,20,yes,event-specific,531.0
+21,3,C,0.4,late peak with the peak before it,40,yes,event-specific,440.0
+22,1,A,0.0,consecutive late peaks (default),20,abstain,not scorable,8.0
+22,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,0.0
+22,1,A,0.0,late peak with the peak before it,20,no,no shared rise,88.0
+22,1,A,0.0,late peak with the peak before it,40,abstain,not scorable,7.0
+22,1,B,0.2,consecutive late peaks (default),20,abstain,not scorable,4.0
+22,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+22,1,B,0.2,late peak with the peak before it,20,yes,stable template,133.0
+22,1,B,0.2,late peak with the peak before it,40,yes,stable template,84.0
+22,1,C,0.2,consecutive late peaks (default),20,abstain,not scorable,11.0
+22,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+22,1,C,0.2,late peak with the peak before it,20,yes,event-specific,143.0
+22,1,C,0.2,late peak with the peak before it,40,yes,event-specific,64.0
+22,1,B,0.4,consecutive late peaks (default),20,abstain,not scorable,1.0
+22,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+22,1,B,0.4,late peak with the peak before it,20,yes,stable template,138.0
+22,1,B,0.4,late peak with the peak before it,40,yes,stable template,136.0
+22,1,C,0.4,consecutive late peaks (default),20,abstain,not scorable,3.0
+22,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+22,1,C,0.4,late peak with the peak before it,20,yes,event-specific,141.0
+22,1,C,0.4,late peak with the peak before it,40,yes,event-specific,134.0
+22,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,171.0
+22,3,A,0.0,consecutive late peaks (default),40,abstain,not scorable,4.0
+22,3,A,0.0,late peak with the peak before it,20,no,no shared rise,302.0
+22,3,A,0.0,late peak with the peak before it,40,no,no shared rise,60.0
+22,3,B,0.2,consecutive late peaks (default),20,yes,stable template,250.0
+22,3,B,0.2,consecutive late peaks (default),40,yes,stable template,60.0
+22,3,B,0.2,late peak with the peak before it,20,yes,stable template,388.0
+22,3,B,0.2,late peak with the peak before it,40,yes,stable template,182.0
+22,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,237.0
+22,3,C,0.2,consecutive late peaks (default),40,yes,event-specific,58.0
+22,3,C,0.2,late peak with the peak before it,20,yes,event-specific,375.0
+22,3,C,0.2,late peak with the peak before it,40,yes,event-specific,174.0
+22,3,B,0.4,consecutive late peaks (default),20,yes,stable template,275.0
+22,3,B,0.4,consecutive late peaks (default),40,yes,stable template,230.0
+22,3,B,0.4,late peak with the peak before it,20,yes,stable template,413.0
+22,3,B,0.4,late peak with the peak before it,40,yes,stable template,368.0
+22,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,283.0
+22,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,204.0
+22,3,C,0.4,late peak with the peak before it,20,yes,event-specific,421.0
+22,3,C,0.4,late peak with the peak before it,40,yes,event-specific,342.0
+23,1,A,0.0,consecutive late peaks (default),20,no,no shared rise,75.0
+23,1,A,0.0,consecutive late peaks (default),40,abstain,not scorable,1.0
+23,1,A,0.0,late peak with the peak before it,20,no,no shared rise,212.0
+23,1,A,0.0,late peak with the peak before it,40,no,no shared rise,54.0
+23,1,B,0.2,consecutive late peaks (default),20,yes,stable template,26.0
+23,1,B,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+23,1,B,0.2,late peak with the peak before it,20,yes,stable template,168.0
+23,1,B,0.2,late peak with the peak before it,40,yes,stable template,141.0
+23,1,C,0.2,consecutive late peaks (default),20,yes,event-specific,48.0
+23,1,C,0.2,consecutive late peaks (default),40,abstain,not scorable,0.0
+23,1,C,0.2,late peak with the peak before it,20,yes,event-specific,190.0
+23,1,C,0.2,late peak with the peak before it,40,yes,event-specific,140.0
+23,1,B,0.4,consecutive late peaks (default),20,no,no shared rise,23.0
+23,1,B,0.4,consecutive late peaks (default),40,abstain,not scorable,0.0
+23,1,B,0.4,late peak with the peak before it,20,yes,stable template,165.0
+23,1,B,0.4,late peak with the peak before it,40,yes,stable template,142.0
+23,1,C,0.4,consecutive late peaks (default),20,no,no shared rise,31.0
+23,1,C,0.4,consecutive late peaks (default),40,abstain,not scorable,1.0
+23,1,C,0.4,late peak with the peak before it,20,yes,event-specific,173.0
+23,1,C,0.4,late peak with the peak before it,40,yes,event-specific,143.0
+23,3,A,0.0,consecutive late peaks (default),20,no,no shared rise,492.0
+23,3,A,0.0,consecutive late peaks (default),40,no,no shared rise,72.0
+23,3,A,0.0,late peak with the peak before it,20,no,no shared rise,634.0
+23,3,A,0.0,late peak with the peak before it,40,no,no shared rise,205.0
+23,3,B,0.2,consecutive late peaks (default),20,yes,stable template,396.0
+23,3,B,0.2,consecutive late peaks (default),40,yes,stable template,277.0
+23,3,B,0.2,late peak with the peak before it,20,yes,stable template,539.0
+23,3,B,0.2,late peak with the peak before it,40,yes,stable template,420.0
+23,3,C,0.2,consecutive late peaks (default),20,yes,event-specific,423.0
+23,3,C,0.2,consecutive late peaks (default),40,yes,event-specific,251.0
+23,3,C,0.2,late peak with the peak before it,20,yes,event-specific,565.0
+23,3,C,0.2,late peak with the peak before it,40,yes,event-specific,393.0
+23,3,B,0.4,consecutive late peaks (default),20,yes,stable template,330.0
+23,3,B,0.4,consecutive late peaks (default),40,yes,stable template,284.0
+23,3,B,0.4,late peak with the peak before it,20,yes,stable template,472.0
+23,3,B,0.4,late peak with the peak before it,40,yes,stable template,426.0
+23,3,C,0.4,consecutive late peaks (default),20,yes,event-specific,368.0
+23,3,C,0.4,consecutive late peaks (default),40,yes,event-specific,279.0
+23,3,C,0.4,late peak with the peak before it,20,yes,event-specific,510.0
+23,3,C,0.4,late peak with the peak before it,40,yes,event-specific,421.0

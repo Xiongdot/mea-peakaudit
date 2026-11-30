@@ -1,0 +1,42 @@
+== deleting spikes inside fixed events (peaks per 900 s; mean of the two halves and five deletions per well, median of wells)
+-- filter SD 20 ms, half the spikes kept
+               wells  all spikes  count x 0.5  half the spikes at random  random half / all, median of wells  wells: random half > all  wells: random half > count x 0.5
+group                                                                                                                                                                   
+DIV17 control     14      427.25       230.25                     623.35                                1.68                        13                                14
+DIV17 BIC         10      333.25       202.25                     441.85                                1.15                         6                                10
+DIV18 control     14      115.25        76.00                     129.00                                1.00                         7                                14
+DIV18 BIC         10      605.00       369.00                     479.00                                0.87                         0                                10
+-- filter SD 40 ms, half the spikes kept
+               wells  all spikes  count x 0.5  half the spikes at random  random half / all, median of wells  wells: random half > all  wells: random half > count x 0.5
+group                                                                                                                                                                   
+DIV17 control     14      239.25       227.00                     259.10                                1.06                        10                                14
+DIV17 BIC         10      162.25       144.00                     184.65                                1.09                         8                                10
+DIV18 control     14       75.50        71.00                      71.70                                0.79                         4                                10
+DIV18 BIC         10      242.50       152.75                     179.00                                0.73                         0                                10
+-- the same at other shares kept, filter SD 20 ms: random / all (median of wells); wells with random > all
+   q = 0.75: DIV17 control: 1.46, 14/14; DIV17 BIC: 1.16, 6/10; DIV18 control: 1.04, 9/14; DIV18 BIC: 0.96, 2/10
+   q = 0.25: DIV17 control: 1.45, 9/14; DIV17 BIC: 0.96, 5/10; DIV18 control: 0.59, 3/14; DIV18 BIC: 0.47, 0/10
+-- bicuculline / control (ratio of group medians), filter SD 20 ms, by share kept: day 17: q 0.75: 0.72, q 0.5: 0.71, q 0.25: 0.67; day 18: q 0.75: 4.48, q 0.5: 3.71, q 0.25: 3.37
+-- against the review's table (288 well x setting rows): identical 'all spikes' in 288, identical 'count x q' in 288; largest difference all spikes 0.00, count x q 0.00; random deletion: median |ln ratio| 0.008 (different random numbers)
+
+== P2: does the parametric null fit the record better after random deletion? (filter SD 20 ms; reported / computed, median of wells; median |ln|)
+-- dispersion: private
+               q 1: O / E  q 1: |ln|  q 0.5: O / E  q 0.5: |ln|  q 0.25: O / E  q 0.25: |ln|
+group                                                                                       
+DIV17 control        0.47       0.75          0.81         0.21           0.93          0.08
+DIV17 BIC            0.92       0.20          1.02         0.05           1.01          0.03
+DIV18 control        0.71       0.34          0.88         0.13           0.95          0.05
+DIV18 BIC            1.13       0.15          1.08         0.08           1.37          0.32
+-- dispersion: phi0
+               q 1: O / E  q 1: |ln|  q 0.5: O / E  q 0.5: |ln|  q 0.25: O / E  q 0.25: |ln|
+group                                                                                       
+DIV17 control        0.52       0.65          0.88         0.13           0.96          0.04
+DIV17 BIC            0.77       0.35          0.98         0.05           0.99          0.02
+DIV18 control        0.75       0.29          0.89         0.11           0.94          0.06
+DIV18 BIC            1.08       0.17          1.18         0.16           1.41          0.35
+
+== P3: wells where the null is too high are the wells where deletion adds peaks? rank correlation of ln(O / E) with ln(random half / all) over 48 wells: -0.74 (private dispersion); -0.87 (dispersion at 10 ms)
+   DIV17 control: 14 wells; random half / all 1.66; wells with more peaks after deletion 13; O / E 0.47; within-group rank correlation +0.08
+   DIV17 BIC: 10 wells; random half / all 1.21; wells with more peaks after deletion 6; O / E 0.92; within-group rank correlation -0.67
+   DIV18 control: 14 wells; random half / all 1.04; wells with more peaks after deletion 9; O / E 0.71; within-group rank correlation -0.58
+   DIV18 BIC: 10 wells; random half / all 0.90; wells with more peaks after deletion 1; O / E 1.13; within-group rank correlation -0.33

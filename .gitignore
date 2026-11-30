@@ -1,0 +1,30 @@
+# raw public recordings are downloaded, never committed (see data/SOURCES.md)
+data/raw/*
+!data/raw/README.md
+
+# working copies and outputs that the code writes
+results/work/
+reproduced/
+figures/out/
+cache/
+calibration_out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+venv/
+
+# local settings and credentials
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
