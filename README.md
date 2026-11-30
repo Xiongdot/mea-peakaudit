@@ -2,8 +2,20 @@
 
 Code, frozen result tables and reproduction commands for
 
-> **More Peaks, Fewer Network Starts: Interpreting Population-Rate Peaks in Multielectrode Array Recordings**
+> **More Peaks, Fewer Event Starts: What Population-Rate Peaks Measure in Multielectrode Array Recordings**
 > Xiong Xiong and Yue Teng
+
+Count event starts
+How often do network events begin?
+
+Calibrate peak counts
+How many peaks would the same detector return from events with one rise and fall?
+
+Test shared timing
+Does activity also rise on electrodes that did not select those times?
+
+<img width="1799" height="1047" alt="image" src="https://github.com/user-attachments/assets/6a8c7125-6078-42ed-8f39-6db82a636ae0" />
+
 
 A peak count of the smoothed population rate is often read as a count of network events. In recordings of cultured
 neuronal networks the two can move in opposite directions: after disinhibition the same wells start fewer events while
