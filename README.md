@@ -3,19 +3,34 @@
 Code, frozen result tables and reproduction commands for
 
 > **More Peaks, Fewer Event Starts: What Population-Rate Peaks Measure in Multielectrode Array Recordings**
-> Xiong Xiong and Yue Teng
 
-Count event starts:
-How often do network events begin?
-
-Calibrate peak counts:
-How many peaks would the same detector return from events with one rise and fall?
-
-Test shared timing:
-Does activity also rise on electrodes that did not select those times?
 
 <img width="1799" height="1047" alt="image" src="https://github.com/user-attachments/assets/6a8c7125-6078-42ed-8f39-6db82a636ae0" />
 
+
+More population-rate peaks need not mean more network events. Even when peak counts agree with a detector-matched reference, activity may still rise together across electrodes.
+
+`mea-peakaudit` provides three complementary measurements for interpreting population-rate peaks in neuronal network recordings:
+
+- **Event initiation:** How often do participation-defined network events begin?
+- **Peak-count calibration:** How many peaks would the same detector return from events with one rise and fall?
+- **Shared timing:** Do electrodes that did not select the peaks also show rises at those times?
+
+Peak-count calibration and shared-timing tests address different questions. Evidence of excess peaks is not required before testing shared timing.
+
+## Why it matters
+
+In a paired human neuronal culture example, event-start rates decreased after gabazine while detected peak rates increased (median post/pre ratios: 0.64 and 1.47 across four treated wells on one plate). The detector-matched reference predicted a peak-rate ratio of 1.45.
+
+In an unmodified mouse recording, observed peak counts agreed with single-rise references, yet separate electrode groups showed shared rises.
+
+Known-waveform challenges further demonstrate why neither peak counts nor agreement with a count reference is sufficient to establish shared timing.
+
+## Getting started
+
+Use `netresp.calibrate` to analyse your own spike recordings, or reproduce the paper's key results using the inputs included in this repository.
+
+The repository contains the analysis package, parameter configurations, frozen result tables, figure-generation scripts and reproduction commands. The scope and limitations of reproducibility are documented explicitly.
 
 A peak count of the smoothed population rate is often read as a count of network events. In recordings of cultured
 neuronal networks the two can move in opposite directions: after disinhibition the same wells start fewer events while
